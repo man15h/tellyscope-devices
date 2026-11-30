@@ -5,7 +5,7 @@
   "tested": {
     "os": "Android 12",
     "sdk": 31,
-    "build": null
+    "build": "v6.15.62"
   },
   "launcher": "com.xgimi.home",
   "keep": [],
@@ -123,6 +123,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/xgimi-z9x-china/debloat.txt",
-    "commit": "c2d6e79381add9daa83e116882f6d6b130dc4a73"
+    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
   }
 }

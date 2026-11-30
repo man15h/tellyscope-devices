@@ -1,0 +1,148 @@
+{
+  "schema": 1,
+  "id": "hisense-40e2f",
+  "name": "Hisense VIDAA_TV",
+  "tested": {
+    "os": "Android 9",
+    "sdk": 28,
+    "build": "PPR2.180905.006.A1"
+  },
+  "launcher": null,
+  "keep": [],
+  "groups": [
+    {
+      "title": "--- Advertising and telemetry ---",
+      "packages": [
+        {
+          "pkg": "com.hisense.service.ad",
+          "note": "Hisense ad service"
+        },
+        {
+          "pkg": "com.hisense.hitv.das",
+          "note": "data reporting"
+        },
+        {
+          "pkg": "com.hisense.logupload",
+          "note": "log uploader"
+        },
+        {
+          "pkg": "com.hisense.prism",
+          "note": "analytics / ACR"
+        },
+        {
+          "pkg": "com.hisense.service.message",
+          "note": "push messages"
+        },
+        {
+          "pkg": "com.hisense.hitv.hicloud.account",
+          "note": "HiCloud account"
+        },
+        {
+          "pkg": "com.hisense.hitv.payment",
+          "note": "content payment"
+        }
+      ]
+    },
+    {
+      "title": "--- Demo, retail and test ---",
+      "packages": [
+        {
+          "pkg": "fusion.android.tv.demo",
+          "note": "demo app"
+        },
+        {
+          "pkg": "com.hisense.hotelmenu",
+          "note": "hotel-mode menu"
+        },
+        {
+          "pkg": "com.hisense.horizontalassistantmenu",
+          "note": "assistant menu"
+        },
+        {
+          "pkg": "com.hisense.smartimages",
+          "note": "cloud artwork"
+        },
+        {
+          "pkg": "com.hisense.autotest",
+          "note": "test harness; disabling is fine, never launch it"
+        },
+        {
+          "pkg": "com.android.wechathci",
+          "note": "WeChat HCI"
+        }
+      ]
+    },
+    {
+      "title": "--- Voice assistant stack (disabling it makes the remote's voice key do nothing) ---",
+      "packages": [
+        {
+          "pkg": "com.hisense.voicecontrol"
+        },
+        {
+          "pkg": "com.hisense.msvoicetome"
+        },
+        {
+          "pkg": "com.hisense.tv.aivirtualassistant"
+        },
+        {
+          "pkg": "com.hisense.vidaaassistant"
+        },
+        {
+          "pkg": "com.keylab.speech.core.vidaa"
+        },
+        {
+          "pkg": "com.keylab.speech.view.vidaa"
+        },
+        {
+          "pkg": "com.hispeech.ai.area"
+        }
+      ]
+    },
+    {
+      "title": "--- System update ---",
+      "packages": [
+        {
+          "pkg": "com.jamdeo.updateservice",
+          "note": "kept on for the next owner; this set has it off",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "--- Preloaded AOSP apps ---",
+      "packages": [
+        {
+          "pkg": "com.android.gallery3d"
+        },
+        {
+          "pkg": "com.android.soundrecorder"
+        }
+      ]
+    },
+    {
+      "title": "--- Owner's choice: left ON for the next owner, commented out here ---",
+      "packages": [
+        {
+          "pkg": "com.android.bluetooth",
+          "note": "PROMPT.md keeps Bluetooth pairing; this unit uses the IR remote",
+          "optional": true
+        },
+        {
+          "pkg": "com.hisense.childlock",
+          "note": "VIDAA child lock (PIN); worth keeping on a TV with children",
+          "optional": true
+        },
+        {
+          "pkg": "com.jamdeo.tv.mediacenter",
+          "note": "media player, kept on this unit",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/hisense-40e2f/debloat.txt",
+    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
+  }
+}

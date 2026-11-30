@@ -1,0 +1,197 @@
+{
+  "schema": 1,
+  "id": "hisense-55d3kh",
+  "name": "Hisense 55D3KH",
+  "tested": {
+    "os": "Android 11",
+    "sdk": 30,
+    "build": null
+  },
+  "launcher": null,
+  "keep": [],
+  "groups": [
+    {
+      "title": "BATCH 1 — telemetry, reporting and the vendor push channel (lowest risk, start here)",
+      "packages": [
+        {
+          "pkg": "com.hisense.hitv.das",
+          "note": "DasApp: DataReportReceiver only"
+        },
+        {
+          "pkg": "com.hisense.platformreport",
+          "note": "usage/telemetry reporting"
+        },
+        {
+          "pkg": "com.hisense.service.hproxy",
+          "note": "LoopingService + network-change receiver, polls forever"
+        },
+        {
+          "pkg": "com.hisense.service.message",
+          "note": "HiMsgService, the vendor push channel"
+        }
+      ]
+    },
+    {
+      "title": "BATCH 2 — advertising and content feeds",
+      "packages": [
+        {
+          "pkg": "com.hisense.business.ad",
+          "note": "ad SDK"
+        },
+        {
+          "pkg": "com.hisense.service.ad",
+          "note": "ad service; registers a WatchingAccessibilityService"
+        },
+        {
+          "pkg": "com.hisense.tv.weather",
+          "note": "weather card, another content feed"
+        },
+        {
+          "pkg": "com.jamdeo.screensaver",
+          "note": "vendor ad screensaver"
+        }
+      ]
+    },
+    {
+      "title": "BATCH 3 — retail, hotel, factory and first-run leftovers",
+      "packages": [
+        {
+          "pkg": "com.hisense.demonstrate",
+          "note": "DbxDemo / multi-channel sound demo reels"
+        },
+        {
+          "pkg": "com.hisense.hotelmenu",
+          "note": "hotel mode menu"
+        },
+        {
+          "pkg": "com.jamdeo.tv.fte",
+          "note": "first-run wizard, already completed"
+        },
+        {
+          "pkg": "com.hisense.electronictutorial",
+          "note": "e-manual"
+        },
+        {
+          "pkg": "fusion.android.tv.demo",
+          "note": "retail demo shell: no launchable activity"
+        },
+        {
+          "pkg": "com.jamdeo.calendar",
+          "note": "vendor calendar, not the AOSP one"
+        },
+        {
+          "pkg": "com.android.dreams.basic",
+          "note": "AOSP screensaver it falls back to"
+        },
+        {
+          "pkg": "com.android.printspooler",
+          "note": "printing"
+        },
+        {
+          "pkg": "com.android.wallpaperbackup",
+          "note": "wallpaper backup agent"
+        }
+      ]
+    },
+    {
+      "title": "BATCH 4 — preloaded features nobody in this home used",
+      "packages": [
+        {
+          "pkg": "com.ju.miguvideoTV.cmcc",
+          "note": "Migu Video (咪咕视频) preload"
+        },
+        {
+          "pkg": "com.hisense.tv.videochat",
+          "note": "preloaded video chat"
+        },
+        {
+          "pkg": "com.hisense.tv.familyalbum",
+          "note": "family album"
+        },
+        {
+          "pkg": "com.hisense.tv.familycloud",
+          "note": "family cloud"
+        },
+        {
+          "pkg": "com.hisense.familymessage",
+          "note": "family message board"
+        },
+        {
+          "pkg": "com.hisense.nasservice",
+          "note": "vendor NAS background service"
+        },
+        {
+          "pkg": "com.hisense.nas.pt",
+          "note": "vendor NAS client"
+        },
+        {
+          "pkg": "com.hisense.pcm.share",
+          "note": "PC screen share"
+        },
+        {
+          "pkg": "com.hisense.multiscreen.screenhelper",
+          "note": "multi-screen helper"
+        },
+        {
+          "pkg": "com.ms.weshare",
+          "note": "weshare casting"
+        },
+        {
+          "pkg": "com.ms.ucast.ucastapp",
+          "note": "ucast casting"
+        },
+        {
+          "pkg": "com.hisense.childlock",
+          "note": "parental lock"
+        }
+      ]
+    },
+    {
+      "title": "BATCH 5 — the voice assistant stack (the OTA updater stays on in this list)",
+      "packages": [
+        {
+          "pkg": "com.keylab.speech.view.vidaa",
+          "note": "voice UI shell + secondscreen Home"
+        },
+        {
+          "pkg": "com.keylab.speech.core.vidaa",
+          "note": "speech core"
+        },
+        {
+          "pkg": "com.hisense.tv.aivirtualassistant",
+          "note": "AI virtual assistant character"
+        },
+        {
+          "pkg": "com.hisense.msvoicetome",
+          "note": "voice service"
+        },
+        {
+          "pkg": "com.hispeech.ai.area",
+          "note": "HiSpeech AI service"
+        },
+        {
+          "pkg": "com.intelligent.speech",
+          "note": "intelligent speech engine"
+        },
+        {
+          "pkg": "com.speech.enchatroom",
+          "note": "voice chat room"
+        },
+        {
+          "pkg": "com.aispeech.dui.dds.tvassistant",
+          "note": "TV assistant voice stub"
+        },
+        {
+          "pkg": "com.jamdeo.updateservice",
+          "note": "OTA updater: kept on in this shared list; this set has it off by the owner's choice",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/hisense-55d3kh/debloat.txt",
+    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
+  }
+}

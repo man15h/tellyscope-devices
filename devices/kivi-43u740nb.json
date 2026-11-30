@@ -1,0 +1,143 @@
+{
+  "schema": 1,
+  "id": "kivi-43u740nb",
+  "name": "KIVI 43U740NB",
+  "tested": {
+    "os": "Android TV 11",
+    "sdk": 30,
+    "build": null
+  },
+  "launcher": "com.google.android.tvlauncher",
+  "keep": [],
+  "groups": [
+    {
+      "title": "Telemetry, ads and recommendation rows",
+      "packages": [
+        {
+          "pkg": "tv.anoki.acr.controller",
+          "note": "Anoki automatic content recognition, persistent, starts at boot"
+        },
+        {
+          "pkg": "com.google.android.feedback"
+        },
+        {
+          "pkg": "com.google.android.partnersetup",
+          "note": "partner attribution"
+        },
+        {
+          "pkg": "android.autoinstalls.config.JVC",
+          "note": "Play Auto Install config: partner apps pushed after setup"
+        },
+        {
+          "pkg": "com.google.android.tvrecommendations",
+          "note": "recommendation rows on the stock home"
+        },
+        {
+          "pkg": "com.mstar.android.tv.disclaimercustomization",
+          "note": "store disclaimer screens"
+        },
+        {
+          "pkg": "com.google.android.apps.nbu.smartconnect.tv",
+          "note": "data-saver VPN service and data meter"
+        }
+      ]
+    },
+    {
+      "title": "Background services and Google extras",
+      "packages": [
+        {
+          "pkg": "com.google.android.play.games"
+        },
+        {
+          "pkg": "com.google.android.syncadapters.calendar"
+        },
+        {
+          "pkg": "com.android.providers.calendar"
+        },
+        {
+          "pkg": "com.android.printspooler"
+        }
+      ]
+    },
+    {
+      "title": "This set has these off by the owner's choice; uncomment the ones you don't use.",
+      "packages": [
+        {
+          "pkg": "com.google.android.backdrop",
+          "note": "Ambient screensaver; with launcher/ installed, point the screensaver at",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.youtube.tvmusic",
+          "note": "YouTube Music",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.katniss",
+          "note": "Google Assistant: the remote's mic button stops working",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.apps.mediashell",
+          "note": "Chromecast built-in",
+          "optional": true
+        },
+        {
+          "pkg": "com.amazon.amazonvideo.livingroom",
+          "note": "Prime Video",
+          "optional": true
+        },
+        {
+          "pkg": "com.megogo.application",
+          "note": "MEGOGO (preloaded)",
+          "optional": true
+        },
+        {
+          "pkg": "tv.sweet.tvplayer",
+          "note": "SWEET.TV (preloaded)",
+          "optional": true
+        },
+        {
+          "pkg": "kivi.media",
+          "note": "KIVI Media: KIVI's content portal, phone login, usage-stats access, launcher rows",
+          "optional": true
+        },
+        {
+          "pkg": "com.tvwebbrowserpaid.v22",
+          "note": "TV Web Browser (preloaded)",
+          "optional": true
+        },
+        {
+          "pkg": "com.hitv.explore",
+          "note": "HiTV Explore (preloaded)",
+          "optional": true
+        },
+        {
+          "pkg": "org.liskovsoft.androidtv.rukeyboard",
+          "note": "layouts for a physical keyboard; Gboard stays the on-screen keyboard",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "These two are flagged by disable.sh's TV-input check (TV_INPUT_HARDWARE, a preview input service), but on this",
+      "packages": [
+        {
+          "pkg": "org.videolan.vlc",
+          "note": "VLC (preloaded)",
+          "optional": true
+        },
+        {
+          "pkg": "com.mediatek.wwtv.mediaplayer",
+          "note": "USB photo and video player",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/kivi-43u740nb/debloat.txt",
+    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
+  }
+}

@@ -267,6 +267,10 @@
           "optional": true
         },
         {
+          "pkg": "com.sony.dtv.b2b.ipcontrolsettings",
+          "optional": true
+        },
+        {
           "pkg": "com.sony.dtv.b2b.frameworkextension",
           "optional": true
         },
@@ -308,11 +312,46 @@
           "optional": true
         }
       ]
+    },
+    {
+      "title": "XBR-65X900H (BRAVIA_VH1_UC, build S159): follow-up pass (2026-11-26; reboot-checked for partnersetup/tts, same-day check for the Sony leftovers, not yet lived with for days)",
+      "packages": [
+        {
+          "pkg": "com.google.android.partnersetup",
+          "note": "Google RLZ install-attribution provider",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.tts",
+          "note": "Google text-to-speech (unused with TalkBack off)",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.notificationcenter",
+          "note": "BRAVIA notifications inbox",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.QuickSetupCustomizer",
+          "note": "first-time setup customizer",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.customersupport.provider.res",
+          "note": "resource provider for disabled customersupport",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.serviceinformation",
+          "note": "Sony service/warranty info stub",
+          "optional": true
+        }
+      ]
     }
   ],
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-bravia-4k-vh1/debloat.txt",
-    "commit": "ddc3b2cdce299a5f30aa2da2437edc40f3cf6f2e"
+    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
   }
 }

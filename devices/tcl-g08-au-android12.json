@@ -85,7 +85,9 @@
           "pkg": "com.mediatek.support.webview"
         },
         {
-          "pkg": "com.mediatek.backgrounddetection"
+          "pkg": "com.mediatek.backgrounddetection",
+          "note": "KEEP: on the standby path; disabled, deep standby (STR) aborts (#4499)",
+          "optional": true
         },
         {
           "pkg": "com.mediatek.network"
@@ -139,6 +141,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-g08-au-android12/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
   }
 }
