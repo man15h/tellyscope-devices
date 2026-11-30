@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "tcl-55s450g",
-  "name": "TCL 55S450G",
+  "name": "TCL 55S450G / 55S450G-CA",
   "tested": {
     "os": "Android 11",
     "sdk": 30,
@@ -141,11 +141,101 @@
           "pkg": "com.google.android.apps.tv.launcherx"
         }
       ]
+    },
+    {
+      "title": "---- Optional: disabled on the second unit (55S450G-CA, same-day across four reboots) ----",
+      "packages": [
+        {
+          "pkg": "com.tcl.channelplus",
+          "note": "TCL FAST IPTV channels (leaves only com.tcl.tvinput hardware services)",
+          "optional": true
+        },
+        {
+          "pkg": "com.tcl.android.webview",
+          "note": "Unused TCL WebView (verify com.google.android.webview is active via dumpsys webviewupdate)",
+          "optional": true
+        },
+        {
+          "pkg": "org.chromium.webview_shell",
+          "note": "Chromium WebView developer test shell",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.apps.nbu.smartconnect.tv",
+          "note": "Google Smart Connect nearby / data saver stub",
+          "optional": true
+        },
+        {
+          "pkg": "com.android.camera2",
+          "note": "Phone camera app",
+          "optional": true
+        },
+        {
+          "pkg": "com.android.messaging",
+          "note": "Phone SMS/MMS app",
+          "optional": true
+        },
+        {
+          "pkg": "com.android.printspooler",
+          "note": "Print spooler",
+          "optional": true
+        },
+        {
+          "pkg": "com.android.dreams.basic",
+          "note": "Unused AOSP basic screensaver",
+          "optional": true
+        },
+        {
+          "pkg": "com.android.providers.calendar",
+          "note": "Calendar storage provider",
+          "optional": true
+        },
+        {
+          "pkg": "com.android.providers.contacts",
+          "note": "Contacts storage provider",
+          "optional": true
+        },
+        {
+          "pkg": "com.android.providers.userdictionary",
+          "note": "User dictionary stub",
+          "optional": true
+        },
+        {
+          "pkg": "com.android.settings.intelligence",
+          "note": "Settings search suggestions stub",
+          "optional": true
+        },
+        {
+          "pkg": "com.android.hotspot2.osulogin",
+          "note": "Carrier Passpoint / Hotspot 2.0 stub",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.marvin.talkback",
+          "note": "TalkBack screen reader (keep if needed)",
+          "optional": true
+        },
+        {
+          "pkg": "com.netflix.ninja",
+          "note": "Netflix",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.youtube.tvmusic",
+          "note": "YouTube Music",
+          "optional": true
+        },
+        {
+          "pkg": "com.tcl.browser",
+          "note": "TCL web browser",
+          "optional": true
+        }
+      ]
     }
   ],
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-55s450g/debloat.txt",
-    "commit": "ddc3b2cdce299a5f30aa2da2437edc40f3cf6f2e"
+    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
   }
 }

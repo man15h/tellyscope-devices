@@ -87,7 +87,9 @@
           "note": "AirPlay daemon; keep it for AirPlay if com.mediatek.AirplayAPK is there"
         },
         {
-          "pkg": "com.mediatek.backgrounddetection"
+          "pkg": "com.mediatek.backgrounddetection",
+          "note": "KEEP: on the standby path; disabled, deep standby (STR) aborts (#4499)",
+          "optional": true
         },
         {
           "pkg": "com.mediatek.network"
@@ -172,6 +174,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-g08-eu-android12/debloat.txt",
-    "commit": "76a9312cd9ac378fc8698f31427805af32c6f965"
+    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
   }
 }

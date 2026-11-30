@@ -1,0 +1,144 @@
+{
+  "schema": 1,
+  "id": "bpl-32h-e5341",
+  "name": "BPL 32H-E5341",
+  "tested": {
+    "os": "Android TV 11",
+    "sdk": 30,
+    "build": null
+  },
+  "launcher": "com.google.android.apps.tv.launcherx",
+  "keep": [],
+  "groups": [
+    {
+      "title": "Partner auto-installs, feedback and attribution",
+      "packages": [
+        {
+          "pkg": "android.autoinstalls.config.google.gtvpai",
+          "note": "silently installs partner apps through Play"
+        },
+        {
+          "pkg": "com.google.android.partnersetup",
+          "note": "partner-app attribution / referrer"
+        },
+        {
+          "pkg": "com.google.android.feedback",
+          "note": "Google feedback reporter"
+        }
+      ]
+    },
+    {
+      "title": "Vendor (Changhong / Homwee) store, help and app updater",
+      "packages": [
+        {
+          "pkg": "com.homwee.store",
+          "note": "Changhong store and retail-demo service, not the Play Store"
+        },
+        {
+          "pkg": "com.homwee.help",
+          "note": "help app"
+        },
+        {
+          "pkg": "com.homwee.upgrade",
+          "note": "vendor app updater, not the firmware; the Play Store still updates apps"
+        }
+      ]
+    },
+    {
+      "title": "Background services and setup leftovers",
+      "packages": [
+        {
+          "pkg": "com.google.android.apps.nbu.smartconnect.tv",
+          "note": "Google data-saver VPN service, starts at boot"
+        },
+        {
+          "pkg": "com.mstar.android.tv.disclaimercustomization",
+          "note": "disclaimer screen used only by first-run setup"
+        },
+        {
+          "pkg": "com.google.android.syncadapters.calendar",
+          "note": "calendar sync"
+        },
+        {
+          "pkg": "com.android.printspooler",
+          "note": "printing"
+        }
+      ]
+    },
+    {
+      "title": "Preloaded apps",
+      "packages": [
+        {
+          "pkg": "com.google.android.play.games",
+          "note": "Play Games"
+        },
+        {
+          "pkg": "com.google.android.apps.tv.dreamx",
+          "note": "ambient screensaver, mixes in promos; switch the screensaver first (see above)"
+        }
+      ]
+    },
+    {
+      "title": "First-run wizard. Its RecoveryActivity takes Home once launcherx is gone. It can own the saved Wi-Fi",
+      "packages": [
+        {
+          "pkg": "com.google.android.tungsten.setupwraith"
+        }
+      ]
+    },
+    {
+      "title": "Personal choice. This set has these off; uncomment the ones you don't use.",
+      "packages": [
+        {
+          "pkg": "com.google.android.katniss",
+          "note": "Google Assistant (the remote's mic button stops working)",
+          "optional": true
+        },
+        {
+          "pkg": "com.homwee.multiscreenshare",
+          "note": "screen mirroring (Miracast)",
+          "optional": true
+        },
+        {
+          "pkg": "com.homwee.mmp.screenshare",
+          "note": "AirPlay / screen share",
+          "optional": true
+        },
+        {
+          "pkg": "com.mediatek.androidbox",
+          "note": "MediaTek Miracast sink (WFDSinkTest)",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.videos",
+          "note": "Google TV / Play Movies store; also feeds the Google TV home",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.youtube.tvmusic",
+          "note": "YouTube Music (kept on this set)",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.apps.mediashell",
+          "note": "Chromecast built-in (kept on this set)",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Stock launcher, replaced by launcher/. Left to launcher/build-and-install.sh, which disables it only after",
+      "packages": [
+        {
+          "pkg": "com.google.android.apps.tv.launcherx",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/bpl-32h-e5341/debloat.txt",
+    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
+  }
+}

@@ -56,7 +56,7 @@
         },
         {
           "pkg": "com.tcl.interactive",
-          "note": "TCL TIAS background service"
+          "note": "TCL TIAS background service; also Live TV's HbbTV, which the 43T69C"
         },
         {
           "pkg": "com.tcl.messagebox",
@@ -205,11 +205,31 @@
           "optional": true
         }
       ]
+    },
+    {
+      "title": "Extras, disabled on the 43T69C unit (Italy); left commented here, as they are features some households use",
+      "packages": [
+        {
+          "pkg": "com.google.android.youtube.tv",
+          "note": "YouTube; that unit uses SmartTube, with the remote's YouTube key mapped to it",
+          "optional": true
+        },
+        {
+          "pkg": "com.tcl.airplay2",
+          "note": "AirPlay",
+          "optional": true
+        },
+        {
+          "pkg": "com.realtek.airplay2",
+          "note": "AirPlay receiver (Realtek)",
+          "optional": true
+        }
+      ]
     }
   ],
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-55p7k/debloat.txt",
-    "commit": "3c122bc073f7a9a83de251621e6e31d90dd96109"
+    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
   }
 }
