@@ -186,11 +186,113 @@
           "optional": true
         }
       ]
+    },
+    {
+      "title": "KJ-48A9S (Japan) only, disabled by choice and restart-checked there. Uncomment to use them.",
+      "packages": [
+        {
+          "pkg": "com.sony.dtv.b2b.prosettings",
+          "note": "professional mode settings",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.b2b.importexport",
+          "note": "professional mode import/export",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.b2b.noderuntime.normal",
+          "note": "hotel-mode Node.js runtime",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.b2b.noderuntime.privilege",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.b2b.noderuntimeextension.node_20_11_1",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.sonyloglevelsettingsys",
+          "note": "system log level tool",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.smartmediaapp",
+          "note": "Sony media promo app",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.frame",
+          "note": "photo frame",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.helpguidecontents",
+          "note": "on-screen help guide",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.osat.music",
+          "note": "Sony music player (plays music from USB)",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.actvilaplayer",
+          "note": "acTVila player (Japanese video service, closed)",
+          "optional": true
+        },
+        {
+          "pkg": "jp.sony.regbravia",
+          "note": "Japanese product registration",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.huey.dlna.renderersettings",
+          "note": "DLNA renderer settings (the drive is still found without it)",
+          "optional": true
+        },
+        {
+          "pkg": "com.sonyericsson.dlna",
+          "note": "DLNA media sharing (the drive is still found without it)",
+          "optional": true
+        },
+        {
+          "pkg": "com.mediatek.wfd",
+          "note": "Miracast",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.networkapp.wifidirect",
+          "note": "Wi-Fi Direct",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "KJ-48A9S (Japan), five more, 2026-12-01: added one at a time, with a restart and checks after each (the USB",
+      "packages": [
+        {
+          "pkg": "com.sony.dtv.interactivetvutil.output",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.notificationcenter",
+          "note": "Sony's Notifications screen",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.interactivetvutil",
+          "note": "action and log collectors; persistent",
+          "optional": true
+        }
+      ]
     }
   ],
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-bravia-4k-ur3/debloat.txt",
-    "commit": "c2d6e79381add9daa83e116882f6d6b130dc4a73"
+    "commit": "b3ba652f81ef752d45ac93a950dd9256a09b3ada"
   }
 }

@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "id": "tcl-55s450g",
-  "name": "TCL 55S450G / 55S450G-CA",
+  "name": "TCL 55S450G / 55S450G-CA / 43S450G",
   "tested": {
     "os": "Android 11",
     "sdk": 30,
@@ -229,6 +229,21 @@
           "pkg": "com.tcl.browser",
           "note": "TCL web browser",
           "optional": true
+        },
+        {
+          "pkg": "com.sling",
+          "note": "Sling TV (off by choice on the US 43S450G)",
+          "optional": true
+        },
+        {
+          "pkg": "com.espn.score_center",
+          "note": "ESPN (off by choice on the US 43S450G)",
+          "optional": true
+        },
+        {
+          "pkg": "com.hulu.livingroomplus",
+          "note": "Hulu (off by choice on the US 43S450G)",
+          "optional": true
         }
       ]
     }
@@ -236,6 +251,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-55s450g/debloat.txt",
-    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
+    "commit": "b3ba652f81ef752d45ac93a950dd9256a09b3ada"
   }
 }

@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "id": "benq-gp520",
+  "name": "BenQ GP520 projector",
+  "tested": {
+    "os": "Android TV 11",
+    "sdk": 30,
+    "build": null
+  },
+  "launcher": "com.google.android.apps.tv.launcherx",
+  "keep": [],
+  "groups": [
+    {
+      "title": "Batch 1: telemetry and partner plumbing",
+      "packages": [
+        {
+          "pkg": "com.google.android.feedback"
+        },
+        {
+          "pkg": "com.google.android.partnersetup",
+          "note": "Google partner attribution pings"
+        }
+      ]
+    },
+    {
+      "title": "Batch 2: unused system extras",
+      "packages": [
+        {
+          "pkg": "com.google.android.apps.tv.dreamx",
+          "note": "Google TV ambient mode"
+        },
+        {
+          "pkg": "com.android.printspooler",
+          "note": "printing; nothing on a projector prints"
+        },
+        {
+          "pkg": "com.google.android.play.games"
+        }
+      ]
+    },
+    {
+      "title": "This set has these off; uncomment the ones you don't use.",
+      "packages": [
+        {
+          "pkg": "com.amazon.amazonvideo.livingroom",
+          "note": "Prime Video; the remote's Prime Video button then does nothing",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.youtube.tvmusic",
+          "note": "YouTube Music",
+          "optional": true
+        },
+        {
+          "pkg": "uk.co.freeview.tifbridge",
+          "note": "Freeview (UK) TV input bridge; only off because the owner has no use for it",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Batch 3: launcher handover. setupwraith's RecoveryActivity claims HOME behind launcherx and takes Home once",
+      "packages": [
+        {
+          "pkg": "com.google.android.tungsten.setupwraith"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/benq-gp520/debloat.txt",
+    "commit": "b3ba652f81ef752d45ac93a950dd9256a09b3ada"
+  }
+}

@@ -1,0 +1,191 @@
+{
+  "schema": 1,
+  "id": "tcl-55c765",
+  "name": "TCL 55C765X1",
+  "tested": {
+    "os": "Android 14",
+    "sdk": 34,
+    "build": null
+  },
+  "launcher": "com.google.android.apps.tv.launcherx",
+  "keep": [],
+  "groups": [
+    {
+      "title": "TCL promo, push messages, content rows and store demo",
+      "packages": [
+        {
+          "pkg": "com.tcl.messagebox",
+          "note": "TCL pushed messages and promos"
+        },
+        {
+          "pkg": "com.tcl.esticker",
+          "note": "retail-demo sticker"
+        },
+        {
+          "pkg": "com.tcl.exhibit",
+          "note": "store demo"
+        },
+        {
+          "pkg": "com.tcl.tv.tclhome_passive",
+          "note": "TCL content pushed to the home screen at boot"
+        },
+        {
+          "pkg": "com.tcl.waterfall.overseas",
+          "note": "TCL Channel / content waterfall (the TCL Channel key opens it)"
+        },
+        {
+          "pkg": "com.tcl.channelplus",
+          "note": "TCL Live FAST channels (a Live TV input)"
+        },
+        {
+          "pkg": "com.tcl.usercenter",
+          "note": "TCL account"
+        },
+        {
+          "pkg": "com.tcl.guard",
+          "note": "TCL \"app manager\" / cleaner"
+        },
+        {
+          "pkg": "com.tcl.dashboard",
+          "note": "TCL Home panel and its promos (the TCL Home key opens it)"
+        }
+      ]
+    },
+    {
+      "title": "Telemetry, diagnostics and Android 14 ad / privacy services",
+      "packages": [
+        {
+          "pkg": "com.tcl.logkit",
+          "note": "log capture"
+        },
+        {
+          "pkg": "com.google.android.feedback"
+        },
+        {
+          "pkg": "com.android.tv.feedbackconsent"
+        },
+        {
+          "pkg": "com.android.adservices.api",
+          "note": "Privacy Sandbox"
+        },
+        {
+          "pkg": "com.android.ondevicepersonalization.services"
+        },
+        {
+          "pkg": "com.android.federatedcompute.services"
+        },
+        {
+          "pkg": "com.mediatek.backgrounddetection",
+          "note": "KEEP: on the standby path; disabled, deep standby (STR) aborts (#4499)",
+          "optional": true
+        },
+        {
+          "pkg": "com.mediatek.network",
+          "note": "Mediatek network monitor leftover"
+        }
+      ]
+    },
+    {
+      "title": "Extras nobody asked for",
+      "packages": [
+        {
+          "pkg": "com.tcl.ocean.instructions",
+          "note": "on-TV manual"
+        },
+        {
+          "pkg": "com.tcl.repairguide",
+          "note": "self-diagnosis"
+        },
+        {
+          "pkg": "com.android.printspooler"
+        },
+        {
+          "pkg": "com.google.android.syncadapters.calendar"
+        },
+        {
+          "pkg": "com.google.android.onetimeinitializer"
+        },
+        {
+          "pkg": "com.tcl.hearaid",
+          "note": "hearing test"
+        },
+        {
+          "pkg": "com.tcl.smartalexa",
+          "note": "Alexa"
+        }
+      ]
+    },
+    {
+      "title": "Duplicate webviews (com.google.android.webview is the active one)",
+      "packages": [
+        {
+          "pkg": "com.tcl.android.webview"
+        },
+        {
+          "pkg": "com.mediatek.support.webview"
+        }
+      ]
+    },
+    {
+      "title": "Optional, tested off on this set: uncomment if you don't use them",
+      "packages": [
+        {
+          "pkg": "com.tcl.t_solo",
+          "note": "Bluetooth \"listen alone\" (headphones while the speakers stay on)",
+          "optional": true
+        },
+        {
+          "pkg": "com.tcl.ui_mediaCenter",
+          "note": "USB / DLNA media player (\"Media Player\" in the Source panel)",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Streaming apps: this set has these off; uncomment the ones you don't use",
+      "packages": [
+        {
+          "pkg": "com.google.android.videos",
+          "note": "Google TV / Play Movies storefront",
+          "optional": true
+        },
+        {
+          "pkg": "com.amazon.amazonvideo.livingroom",
+          "note": "Prime Video",
+          "optional": true
+        },
+        {
+          "pkg": "tv.wuaki.apptv",
+          "note": "Rakuten TV",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.youtube.tvunplugged",
+          "note": "YouTube TV (YouTube and YouTube Music are separate apps)",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Stock launcher, off once the new launcher is Home (launcher/build-and-install.sh does it)",
+      "packages": [
+        {
+          "pkg": "com.google.android.apps.tv.launcherx"
+        }
+      ]
+    },
+    {
+      "title": "Second Home claimant: off while launcherx was still Home (saved Wi-Fi owned by the system, not by it)",
+      "packages": [
+        {
+          "pkg": "com.google.android.tungsten.setupwraith"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/tcl-55c765/debloat.txt",
+    "commit": "b3ba652f81ef752d45ac93a950dd9256a09b3ada"
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "id": "philips-75pus8303",
+  "name": "Philips 75PUS8303/12",
+  "tested": {
+    "os": "Android TV 8.0.0",
+    "sdk": 26,
+    "build": null
+  },
+  "launcher": "com.google.android.tvlauncher",
+  "keep": [],
+  "groups": [
+    {
+      "title": "Google feedback, tutorials and recommendation rows (as philips-65pus8102)",
+      "packages": [
+        {
+          "pkg": "com.google.android.feedback",
+          "note": "Market Feedback Agent"
+        },
+        {
+          "pkg": "com.google.android.tvtutorials",
+          "note": "Android TV first-run tutorials"
+        },
+        {
+          "pkg": "com.google.android.tvrecommendations",
+          "note": "Android TV recommendations/content rows"
+        },
+        {
+          "pkg": "com.google.android.leanbacklauncher.recommendations"
+        }
+      ]
+    },
+    {
+      "title": "Philips promotion and telemetry",
+      "packages": [
+        {
+          "pkg": "org.droidtv.demome",
+          "note": "Retail demo mode (TV_INPUT_HARDWARE, see header)"
+        },
+        {
+          "pkg": "org.droidtv.nettvrecommender",
+          "note": "Philips NetTV / Top Picks recommendation row"
+        },
+        {
+          "pkg": "org.droidtv.usagelogger",
+          "note": "Usage and keypress telemetry (TV_INPUT_HARDWARE, see header)"
+        },
+        {
+          "pkg": "org.droidtv.candeebug",
+          "note": "\"DAC\" analytics uploader"
+        },
+        {
+          "pkg": "org.droidtv.gel",
+          "note": "\"GEL\" metrics collector, runs inside the candeebug process"
+        },
+        {
+          "pkg": "org.droidtv.tv.frameworklogger",
+          "note": "Reboot reasons and firmware-install records for the Philips logger"
+        },
+        {
+          "pkg": "tv.inscape.tvclient.inscapeacr",
+          "note": "\"Inscape\" ACR client: identifies what is on screen, HDMI included"
+        },
+        {
+          "pkg": "org.droidtv.sticker",
+          "note": "Feature promo stickers and banners"
+        },
+        {
+          "pkg": "org.droidtv.twittershare",
+          "note": "Twitter share sheet"
+        }
+      ]
+    },
+    {
+      "title": "Philips NetTV app store (Play Store replaces it)",
+      "packages": [
+        {
+          "pkg": "org.droidtv.nettv.market",
+          "note": "NetTV app gallery (\"Philips TV Collection\" tile)"
+        },
+        {
+          "pkg": "org.droidtv.nettvapps",
+          "note": "NetTV preload installer"
+        },
+        {
+          "pkg": "org.droidtv.nettv_launcherapp",
+          "note": "NetTV app launcher entry"
+        },
+        {
+          "pkg": "org.droidtv.nettvregistration",
+          "note": "Philips account registration for NetTV (NetTV apps need it)"
+        }
+      ]
+    },
+    {
+      "title": "Preinstalled NetTV web apps on this DACH unit (labels from the APKs; comment out any you use)",
+      "packages": [
+        {
+          "pkg": "org.droidtv.nettvapp1814",
+          "note": "ARTE (the Play Store app tv.arte.plus7 replaces it)"
+        },
+        {
+          "pkg": "org.droidtv.nettvapp1984",
+          "note": "Dailymotion"
+        },
+        {
+          "pkg": "org.droidtv.nettvapp3093",
+          "note": "ARD Mediathek (Play Store app exists)"
+        },
+        {
+          "pkg": "org.droidtv.nettvapp3463",
+          "note": "videociety"
+        },
+        {
+          "pkg": "org.droidtv.nettvapp3814",
+          "note": "TV5Monde"
+        },
+        {
+          "pkg": "org.droidtv.nettvapp3983",
+          "note": "Rakuten TV"
+        },
+        {
+          "pkg": "org.droidtv.nettvapp4105",
+          "note": "NewMoove"
+        },
+        {
+          "pkg": "org.droidtv.nettvapp4470",
+          "note": "Flimmit"
+        },
+        {
+          "pkg": "org.droidtv.nettvapp4546",
+          "note": "Megogo HD"
+        },
+        {
+          "pkg": "org.droidtv.nettvapp4768",
+          "note": "France24"
+        },
+        {
+          "pkg": "org.droidtv.nettvapp4771",
+          "note": "Divan.TV"
+        },
+        {
+          "pkg": "org.droidtv.nettvapp4836",
+          "note": "Social TV"
+        },
+        {
+          "pkg": "org.droidtv.nettvapp5225",
+          "note": "Filmbox Live"
+        },
+        {
+          "pkg": "org.droidtv.nettvapp5326",
+          "note": "Toon Goggles"
+        },
+        {
+          "pkg": "org.droidtv.nettvapp5512",
+          "note": "Fishing TV"
+        }
+      ]
+    },
+    {
+      "title": "Preinstalled apps, off by choice (the user-data ones were installed by org.droidtv.nettvapps/nettv.market)",
+      "packages": [
+        {
+          "pkg": "com.gameloft.android.HEP.GloftANHP",
+          "note": "Gameloft game preload"
+        },
+        {
+          "pkg": "com.media.playcast.PHILIPS.MTK",
+          "note": "GameFly Streaming"
+        },
+        {
+          "pkg": "com.mgmedia.androidApp",
+          "note": "CHILI"
+        },
+        {
+          "pkg": "com.tellybean.kahuna.client",
+          "note": "Tellybean video calls"
+        },
+        {
+          "pkg": "com.ted.android.tv",
+          "note": "TED"
+        },
+        {
+          "pkg": "com.opera.sdk.example",
+          "note": "Opera TV SDK sample app"
+        },
+        {
+          "pkg": "com.google.android.play.games",
+          "note": "Google Play Games"
+        },
+        {
+          "pkg": "com.google.android.music",
+          "note": "Google Play Music (service discontinued)"
+        },
+        {
+          "pkg": "com.google.android.videos",
+          "note": "Google Play Movies & TV"
+        }
+      ]
+    },
+    {
+      "title": "Voice assistants, off by choice: the remote's microphone button does nothing afterwards",
+      "packages": [
+        {
+          "pkg": "com.google.android.katniss",
+          "note": "Google Assistant / voice search"
+        },
+        {
+          "pkg": "com.google.android.speech.pumpkin",
+          "note": "offline hotword and speech parser"
+        },
+        {
+          "pkg": "org.droidtv.amazonalexa",
+          "note": "Alexa"
+        }
+      ]
+    },
+    {
+      "title": "Firmware updater: the owner turned it off (the last release for this platform came in December 2021), but",
+      "packages": [
+        {
+          "pkg": "org.droidtv.oad",
+          "note": "Network firmware update (com.easy.oad, USB update, kept)",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/philips-75pus8303/debloat.txt",
+    "commit": "b3ba652f81ef752d45ac93a950dd9256a09b3ada"
+  }
+}

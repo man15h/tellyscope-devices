@@ -88,7 +88,8 @@
         },
         {
           "pkg": "com.amazon.ftvspatial",
-          "note": "presence and indoor-location sensing (SensorDataReceiver, IlsProximityReceiver)"
+          "note": "presence and indoor-location sensing; left enabled after the 8.1.8.6",
+          "optional": true
         }
       ]
     },
@@ -281,6 +282,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/amazon-fire-tv-stick-4k-2023/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "b3ba652f81ef752d45ac93a950dd9256a09b3ada"
   }
 }
