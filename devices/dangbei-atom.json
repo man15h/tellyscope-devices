@@ -1,0 +1,147 @@
+{
+  "schema": 1,
+  "id": "dangbei-atom",
+  "name": "Dangbei Atom laser projector",
+  "tested": {
+    "os": "Android 11",
+    "sdk": 30,
+    "build": null
+  },
+  "launcher": "com.google.android.apps.tv.launcherx",
+  "keep": [],
+  "groups": [
+    {
+      "title": "Batch 1: Google telemetry and partner plumbing",
+      "packages": [
+        {
+          "pkg": "com.google.android.feedback"
+        },
+        {
+          "pkg": "com.google.android.partnersetup",
+          "note": "Google partner attribution pings"
+        },
+        {
+          "pkg": "android.autoinstalls.config.google.gtvpai",
+          "note": "Play auto-install of partner apps"
+        },
+        {
+          "pkg": "com.mstar.android.tv.disclaimercustomization",
+          "note": "setup-only disclaimer screen"
+        },
+        {
+          "pkg": "com.google.android.apps.nbu.smartconnect.tv",
+          "note": "Google TV data meter / connectivity add-on, phenotype hooks (added later)"
+        }
+      ]
+    },
+    {
+      "title": "Batch 2: preloaded and streaming apps (owner's choice)",
+      "packages": [
+        {
+          "pkg": "com.netflix.ninja",
+          "optional": true
+        },
+        {
+          "pkg": "com.amazon.amazonvideo.livingroom",
+          "note": "Prime Video",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.youtube.tvmusic",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.youtube.tv",
+          "note": "replaced by another YouTube client (added later)",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.videos",
+          "note": "Google TV / Play Movies",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.play.games",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.tts"
+        },
+        {
+          "pkg": "com.dangbei.lerad.videoposter",
+          "note": "Dangbei's local video player / poster wall"
+        },
+        {
+          "pkg": "com.google.android.marvin.talkback",
+          "note": "disabled here, but the firmware re-enables it at every boot",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Batch 3: Google services (owner's choice)",
+      "packages": [
+        {
+          "pkg": "com.google.android.katniss",
+          "note": "Assistant and voice search"
+        },
+        {
+          "pkg": "com.google.android.apps.mediashell",
+          "note": "Chromecast built-in (casting also needs setupwraith)"
+        },
+        {
+          "pkg": "com.google.android.tv.remote.service",
+          "note": "phone remote; disabled here, re-enabled at every boot",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Batch 4: projector extras (owner's choice)",
+      "packages": [
+        {
+          "pkg": "com.sdmc.bluetoothspeaker",
+          "note": "\"use the projector as a Bluetooth speaker\" mode"
+        },
+        {
+          "pkg": "com.mediatek.tv.freeviewplay",
+          "note": "UK Freeview Play; persistent, its process runs until the next boot"
+        },
+        {
+          "pkg": "com.dangs.factorytest",
+          "note": "factory test, triggered when a USB stick is mounted"
+        },
+        {
+          "pkg": "com.mediatek.wwtv.mediaplayer",
+          "note": "USB media player; asks for TV_INPUT_HARDWARE, see header",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Batch 5: Google ambient mode screensaver (replaced by the launcher's clock screensaver, see header)",
+      "packages": [
+        {
+          "pkg": "com.google.android.apps.tv.dreamx"
+        }
+      ]
+    },
+    {
+      "title": "Batch 6: launcher handover. setupwraith's RecoveryActivity takes Home once launcherx is off; check who owns",
+      "packages": [
+        {
+          "pkg": "com.google.android.apps.tv.launcherx",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.tungsten.setupwraith"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/dangbei-atom/debloat.txt",
+    "commit": "b3ba652f81ef752d45ac93a950dd9256a09b3ada"
+  }
+}

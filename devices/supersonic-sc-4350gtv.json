@@ -1,0 +1,105 @@
+{
+  "schema": 1,
+  "id": "supersonic-sc-4350gtv",
+  "name": "Supersonic SC-4350GTV",
+  "tested": {
+    "os": "Android 14",
+    "sdk": 34,
+    "build": null
+  },
+  "launcher": "com.google.android.tvlauncher",
+  "keep": [],
+  "groups": [
+    {
+      "title": "Retail demo / store mode",
+      "packages": [
+        {
+          "pkg": "fusion.android.tv.demo"
+        }
+      ]
+    },
+    {
+      "title": "Google feedback / recommendations",
+      "packages": [
+        {
+          "pkg": "com.google.android.feedback"
+        },
+        {
+          "pkg": "com.google.android.tvrecommendations"
+        }
+      ]
+    },
+    {
+      "title": "Optional Google Apps",
+      "packages": [
+        {
+          "pkg": "com.google.android.videos"
+        },
+        {
+          "pkg": "com.google.android.play.games"
+        },
+        {
+          "pkg": "com.google.android.youtube.tvmusic"
+        },
+        {
+          "pkg": "com.google.android.backdrop"
+        }
+      ]
+    },
+    {
+      "title": "Unused Google / Android system utils",
+      "packages": [
+        {
+          "pkg": "com.android.printspooler"
+        },
+        {
+          "pkg": "com.android.htmlviewer"
+        },
+        {
+          "pkg": "com.google.android.marvin.talkback"
+        },
+        {
+          "pkg": "com.android.settings.intelligence"
+        }
+      ]
+    },
+    {
+      "title": "Calendar services",
+      "packages": [
+        {
+          "pkg": "com.android.providers.calendar"
+        },
+        {
+          "pkg": "com.google.android.syncadapters.calendar"
+        }
+      ]
+    },
+    {
+      "title": "Manufacturer apps / Service utils",
+      "packages": [
+        {
+          "pkg": "com.expressluck.tvhelpmanual"
+        },
+        {
+          "pkg": "com.at.factory.factorymanager"
+        },
+        {
+          "pkg": "com.at.factory.androidtvaidlservice"
+        }
+      ]
+    },
+    {
+      "title": "Unwanted apps",
+      "packages": [
+        {
+          "pkg": "air.com.vudu.air.DownloaderTablet"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/supersonic-sc-4350gtv/debloat.txt",
+    "commit": "b3ba652f81ef752d45ac93a950dd9256a09b3ada"
+  }
+}
