@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "id": "walton-gsmart-2ktv",
+  "name": "WALTON GSMART 2KTV",
+  "tested": {
+    "os": "Android TV 14",
+    "sdk": null,
+    "build": null
+  },
+  "launcher": null,
+  "keep": [],
+  "groups": [
+    {
+      "title": "Android advertising, personalisation and feedback services",
+      "packages": [
+        {
+          "pkg": "com.android.adservices.api"
+        },
+        {
+          "pkg": "com.android.ondevicepersonalization.services"
+        },
+        {
+          "pkg": "com.android.federatedcompute.services"
+        },
+        {
+          "pkg": "com.android.tv.feedbackconsent"
+        },
+        {
+          "pkg": "com.google.android.feedback"
+        },
+        {
+          "pkg": "com.google.android.partnersetup"
+        }
+      ]
+    },
+    {
+      "title": "Manufacturer recommendations, demo and utility apps",
+      "packages": [
+        {
+          "pkg": "com.smartdevice.recommendation"
+        },
+        {
+          "pkg": "com.smartdevice.leanbacklauncher.customizer",
+          "note": "customizer for the stock launcher"
+        },
+        {
+          "pkg": "com.Smartdevice.emanual",
+          "note": "electronic manual"
+        },
+        {
+          "pkg": "com.smartdevice.recordactivation",
+          "note": "RecordActivation app"
+        },
+        {
+          "pkg": "com.smartdevice.dailymanage",
+          "note": "DailyManage app and boot receiver"
+        },
+        {
+          "pkg": "com.coocaa.demonow.lightining",
+          "note": "DemoNow content player"
+        },
+        {
+          "pkg": "fusion.android.tv.demo",
+          "note": "EPOP retail demo player"
+        },
+        {
+          "pkg": "com.smartdevice.aftersale",
+          "note": "includes USB-to-RS232 after-sales service"
+        },
+        {
+          "pkg": "com.smartdevice.dailyshortcut",
+          "note": "receives GLOBAL_BUTTON; re-enable if remote shortcuts fail",
+          "optional": true
+        },
+        {
+          "pkg": "com.smartdevice.myapp",
+          "note": "receives the vendor My App key event",
+          "optional": true
+        },
+        {
+          "pkg": "com.smartdevice.dtv.icast",
+          "note": "AirPlay/DLNA receiver; this owner chose to disable it",
+          "optional": true
+        },
+        {
+          "pkg": "com.mstar.android.tv.disclaimercustomization",
+          "note": "vendor disclaimer activity; not a TV input service here"
+        },
+        {
+          "pkg": "com.smartdevice.factory",
+          "note": "factory service; never launch to inspect"
+        },
+        {
+          "pkg": "mediatek.factorymenu.ui",
+          "note": "factory menu; never launch to inspect"
+        }
+      ]
+    },
+    {
+      "title": "The owner had these off; uncomment only the apps you do not use",
+      "packages": [
+        {
+          "pkg": "com.netflix.ninja",
+          "note": "already disabled on the tested TV",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.youtube.tvmusic",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.play.games"
+        }
+      ]
+    },
+    {
+      "title": "Accessibility and alternate input apps",
+      "packages": [
+        {
+          "pkg": "com.google.android.marvin.talkback",
+          "note": "optional accessibility service",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.tts",
+          "note": "speech output; keep unless you know you do not need it",
+          "optional": true
+        },
+        {
+          "pkg": "org.liskovsoft.androidtv.rukeyboard",
+          "note": "Gboard is the active on-screen keyboard on this set",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "The stock Google TV launcher; only disable after the replacement is Home",
+      "packages": [
+        {
+          "pkg": "com.google.android.apps.tv.launcherx"
+        }
+      ]
+    },
+    {
+      "title": "Google TV first-run setup wizard; the saved Wi-Fi network was rejoined before it was disabled",
+      "packages": [
+        {
+          "pkg": "com.google.android.tungsten.setupwraith"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/walton-gsmart-2ktv/debloat.txt",
+    "commit": "4f3576552871be4485e3e093220687adbc576028"
+  }
+}

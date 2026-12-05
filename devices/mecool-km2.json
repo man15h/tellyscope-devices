@@ -1,0 +1,85 @@
+{
+  "schema": 1,
+  "id": "mecool-km2",
+  "name": "MECOOL KM2",
+  "tested": {
+    "os": "Android TV 14",
+    "sdk": 34,
+    "build": null
+  },
+  "launcher": "com.google.android.tvlauncher",
+  "keep": [],
+  "groups": [
+    {
+      "title": "Telemetry, ads and recommendations",
+      "packages": [
+        {
+          "pkg": "com.google.android.tvrecommendations",
+          "note": "re-enabled by the firmware at boot, see the header"
+        },
+        {
+          "pkg": "com.google.android.feedback"
+        },
+        {
+          "pkg": "com.google.android.partnersetup"
+        },
+        {
+          "pkg": "com.android.adservices.api",
+          "note": "Privacy Sandbox ad services"
+        },
+        {
+          "pkg": "com.android.ondevicepersonalization.services"
+        },
+        {
+          "pkg": "com.android.federatedcompute.services"
+        }
+      ]
+    },
+    {
+      "title": "Stock home with sponsored rows",
+      "packages": [
+        {
+          "pkg": "com.google.android.tvlauncher"
+        }
+      ]
+    },
+    {
+      "title": "Preloaded apps and services (comment out what you use)",
+      "packages": [
+        {
+          "pkg": "com.netflix.ninja"
+        },
+        {
+          "pkg": "com.netflix.tokenmanager"
+        },
+        {
+          "pkg": "com.google.android.katniss",
+          "note": "Google Assistant and voice search"
+        },
+        {
+          "pkg": "com.google.android.play.games"
+        },
+        {
+          "pkg": "com.android.printspooler"
+        },
+        {
+          "pkg": "com.google.android.syncadapters.calendar"
+        }
+      ]
+    },
+    {
+      "title": "Firmware updater: better left enabled (kept enabled on both tested units).",
+      "packages": [
+        {
+          "pkg": "com.sdt.strong.leaps1.ota.update",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/mecool-km2/debloat.txt",
+    "commit": "4f3576552871be4485e3e093220687adbc576028"
+  }
+}

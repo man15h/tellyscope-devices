@@ -1,0 +1,86 @@
+{
+  "schema": 1,
+  "id": "benq-e65-730",
+  "name": "BenQ E65-730",
+  "tested": {
+    "os": "Android TV 11",
+    "sdk": 30,
+    "build": null
+  },
+  "launcher": "com.google.android.tvlauncher",
+  "keep": [],
+  "groups": [
+    {
+      "title": "Telemetry and recommendation rows",
+      "packages": [
+        {
+          "pkg": "com.google.android.tvrecommendations"
+        },
+        {
+          "pkg": "com.google.android.feedback"
+        }
+      ]
+    },
+    {
+      "title": "Vendor apps (Homwee)",
+      "packages": [
+        {
+          "pkg": "com.homwee.aipont",
+          "note": "AI PONT brand portal"
+        },
+        {
+          "pkg": "com.homwee.store"
+        },
+        {
+          "pkg": "com.homwee.help"
+        },
+        {
+          "pkg": "com.homwee.upgrade",
+          "note": "vendor app updater; the Play Store still updates apps"
+        }
+      ]
+    },
+    {
+      "title": "Preloaded apps",
+      "packages": [
+        {
+          "pkg": "com.google.android.backdrop",
+          "note": "Ambient screensaver, replaced by the launcher's Clock"
+        },
+        {
+          "pkg": "com.google.android.syncadapters.calendar"
+        },
+        {
+          "pkg": "com.google.android.play.games"
+        }
+      ]
+    },
+    {
+      "title": "Streaming apps he had off; uncomment the ones you do not use",
+      "packages": [
+        {
+          "pkg": "com.google.android.youtube.tvmusic",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.videos",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Stock launcher, replaced by launcher/. Left to launcher/build-and-install.sh, which disables it only",
+      "packages": [
+        {
+          "pkg": "com.google.android.tvlauncher",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/benq-e65-730/debloat.txt",
+    "commit": "4f3576552871be4485e3e093220687adbc576028"
+  }
+}

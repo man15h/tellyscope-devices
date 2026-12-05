@@ -299,11 +299,56 @@
           "optional": true
         }
       ]
+    },
+    {
+      "title": "---------------------------------------------------------------------------------------------------------------",
+      "packages": [
+        {
+          "pkg": "org.droidtv.oemtabprovider",
+          "note": "\"Philips\" promo tab of the Google TV home; nothing to show once launcherx is off",
+          "optional": true
+        },
+        {
+          "pkg": "org.droidtv.ipcontrol",
+          "note": "LAN control of volume and Ambilight; JointSpace (1925/1926) is org.droidtv.xtv. Keep it for Home Assistant",
+          "optional": true
+        },
+        {
+          "pkg": "fr.m6.m6replay",
+          "note": "M6+",
+          "optional": true
+        },
+        {
+          "pkg": "fr.tf1.mytf1",
+          "note": "TF1+",
+          "optional": true
+        },
+        {
+          "pkg": "tv.arte.plus7",
+          "note": "ARTE",
+          "optional": true
+        },
+        {
+          "pkg": "com.plexapp.android",
+          "note": "Plex",
+          "optional": true
+        },
+        {
+          "pkg": "com.spotify.tv.android",
+          "note": "Spotify",
+          "optional": true
+        },
+        {
+          "pkg": "com.nousguide.android.rbtv",
+          "note": "Red Bull TV",
+          "optional": true
+        }
+      ]
     }
   ],
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/philips-google-tv-ta1/debloat.txt",
-    "commit": "8672e68e8a24c1258e4662cd11daa4ed13795dad"
+    "commit": "4f3576552871be4485e3e093220687adbc576028"
   }
 }

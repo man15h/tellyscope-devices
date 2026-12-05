@@ -2,7 +2,7 @@
   "schema": 1,
   "source": {
     "repo": "Gathin23/cleanyourtv",
-    "commit": "b3ba652f81ef752d45ac93a950dd9256a09b3ada"
+    "commit": "4f3576552871be4485e3e093220687adbc576028"
   },
   "devices": [
     {
@@ -252,6 +252,14 @@
       "sdk": 34,
       "file": "devices/benq-e55-760.json",
       "sha256": "7c73760293202cfe7b4b75f173e3340e0a50139c2d5b9c94c31fa75c39f32e2e"
+    },
+    {
+      "id": "benq-e65-730",
+      "name": "BenQ E65-730",
+      "match": null,
+      "sdk": 30,
+      "file": "devices/benq-e65-730.json",
+      "sha256": "10095bfded530b1f4ea6c80c135de98db0675ba9683c32fc30605583e4ef3835"
     },
     {
       "id": "benq-gp520",
@@ -1086,6 +1094,14 @@
       "sha256": "f03dcb8c7c01cacdb7a3e7d490dcb522218678ebd7f8890882afcaa165f48871"
     },
     {
+      "id": "jvc-lt-39vah3055",
+      "name": "JVC LT-39VAH3055",
+      "match": null,
+      "sdk": 30,
+      "file": "devices/jvc-lt-39vah3055.json",
+      "sha256": "80ec4d728658fcb114440984329245658749a2b3eb89ae823dd106f01d67806e"
+    },
+    {
       "id": "jvc-lt-43km348",
       "name": "JVC LT-43KM348",
       "match": null,
@@ -1286,12 +1302,28 @@
       "sha256": "d29210df2b6ddc6dcc100f307df57c07d096b58e853bd4496af4e3ccd8d88c9f"
     },
     {
+      "id": "mecool-km2",
+      "name": "MECOOL KM2",
+      "match": null,
+      "sdk": 34,
+      "file": "devices/mecool-km2.json",
+      "sha256": "59e8fe6c78429e8ab24ac13ee5c2a6fe32a74fd1d2bbb695f3bf08939373e0e2"
+    },
+    {
       "id": "mediatek-m7332",
       "name": "MediaTek m7332 Android TV board",
       "match": null,
       "sdk": 30,
       "file": "devices/mediatek-m7332.json",
       "sha256": "998c4d248a08b016f54b4183c8434d735299ce5cb14cf948790cfd1dac2fe095"
+    },
+    {
+      "id": "metz-40mtc6120z",
+      "name": "METZ 40MTC6120Z",
+      "match": null,
+      "sdk": null,
+      "file": "devices/metz-40mtc6120z.json",
+      "sha256": "f4e4a17e8b1f64c11f94586ad970a2f26fb479f7bda110f33053247697df2c1e"
     },
     {
       "id": "metz-43mub8000",
@@ -1606,6 +1638,14 @@
       "sha256": "b523d39c99a858e25121d59432d1f1b79966302a3ff25b977cacc0c5d0fdb95f"
     },
     {
+      "id": "philips-24na-4k",
+      "name": "Philips 24NA-4K",
+      "match": null,
+      "sdk": 34,
+      "file": "devices/philips-24na-4k.json",
+      "sha256": "ba254cc77a191e2f0985917e0788ff945c6b2b0d4b9b784a1d55df0779087403"
+    },
+    {
       "id": "philips-32pfs6402",
       "name": "Philips 32PFS6402/12",
       "match": null,
@@ -1789,7 +1829,7 @@
       "match": null,
       "sdk": null,
       "file": "devices/philips-google-tv-ta1.json",
-      "sha256": "1144a1a353a097b65c375c095f2a50eed9ad12ce595f9d83c46913eca33fb6ec"
+      "sha256": "b245e72e7b1bb62decdf62548a3d0215e6ec5f004db7f700775383fb6b53ba77"
     },
     {
       "id": "philips-google-tv-ta7",
@@ -3237,7 +3277,7 @@
       "match": null,
       "sdk": 30,
       "file": "devices/tcl-75p635.json",
-      "sha256": "6c5fa6de2b598780f675a02fb903c4d66ef0d7f9404578a558c88047cfd2fa58"
+      "sha256": "057bb8d09b6aaa9eeb14aaa78ecd5aa5fafaedbad045eaed52d6a476a143d169"
     },
     {
       "id": "tcl-75p8k",
@@ -3792,12 +3832,28 @@
       "sha256": "7e523b78d3d9aff84ebeb7cbf1885906614655dd55bac419a711a160cf48a7d6"
     },
     {
+      "id": "walton-gsmart-2ktv",
+      "name": "WALTON GSMART 2KTV",
+      "match": null,
+      "sdk": null,
+      "file": "devices/walton-gsmart-2ktv.json",
+      "sha256": "3bcb88419ce6a8f859340a7e724b87c5b0f453e2f922b3fe46ffce3252997d6c"
+    },
+    {
       "id": "wanbo-x5-pro",
       "name": "Wanbo X5 Pro projector",
       "match": null,
       "sdk": 34,
       "file": "devices/wanbo-x5-pro.json",
       "sha256": "bf8862a6383e072148928902e570c294075d6a54b3479985c24d180faa48a4de"
+    },
+    {
+      "id": "wimius-g2",
+      "name": "WiMiUS G2 projector",
+      "match": null,
+      "sdk": 34,
+      "file": "devices/wimius-g2.json",
+      "sha256": "4298045f9441919c8c9927616719e01499cbfc5ae8a2e4dc9f4c8c175fcecdbd"
     },
     {
       "id": "xgimi-horizon-20",
@@ -3886,6 +3942,14 @@
       "sdk": 30,
       "file": "devices/xiaomi-fire-tv-aftne4e43f.json",
       "sha256": "3df14f174c8ec29773e223d8b31082bfaf38db90f80b8f2743c94bad708d2321"
+    },
+    {
+      "id": "xiaomi-mi-4k-laser-projector-150",
+      "name": "Xiaomi Mi 4K Laser Projector 150\"",
+      "match": null,
+      "sdk": 28,
+      "file": "devices/xiaomi-mi-4k-laser-projector-150.json",
+      "sha256": "72c73b54a5844ee23c02891186ebe37d04cfbc28eb882f4d2d5133faf8d61b11"
     },
     {
       "id": "xiaomi-mi-box-3",
