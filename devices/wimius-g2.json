@@ -1,0 +1,122 @@
+{
+  "schema": 1,
+  "id": "wimius-g2",
+  "name": "WiMiUS G2 projector",
+  "tested": {
+    "os": "Android 14",
+    "sdk": 34,
+    "build": "UKN7.260716.024"
+  },
+  "launcher": null,
+  "keep": [],
+  "groups": [
+    {
+      "title": "Telemetry and ads",
+      "packages": [
+        {
+          "pkg": "com.google.android.feedback",
+          "note": "Market Feedback Agent"
+        },
+        {
+          "pkg": "com.android.tv.feedbackconsent",
+          "note": "feedback consent prompt"
+        },
+        {
+          "pkg": "com.google.android.partnersetup",
+          "note": "partner-app attribution"
+        },
+        {
+          "pkg": "com.android.adservices.api",
+          "note": "Privacy Sandbox ad services"
+        },
+        {
+          "pkg": "com.android.ondevicepersonalization.services",
+          "note": "on-device ad personalisation"
+        },
+        {
+          "pkg": "com.android.federatedcompute.services",
+          "note": "federated learning for the above"
+        },
+        {
+          "pkg": "com.mediatek.tv.launcher.partner",
+          "note": "partner rows for the stock home"
+        },
+        {
+          "pkg": "com.mediatek.tv.retaildemo",
+          "note": "retail demo mode"
+        }
+      ]
+    },
+    {
+      "title": "Unused services",
+      "packages": [
+        {
+          "pkg": "com.google.android.syncadapters.calendar",
+          "note": "calendar sync"
+        },
+        {
+          "pkg": "com.android.healthconnect.controller",
+          "note": "Health Connect"
+        },
+        {
+          "pkg": "com.android.health.connect.backuprestore",
+          "note": "Health Connect backup"
+        },
+        {
+          "pkg": "com.android.hotspot2.osulogin",
+          "note": "Passpoint hotspot sign-in"
+        },
+        {
+          "pkg": "com.android.cts.ctsshim",
+          "note": "Android test shim"
+        },
+        {
+          "pkg": "com.android.cts.priv.ctsshim",
+          "note": "Android test shim"
+        },
+        {
+          "pkg": "com.android.wallpaperbackup",
+          "note": "wallpaper backup agent"
+        },
+        {
+          "pkg": "mediatek.factorymenu.ui",
+          "note": "factory menu: disabled, never launched"
+        },
+        {
+          "pkg": "com.google.android.marvin.talkback",
+          "note": "TalkBack screen reader: keep it if anyone uses it",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.play.games",
+          "note": "Play Games"
+        }
+      ]
+    },
+    {
+      "title": "This set has these off as the owner's choice; uncomment the ones you don't use",
+      "packages": [
+        {
+          "pkg": "com.google.android.katniss",
+          "note": "Google Assistant / voice search",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.apps.tv.dreamx",
+          "note": "ambient screensaver; switch the screensaver first (header)",
+          "optional": true
+        },
+        {
+          "pkg": "com.mediatek.miracast",
+          "note": "Miracast (Chromecast is separate and stays)",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/wimius-g2/debloat.txt",
+    "commit": "4f3576552871be4485e3e093220687adbc576028"
+  }
+}

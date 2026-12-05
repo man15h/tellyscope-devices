@@ -72,7 +72,8 @@
       "packages": [
         {
           "pkg": "com.tcl.suspension",
-          "note": "private-listening feature; not used"
+          "note": "kept enabled: on G07 it also hosts the Source-key menu; disabling it kills the Source button (input auto-switch still works)",
+          "optional": true
         },
         {
           "pkg": "com.tcl.t_solo",
@@ -141,6 +142,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-75p635/debloat.txt",
-    "commit": "76a9312cd9ac378fc8698f31427805af32c6f965"
+    "commit": "4f3576552871be4485e3e093220687adbc576028"
   }
 }
