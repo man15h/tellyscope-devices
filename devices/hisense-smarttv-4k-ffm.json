@@ -5,7 +5,7 @@
   "tested": {
     "os": "Android TV 10",
     "sdk": null,
-    "build": null
+    "build": "QTG3.200902.001"
   },
   "launcher": "com.google.android.tvlauncher",
   "keep": [],
@@ -188,11 +188,56 @@
           "pkg": "com.hisense.tv.hisremotenowserver"
         }
       ]
+    },
+    {
+      "title": "Third unit only (US preloads): unused streaming apps it had, off for its one session with nothing broken.",
+      "packages": [
+        {
+          "pkg": "com.hulu.livingroomplus",
+          "note": "Hulu",
+          "optional": true
+        },
+        {
+          "pkg": "com.hbo.hbonow",
+          "note": "the old HBO Max app; Max (com.wbd.stream) is a separate app",
+          "optional": true
+        },
+        {
+          "pkg": "com.foxsports.android",
+          "note": "Fox Sports",
+          "optional": true
+        },
+        {
+          "pkg": "com.ncaa.mmlive.app",
+          "note": "NCAA March Madness Live",
+          "optional": true
+        },
+        {
+          "pkg": "com.tubitv",
+          "note": "Tubi",
+          "optional": true
+        },
+        {
+          "pkg": "com.tvapp.frndlytv",
+          "note": "Frndly TV (its own TV input; see the header)",
+          "optional": true
+        },
+        {
+          "pkg": "com.beachbody.bod",
+          "note": "Beachbody On Demand",
+          "optional": true
+        },
+        {
+          "pkg": "com.hisense.tv.dlna",
+          "note": "DLNA renderer, off on this set (header); ports close at the next reboot",
+          "optional": true
+        }
+      ]
     }
   ],
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/hisense-smarttv-4k-ffm/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "e63c72080a417a129c555c1c275c7c733bf718ac"
   }
 }

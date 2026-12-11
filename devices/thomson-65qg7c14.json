@@ -93,11 +93,41 @@
           "note": "USB media player (VLC installed instead)"
         }
       ]
+    },
+    {
+      "title": "Second unit (65MG7C15), off by its owner's choice; uncomment what you don't use",
+      "packages": [
+        {
+          "pkg": "com.google.android.syncadapters.calendar",
+          "note": "calendar sync",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.youtube.tvmusic",
+          "note": "YouTube Music",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.apps.tv.dreamx",
+          "note": "Ambient screensaver; pick another screensaver first",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.tungsten.setupwraith",
+          "note": "only for launcher/ as Home; can own the saved Wi-Fi, and casting can stop without it",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.apps.tv.launcherx",
+          "note": "stock Home: launcher/build-and-install.sh disables it, after launcher/ is Home",
+          "optional": true
+        }
+      ]
     }
   ],
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/thomson-65qg7c14/debloat.txt",
-    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
+    "commit": "e63c72080a417a129c555c1c275c7c733bf718ac"
   }
 }

@@ -192,7 +192,7 @@
         },
         {
           "pkg": "com.amazon.ftv.screensaver",
-          "note": "Amazon Photos screensaver"
+          "note": "Amazon Photos screensaver (screensaver check above first)"
         }
       ]
     },
@@ -233,6 +233,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-43s450f-ca/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "e63c72080a417a129c555c1c275c7c733bf718ac"
   }
 }

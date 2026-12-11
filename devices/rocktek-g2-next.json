@@ -1,0 +1,88 @@
+{
+  "schema": 1,
+  "id": "rocktek-g2-next",
+  "name": "RockTek G2 Next",
+  "tested": {
+    "os": "Google TV 14",
+    "sdk": 34,
+    "build": "URO4.260304.046.15466781"
+  },
+  "launcher": null,
+  "keep": [],
+  "groups": [
+    {
+      "title": "Feedback",
+      "packages": [
+        {
+          "pkg": "com.google.android.feedback",
+          "note": "Google Feedback"
+        },
+        {
+          "pkg": "com.android.tv.feedbackconsent",
+          "note": "TV Feedback Consent"
+        }
+      ]
+    },
+    {
+      "title": "Android advertising and personalisation",
+      "packages": [
+        {
+          "pkg": "com.android.adservices.api",
+          "note": "Privacy Sandbox ad services"
+        },
+        {
+          "pkg": "com.android.ondevicepersonalization.services",
+          "note": "On-device personalisation"
+        },
+        {
+          "pkg": "com.android.federatedcompute.services",
+          "note": "Federated compute"
+        }
+      ]
+    },
+    {
+      "title": "Partner preloads",
+      "packages": [
+        {
+          "pkg": "android.autoinstalls.config.google.gtvpai",
+          "note": "Google TV partner app auto-install stub"
+        }
+      ]
+    },
+    {
+      "title": "Optional media apps disabled on the tested unit. Uncomment only the apps you do not use.",
+      "packages": [
+        {
+          "pkg": "com.google.android.youtube.tvmusic",
+          "note": "YouTube Music",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.play.games",
+          "note": "Play Games",
+          "optional": true
+        },
+        {
+          "pkg": "com.netflix.ninja",
+          "note": "Netflix",
+          "optional": true
+        },
+        {
+          "pkg": "com.amazon.amazonvideo.livingroom",
+          "note": "Prime Video",
+          "optional": true
+        },
+        {
+          "pkg": "com.disney.disneyplus",
+          "note": "Disney+",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/rocktek-g2-next/debloat.txt",
+    "commit": "e63c72080a417a129c555c1c275c7c733bf718ac"
+  }
+}

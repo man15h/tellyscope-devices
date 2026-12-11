@@ -1,0 +1,236 @@
+{
+  "schema": 1,
+  "id": "kivi-65u710kb",
+  "name": "KIVI 65U710KB",
+  "tested": {
+    "os": "Android TV 11",
+    "sdk": 30,
+    "build": null
+  },
+  "launcher": "com.google.android.tvlauncher",
+  "keep": [],
+  "groups": [
+    {
+      "title": "--- telemetry, ACR, ads, recommendation rows -------------------------------",
+      "packages": [
+        {
+          "pkg": "tv.anoki.acr.controller",
+          "note": "Anoki automatic content recognition"
+        },
+        {
+          "pkg": "com.cltv.fast",
+          "note": "Anoki FAST channels: ad-supported TV input with promos"
+        },
+        {
+          "pkg": "com.google.android.feedback"
+        },
+        {
+          "pkg": "com.google.android.partnersetup"
+        },
+        {
+          "pkg": "com.google.android.tvrecommendations",
+          "note": "recommendation rows on the stock home"
+        },
+        {
+          "pkg": "com.google.android.backdrop",
+          "note": "Ambient screensaver, replaced by the launcher's Clock"
+        }
+      ]
+    },
+    {
+      "title": "--- first-run wizards (this unit is on Ethernet) ---------------------------",
+      "packages": [
+        {
+          "pkg": "com.google.android.onetimeinitializer"
+        },
+        {
+          "pkg": "com.google.android.tungsten.setupwraith",
+          "note": "its RecoveryActivity otherwise takes Home"
+        }
+      ]
+    },
+    {
+      "title": "--- off on this set, kept by the 43-inch list (checked, see the notes) -----",
+      "packages": [
+        {
+          "pkg": "com.mediatek.testpq",
+          "note": "applies picture settings at boot"
+        },
+        {
+          "pkg": "com.mediatek.mtc.factory",
+          "note": "GLOBAL_BUTTON and USB attach receivers; never launch it"
+        },
+        {
+          "pkg": "mediatek.factorymenu.ui",
+          "note": "factory menu; never launch it"
+        },
+        {
+          "pkg": "com.mediatek.wwtv.setupwizard",
+          "note": "Bluetooth remote pairing"
+        },
+        {
+          "pkg": "com.google.android.leanbacklauncher.partnercustomizer",
+          "note": "tvlauncher.widget provider"
+        },
+        {
+          "pkg": "fusion.android.tv.demo",
+          "note": "Input key and Bluetooth remote pairing"
+        }
+      ]
+    },
+    {
+      "title": "--- Android housekeeping stubs and leftovers -------------------------------",
+      "packages": [
+        {
+          "pkg": "com.android.cts.priv.ctsshim"
+        },
+        {
+          "pkg": "com.android.cts.ctsshim"
+        },
+        {
+          "pkg": "com.android.dynsystem"
+        },
+        {
+          "pkg": "com.android.localtransport"
+        },
+        {
+          "pkg": "com.android.statementservice"
+        },
+        {
+          "pkg": "com.android.backupconfirm"
+        },
+        {
+          "pkg": "com.android.sharedstoragebackup"
+        },
+        {
+          "pkg": "com.android.wallpaperbackup"
+        },
+        {
+          "pkg": "com.android.pacprocessor"
+        },
+        {
+          "pkg": "com.android.proxyhandler"
+        },
+        {
+          "pkg": "com.android.printspooler"
+        },
+        {
+          "pkg": "com.android.dreams.basic"
+        },
+        {
+          "pkg": "com.android.htmlviewer"
+        },
+        {
+          "pkg": "com.android.settings.intelligence"
+        },
+        {
+          "pkg": "com.android.soundpicker"
+        },
+        {
+          "pkg": "com.android.vpndialogs"
+        },
+        {
+          "pkg": "com.android.hotspot2.osulogin"
+        },
+        {
+          "pkg": "com.android.companiondevicemanager"
+        },
+        {
+          "pkg": "com.google.android.sss.authbridge"
+        },
+        {
+          "pkg": "com.google.android.boot.appsplashscreen"
+        },
+        {
+          "pkg": "com.google.android.tv.frameworkpackagestubs"
+        },
+        {
+          "pkg": "com.google.android.syncadapters.calendar"
+        }
+      ]
+    },
+    {
+      "title": "--- replaced by com.gathin.tvhome ------------------------------------------",
+      "packages": [
+        {
+          "pkg": "com.google.android.tvlauncher"
+        }
+      ]
+    },
+    {
+      "title": "--- kept on shared lists, off by owner choice on this set ------------------",
+      "packages": [
+        {
+          "pkg": "com.android.vending",
+          "note": "Play Store: shared lists keep it; uncomment to remove it",
+          "optional": true
+        },
+        {
+          "pkg": "com.netflix.ninja",
+          "note": "kept: this set's Netflix key crashes com.mediatek.tv.service",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "--- requested by the owner (not used on this TV) ---------------------------",
+      "packages": [
+        {
+          "pkg": "com.google.android.youtube.tv"
+        },
+        {
+          "pkg": "com.google.android.youtube.tvmusic"
+        },
+        {
+          "pkg": "com.amazon.amazonvideo.livingroom"
+        },
+        {
+          "pkg": "com.google.android.play.games"
+        },
+        {
+          "pkg": "com.mediatek.wwtv.mediaplayer",
+          "note": "built-in USB player; Kodi reads the stick instead"
+        }
+      ]
+    },
+    {
+      "title": "--- disabled here while testing, not needed day to day ---------------------",
+      "packages": [
+        {
+          "pkg": "com.android.certinstaller",
+          "note": "installs user certificates for Wi-Fi/VPN; unused here"
+        },
+        {
+          "pkg": "com.android.captiveportallogin",
+          "note": "hotel/captive-portal Wi-Fi sign-in; keep it on if you use one"
+        },
+        {
+          "pkg": "com.android.providers.calendar",
+          "note": "data-only; see the note above"
+        },
+        {
+          "pkg": "com.android.se",
+          "note": "secure element (NFC/eSIM); this set has neither"
+        },
+        {
+          "pkg": "android.autoinstalls.config.JVC",
+          "note": "partner auto-installs; this firmware shares the JVC family"
+        }
+      ]
+    },
+    {
+      "title": "--- already disabled from the factory --------------------------------------",
+      "packages": [
+        {
+          "pkg": "com.google.android.marvin.talkback",
+          "note": "screen reader; comment out if anyone needs it"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/kivi-65u710kb/debloat.txt",
+    "commit": "e63c72080a417a129c555c1c275c7c733bf718ac"
+  }
+}

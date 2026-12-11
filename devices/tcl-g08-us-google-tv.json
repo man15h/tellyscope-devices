@@ -106,6 +106,21 @@
         {
           "pkg": "com.tcl.channelplus",
           "note": "TCL Live FAST channels (a Live TV input)"
+        },
+        {
+          "pkg": "com.tcl.smartlink.core",
+          "note": "TCL's silent app installer",
+          "optional": true
+        },
+        {
+          "pkg": "com.tcl.android.webview",
+          "note": "spare webview (Google's WebView stays)",
+          "optional": true
+        },
+        {
+          "pkg": "com.mediatek.support.webview",
+          "note": "spare webview",
+          "optional": true
         }
       ]
     },
@@ -190,6 +205,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-g08-us-google-tv/debloat.txt",
-    "commit": "c2d6e79381add9daa83e116882f6d6b130dc4a73"
+    "commit": "e63c72080a417a129c555c1c275c7c733bf718ac"
   }
 }

@@ -1,0 +1,108 @@
+{
+  "schema": 1,
+  "id": "wanbo-vali-1-pro",
+  "name": "Wanbo Vali 1 Pro projector",
+  "tested": {
+    "os": "Google TV 14",
+    "sdk": 34,
+    "build": "UKN6.260116.042"
+  },
+  "launcher": null,
+  "keep": [],
+  "groups": [
+    {
+      "title": "--- Batch 1: Google telemetry and ad services ---",
+      "packages": [
+        {
+          "pkg": "com.google.android.feedback",
+          "note": "Google feedback / bug reports"
+        },
+        {
+          "pkg": "com.android.tv.feedbackconsent",
+          "note": "feedback consent prompt"
+        },
+        {
+          "pkg": "com.android.adservices.api",
+          "note": "Privacy Sandbox ad services (Topics, attribution)"
+        },
+        {
+          "pkg": "com.android.federatedcompute.services",
+          "note": "federated learning"
+        },
+        {
+          "pkg": "com.android.ondevicepersonalization.services",
+          "note": "on-device ad personalisation"
+        },
+        {
+          "pkg": "com.google.android.partnersetup",
+          "note": "partner-app attribution pings"
+        }
+      ]
+    },
+    {
+      "title": "--- Batch 2: unused on a projector ---",
+      "packages": [
+        {
+          "pkg": "com.google.android.play.games"
+        },
+        {
+          "pkg": "com.android.dynsystem",
+          "note": "Dynamic System Updates"
+        },
+        {
+          "pkg": "com.android.healthconnect.controller"
+        },
+        {
+          "pkg": "com.android.health.connect.backuprestore"
+        },
+        {
+          "pkg": "com.android.cameraextensions",
+          "note": "no camera"
+        },
+        {
+          "pkg": "com.android.hotspot2.osulogin",
+          "note": "Passpoint hotspot sign-in"
+        },
+        {
+          "pkg": "com.google.android.syncadapters.calendar",
+          "note": "calendar sync"
+        }
+      ]
+    },
+    {
+      "title": "--- Batch 3: off on this projector by its owner's choice; uncomment the ones you don't use ---",
+      "packages": [
+        {
+          "pkg": "com.google.android.katniss",
+          "note": "Assistant / voice search; may come back after updates",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.marvin.talkback",
+          "note": "TalkBack screen reader",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.tts",
+          "note": "Google text-to-speech (TalkBack off)",
+          "optional": true
+        },
+        {
+          "pkg": "com.amazon.amazonvideo.livingroom",
+          "note": "Prime Video",
+          "optional": true
+        },
+        {
+          "pkg": "com.disney.disneyplus",
+          "note": "Disney+",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/wanbo-vali-1-pro/debloat.txt",
+    "commit": "e63c72080a417a129c555c1c275c7c733bf718ac"
+  }
+}

@@ -39,7 +39,7 @@
       "packages": [
         {
           "pkg": "com.tcl.channelplus",
-          "note": "TCL Live FAST channels, also removes them from Live TV"
+          "note": "TCL Live FAST channels, also removes them from Live TV; came back after every reboot on one AS23 unit (README)"
         },
         {
           "pkg": "com.tcl.waterfall.overseas",
@@ -184,6 +184,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-g09-google-tv/debloat.txt",
-    "commit": "04aec4b7c763ed642d3994d25e5b89dd57014a6d"
+    "commit": "e63c72080a417a129c555c1c275c7c733bf718ac"
   }
 }

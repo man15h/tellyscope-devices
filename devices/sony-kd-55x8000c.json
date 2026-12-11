@@ -179,16 +179,21 @@
           "note": "电视摄像机 (no camera on this set)"
         },
         {
-          "pkg": "com.sony.huey.dlna.module"
+          "pkg": "com.sony.huey.dlna.module",
+          "note": "DLNA renderer",
+          "optional": true
         },
         {
-          "pkg": "com.sony.huey.dlna.renderersettings"
+          "pkg": "com.sony.huey.dlna.renderersettings",
+          "optional": true
         },
         {
-          "pkg": "com.sonyericsson.dlna"
+          "pkg": "com.sonyericsson.dlna",
+          "optional": true
         },
         {
-          "pkg": "com.sonyericsson.dlna.dtcpplayer"
+          "pkg": "com.sonyericsson.dlna.dtcpplayer",
+          "optional": true
         }
       ]
     },
@@ -217,6 +222,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-kd-55x8000c/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "e63c72080a417a129c555c1c275c7c733bf718ac"
   }
 }

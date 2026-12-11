@@ -1,0 +1,298 @@
+{
+  "schema": 1,
+  "id": "sony-kd-43x8200e",
+  "name": "Sony BRAVIA KD-43X8200E",
+  "tested": {
+    "os": "Android TV 9",
+    "sdk": 28,
+    "build": "PTT1.190515.001.S54"
+  },
+  "launcher": "com.google.android.tvlauncher",
+  "keep": [],
+  "groups": [
+    {
+      "title": "ACR viewing tracker",
+      "packages": [
+        {
+          "pkg": "tv.samba.ssm",
+          "note": "Samba TV fingerprints what's on screen"
+        }
+      ]
+    },
+    {
+      "title": "Sony and Google content, ads and promos",
+      "packages": [
+        {
+          "pkg": "com.sony.dtv.sonyselect",
+          "note": "Sony Select app store/promo tile"
+        },
+        {
+          "pkg": "com.sony.dtv.discovery",
+          "note": "Sony Discover content bar"
+        },
+        {
+          "pkg": "com.sony.dtv.bivlinfo",
+          "note": "BIVL content service list (feeds Discover)"
+        },
+        {
+          "pkg": "com.sony.dtv.tvlaunchercustomizer",
+          "note": "Sony tweaks to the stock home rows"
+        },
+        {
+          "pkg": "com.google.android.tvrecommendations",
+          "note": "recommendation rows for the stock launcher"
+        },
+        {
+          "pkg": "android.autoinstalls.config.sony.bravia",
+          "note": "Play auto-install of partner apps"
+        }
+      ]
+    },
+    {
+      "title": "Retail demo",
+      "packages": [
+        {
+          "pkg": "com.sony.dtv.demomode"
+        },
+        {
+          "pkg": "com.sony.dtv.demosupport"
+        },
+        {
+          "pkg": "com.sony.dtv.multiscreendemo"
+        }
+      ]
+    },
+    {
+      "title": "Telemetry, remote support and feedback",
+      "packages": [
+        {
+          "pkg": "com.sony.dtv.da.service",
+          "note": "Sony device agent / remote support"
+        },
+        {
+          "pkg": "com.qterics.da.product",
+          "note": "Qterics device agent"
+        },
+        {
+          "pkg": "com.sony.dtv.sonybugreportsys"
+        },
+        {
+          "pkg": "com.google.android.tv.bugreportsender"
+        },
+        {
+          "pkg": "com.google.android.feedback"
+        },
+        {
+          "pkg": "com.sony.dtv.b2b.vendorprotocol",
+          "note": "Node.js SDDP broadcaster for Control4-style automation;"
+        }
+      ]
+    },
+    {
+      "title": "Preloaded apps",
+      "packages": [
+        {
+          "pkg": "com.sony.dtv.customersupport",
+          "note": "Help tile"
+        },
+        {
+          "pkg": "com.sony.dtv.smarthelp"
+        },
+        {
+          "pkg": "com.sony.dtv.imanual",
+          "note": "i-Manual"
+        },
+        {
+          "pkg": "com.google.android.youtube.tvmusic"
+        },
+        {
+          "pkg": "com.google.android.videos"
+        },
+        {
+          "pkg": "com.google.android.play.games"
+        },
+        {
+          "pkg": "com.google.android.backdrop",
+          "note": "ambient screensaver, replaced by the launcher's Clock"
+        }
+      ]
+    },
+    {
+      "title": "Not installed on this firmware, kept for the EU/UC siblings this folder is derived from",
+      "packages": [
+        {
+          "pkg": "com.sony.dtv.promos",
+          "note": "My BRAVIA promos",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Untested on this unit: seen on APAC and 2018-2019 siblings of the platform. Uncomment only after",
+      "packages": [
+        {
+          "pkg": "com.sony.dtv.sonyselect.overlay",
+          "note": "Sony Select store overlay",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.tvlaunchercustomizer.overlay.apporder",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.tuningconfirmation_dvbt",
+          "note": "DVB-T retune prompt",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.hbbtvlauncher",
+          "note": "HbbTV red-button launcher",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.serviceinformation",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.browser.webappruntimeextension",
+          "optional": true
+        },
+        {
+          "pkg": "com.uei.quicksetsdk.sony",
+          "note": "universal-remote setup daemon",
+          "optional": true
+        },
+        {
+          "pkg": "com.mediatek.agent",
+          "note": "MediaTek diagnostics agent",
+          "optional": true
+        },
+        {
+          "pkg": "com.mediatek.dmagent",
+          "note": "MediaTek device-management agent",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.sonyloglevelsettingsys",
+          "note": "system log-level daemon",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.sonyloglevelsettingvnd",
+          "note": "vendor log-level daemon",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.leanbacklauncher",
+          "note": "old Android TV launcher, no HOME activity here",
+          "optional": true
+        },
+        {
+          "pkg": "com.android.printspooler",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.b2b.hotelmode",
+          "note": "hotel mode",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.b2b.prosettings",
+          "note": "pro mode",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.b2b.importexport",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.b2b.rs232csupport",
+          "note": "RS-232C control",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Features, not bloat. Uncomment any line to disable it too.",
+      "packages": [
+        {
+          "pkg": "com.google.android.apps.mediashell",
+          "note": "Chromecast built-in",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.smartmediaapp",
+          "note": "Media Player, plays files from USB",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.osat.music",
+          "note": "plays music from USB",
+          "optional": true
+        },
+        {
+          "pkg": "screnmirroring.com",
+          "note": "Screen mirroring (Miracast)",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.networkapp.wifidirect",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.huey.dlna.module",
+          "note": "DLNA renderer",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.huey.dlna.renderersettings",
+          "optional": true
+        },
+        {
+          "pkg": "com.sonyericsson.dlna",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.tv.remote.service",
+          "note": "phone-app remote, and the REMOTE'S MIC BUTTON",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.katniss",
+          "note": "Google Assistant / voice search",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.tvxlauncher.titlelist",
+          "note": "Live TV title list provider",
+          "optional": true
+        },
+        {
+          "pkg": "com.netflix.ninja",
+          "note": "Netflix app",
+          "optional": true
+        },
+        {
+          "pkg": "com.amazon.amazonvideo.livingroom",
+          "note": "Prime Video app",
+          "optional": true
+        },
+        {
+          "pkg": "com.vewd.core.integration.dia",
+          "note": "HbbTV / red-button UI; com.vewd.core.service stays on",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.systemupdate",
+          "note": "Sony firmware updater",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/sony-kd-43x8200e/debloat.txt",
+    "commit": "e63c72080a417a129c555c1c275c7c733bf718ac"
+  }
+}

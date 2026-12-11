@@ -1,0 +1,133 @@
+{
+  "schema": 1,
+  "id": "tanix-tx6s",
+  "name": "Tanix TX6S",
+  "tested": {
+    "os": "Android 10",
+    "sdk": 29,
+    "build": null
+  },
+  "launcher": null,
+  "keep": [],
+  "groups": [
+    {
+      "title": "Google setup, backup and migration",
+      "packages": [
+        {
+          "pkg": "com.google.android.apps.pixelmigrate",
+          "note": "phone-to-TV migration, meaningless once the box is set up"
+        },
+        {
+          "pkg": "com.google.android.apps.restore",
+          "note": "restore from a phone"
+        },
+        {
+          "pkg": "com.google.android.backuptransport",
+          "note": "Google backup transport"
+        },
+        {
+          "pkg": "com.google.android.carriersetup",
+          "note": "carrier setup; a box has no carrier"
+        },
+        {
+          "pkg": "com.google.android.configupdater",
+          "note": "Google config updater"
+        },
+        {
+          "pkg": "com.google.android.feedback",
+          "note": "crash and usage feedback"
+        },
+        {
+          "pkg": "com.google.android.onetimeinitializer",
+          "note": "one-time setup helper"
+        },
+        {
+          "pkg": "com.google.android.partnersetup",
+          "note": "partner setup"
+        }
+      ]
+    },
+    {
+      "title": "Google account sync, which a TV does not need",
+      "packages": [
+        {
+          "pkg": "com.google.android.syncadapters.calendar"
+        },
+        {
+          "pkg": "com.google.android.syncadapters.contacts"
+        }
+      ]
+    },
+    {
+      "title": "System tracing",
+      "packages": [
+        {
+          "pkg": "com.android.traceur"
+        }
+      ]
+    },
+    {
+      "title": "Vendor log capture",
+      "packages": [
+        {
+          "pkg": "com.softwinner.awlogsettings",
+          "note": "log-capture settings"
+        }
+      ]
+    },
+    {
+      "title": "Stock launcher: com.oranth.tvlauncher (H616_Alice), disabled only after the replacement was Home.",
+      "packages": [
+        {
+          "pkg": "com.oranth.tvlauncher"
+        }
+      ]
+    },
+    {
+      "title": "Firmware updaters: off on this unit; uncomment both to disable updates (this 2023 build ships none)",
+      "packages": [
+        {
+          "pkg": "com.softwinner.update",
+          "optional": true
+        },
+        {
+          "pkg": "com.droidlogic.otaupgrade",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Owner's choices: off on this unit, kept on in the shared list",
+      "packages": [
+        {
+          "pkg": "com.google.android.youtube.tv",
+          "optional": true
+        },
+        {
+          "pkg": "org.xbmc.kodi",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.googlequicksearchbox",
+          "note": "the Google app behind voice search and the Assistant",
+          "optional": true
+        },
+        {
+          "pkg": "com.softwinner.TvdVideo",
+          "note": "stock USB video player",
+          "optional": true
+        },
+        {
+          "pkg": "com.softwinner.provision",
+          "note": "provisioning app; re-enable before a factory reset",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/tanix-tx6s/debloat.txt",
+    "commit": "e63c72080a417a129c555c1c275c7c733bf718ac"
+  }
+}

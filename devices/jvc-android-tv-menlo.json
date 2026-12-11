@@ -37,7 +37,12 @@
       "packages": [
         {
           "pkg": "com.cltv.fast",
-          "note": "Finlux: \"Live TVx\" by iWedia, its own TvInputService, not",
+          "note": "Finlux/Telefunken: \"Live TVx\" by iWedia (~112 MB RAM), its own",
+          "optional": true
+        },
+        {
+          "pkg": "com.mediatek.autopair",
+          "note": "Telefunken (optional, IR remote + BT speaker only): continuous GATT",
           "optional": true
         }
       ]
@@ -162,6 +167,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/jvc-android-tv-menlo/debloat.txt",
-    "commit": "3c122bc073f7a9a83de251621e6e31d90dd96109"
+    "commit": "e63c72080a417a129c555c1c275c7c733bf718ac"
   }
 }

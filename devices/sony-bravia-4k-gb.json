@@ -202,11 +202,66 @@
           "optional": true
         }
       ]
+    },
+    {
+      "title": "Also off on the KD-75XE9005, not tried on the other units. Uncomment any line to disable it too.",
+      "packages": [
+        {
+          "pkg": "com.sony.dtv.sonyselect.overlay",
+          "note": "Sony Select's overlay",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.partnersetup",
+          "note": "RLZ partner pings",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.onetimeinitializer",
+          "note": "first-boot setup, runs once",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.leanbacklauncher",
+          "note": "old Android TV launcher, no HOME activity on this build",
+          "optional": true
+        },
+        {
+          "pkg": "com.android.printspooler",
+          "note": "printing, nothing to print to",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.syncadapters.calendar",
+          "note": "calendar sync",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.marvin.talkback",
+          "note": "TalkBack screen reader; keep it if anyone relies on it",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.katniss",
+          "note": "Google Assistant / voice search (mic button)",
+          "optional": true
+        },
+        {
+          "pkg": "com.netflix.ninja",
+          "note": "Netflix",
+          "optional": true
+        },
+        {
+          "pkg": "com.amazon.amazonvideo.livingroom",
+          "note": "Prime Video",
+          "optional": true
+        }
+      ]
     }
   ],
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-bravia-4k-gb/debloat.txt",
-    "commit": "fe6cdcefa817da9f6facd3a17a3c5a086124f258"
+    "commit": "e63c72080a417a129c555c1c275c7c733bf718ac"
   }
 }
