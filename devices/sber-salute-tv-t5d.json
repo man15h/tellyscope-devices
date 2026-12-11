@@ -1,0 +1,134 @@
+{
+  "schema": 1,
+  "id": "sber-salute-tv-t5d",
+  "name": "Sber Salute TV",
+  "tested": {
+    "os": "Android 13",
+    "sdk": 33,
+    "build": "TP1A.220905.004.A2.eng.tuz_st.20260922.200035"
+  },
+  "launcher": "ru.sberdevices.starlauncher",
+  "keep": [],
+  "groups": [
+    {
+      "title": "Sber background services",
+      "packages": [
+        {
+          "pkg": "ru.sberdevices.survey",
+          "note": "surveys"
+        },
+        {
+          "pkg": "ru.sberdevices.openbeta",
+          "note": "beta programme"
+        },
+        {
+          "pkg": "ru.sberdevices.bugreporter",
+          "note": "StarBugReporter"
+        },
+        {
+          "pkg": "ru.sberdevices.starcleaner",
+          "note": "StarCleaner, the \"Очистка памяти\" screen"
+        },
+        {
+          "pkg": "ru.sberdevices.gamepad.service",
+          "note": "gamepad service stub, no gamepad was used"
+        }
+      ]
+    },
+    {
+      "title": "Promo",
+      "packages": [
+        {
+          "pkg": "ru.sberdevices.smarthome.promo",
+          "note": "smart home promo entry"
+        }
+      ]
+    },
+    {
+      "title": "Screen sharing receivers (Chromecast is not part of this firmware)",
+      "packages": [
+        {
+          "pkg": "ru.sberdevices.huaweicast",
+          "note": "Huawei Cast Plus"
+        },
+        {
+          "pkg": "com.maxhub.screenshare.server.tv",
+          "note": "MHshare"
+        },
+        {
+          "pkg": "com.screenshare.platform",
+          "note": "ScreenShare platform under MHshare"
+        },
+        {
+          "pkg": "com.cvte.dssshare.dlna",
+          "note": "DLNA renderer (Jetty on a random port)"
+        }
+      ]
+    },
+    {
+      "title": "Sber content apps: all of these work and were left ENABLED on purpose. Uncomment the ones you don't use.",
+      "packages": [
+        {
+          "pkg": "ru.sberdevices.startube",
+          "note": "Sber's own YouTube wrapper",
+          "optional": true
+        },
+        {
+          "pkg": "ru.sberdevices.videos",
+          "note": "\"Видео\" catalogue",
+          "optional": true
+        },
+        {
+          "pkg": "ru.sberdevices.sberplay",
+          "note": "SberPlay games",
+          "optional": true
+        },
+        {
+          "pkg": "ru.sberdevices.subscriptions",
+          "note": "SberPrime subscriptions",
+          "optional": true
+        },
+        {
+          "pkg": "ru.sberdevices.starkidsroom.prod",
+          "note": "\"Детская комната\" (kids room)",
+          "optional": true
+        },
+        {
+          "pkg": "ru.sberdevices.parentcontrol",
+          "note": "parental control",
+          "optional": true
+        },
+        {
+          "pkg": "ru.sberdevices.starprofile",
+          "note": "user profiles",
+          "optional": true
+        },
+        {
+          "pkg": "com.salute.star",
+          "note": "\"Умный дом\" smart home app",
+          "optional": true
+        },
+        {
+          "pkg": "com.zvuk.tvsalute",
+          "note": "Zvuk music",
+          "optional": true
+        },
+        {
+          "pkg": "ru.sberdevices.starbrowser",
+          "note": "Salute browser",
+          "optional": true
+        },
+        {
+          "pkg": "ru.sberdevices.tv",
+          "note": "\"Настройка провайдеров\", channel guide setup; HDMI unaffected",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/sber-salute-tv-t5d/debloat.txt",
+    "commit": "e63c72080a417a129c555c1c275c7c733bf718ac"
+  }
+}

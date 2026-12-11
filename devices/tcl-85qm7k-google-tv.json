@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "id": "tcl-85qm7k-google-tv",
+  "name": "TCL 85QM7K",
+  "tested": {
+    "os": "Android 12",
+    "sdk": 31,
+    "build": "STT2.230203.001"
+  },
+  "launcher": "com.google.android.apps.tv.launcherx",
+  "keep": [],
+  "groups": [
+    {
+      "title": "Retail demo, hotel mode, TCL promos and FAST channels",
+      "packages": [
+        {
+          "pkg": "com.tcl.exhibit",
+          "note": "store demo"
+        },
+        {
+          "pkg": "com.tcl.esticker",
+          "note": "retail-demo sticker"
+        },
+        {
+          "pkg": "com.tcl.hotelmenu",
+          "note": "hotel-mode portal"
+        },
+        {
+          "pkg": "com.tcl.messagebox",
+          "note": "TCL push messages and promos"
+        },
+        {
+          "pkg": "com.tcl.tv.plus",
+          "note": "TCL TV+ content app"
+        },
+        {
+          "pkg": "com.tcl.channelplus",
+          "note": "TCL Channel: re-enabled after a day, its free channels are the Live TV app's channels on a set with no antenna",
+          "optional": true
+        },
+        {
+          "pkg": "com.tcl.tv.tclhome_passive",
+          "note": "pushes TCL content to the home screen at boot"
+        },
+        {
+          "pkg": "com.tcl.ocean.instructions",
+          "note": "e-manual"
+        }
+      ]
+    },
+    {
+      "title": "Telemetry, silent installers, partner attribution",
+      "packages": [
+        {
+          "pkg": "com.tcl.logkit",
+          "note": "log capture and upload"
+        },
+        {
+          "pkg": "com.tcl.usercenter",
+          "note": "TCL account sign-in nags"
+        },
+        {
+          "pkg": "com.tcl.partnercustomizer",
+          "note": "TCL tweaks to Google TV home rows"
+        },
+        {
+          "pkg": "com.tcl.interactive",
+          "note": "TCL TIAS background service"
+        },
+        {
+          "pkg": "com.tcl.smartlink.core",
+          "note": "bundles a silent app installer"
+        },
+        {
+          "pkg": "android.autoinstalls.config.google.gtvpai",
+          "note": "silently installs partner apps"
+        },
+        {
+          "pkg": "com.google.android.partnersetup",
+          "note": "RLZ partner-attribution pings"
+        },
+        {
+          "pkg": "com.google.android.feedback",
+          "note": "feedback reports to Google"
+        }
+      ]
+    },
+    {
+      "title": "Google extras",
+      "packages": [
+        {
+          "pkg": "com.google.android.apps.tv.dreamx",
+          "note": "ambient mode screensaver (shows promos); the basic Colors one remains"
+        },
+        {
+          "pkg": "com.google.android.play.games",
+          "note": "Play Games"
+        },
+        {
+          "pkg": "com.google.android.onetimeinitializer",
+          "note": "setup leftovers"
+        },
+        {
+          "pkg": "com.google.android.syncadapters.calendar"
+        },
+        {
+          "pkg": "com.android.printspooler",
+          "note": "printing"
+        }
+      ]
+    },
+    {
+      "title": "Streaming preloads. This set has these off; uncomment the ones you don't use.",
+      "packages": [
+        {
+          "pkg": "com.google.android.youtube.tvmusic",
+          "note": "YouTube Music",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.videos",
+          "note": "Play Movies & TV",
+          "optional": true
+        },
+        {
+          "pkg": "com.hulu.livingroomplus",
+          "note": "Hulu",
+          "optional": true
+        },
+        {
+          "pkg": "com.wbd.stream",
+          "note": "Max",
+          "optional": true
+        },
+        {
+          "pkg": "com.tubitv",
+          "note": "Tubi",
+          "optional": true
+        },
+        {
+          "pkg": "com.instagram.airwave",
+          "note": "Instagram",
+          "optional": true
+        },
+        {
+          "pkg": "com.haystack.android",
+          "note": "Haystack News",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.youtube.tvunplugged",
+          "note": "YouTube TV",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Optional, kept on this set",
+      "packages": [
+        {
+          "pkg": "com.tcl.dashboard",
+          "note": "TCL Home panel and promos; the G08 US list disables it, the QM6K list keeps it",
+          "optional": true
+        },
+        {
+          "pkg": "com.tcl.UpdatePeripheral",
+          "note": "TCL soundbar firmware updates",
+          "optional": true
+        },
+        {
+          "pkg": "com.tcl.t_solo",
+          "note": "Bluetooth \"listen alone\" (headphones through the TV)",
+          "optional": true
+        },
+        {
+          "pkg": "com.tcl.hearaid",
+          "note": "TCL sound-field settings",
+          "optional": true
+        },
+        {
+          "pkg": "com.tcl.ui_mediaCenter",
+          "note": "USB media player",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.marvin.talkback",
+          "note": "screen reader",
+          "optional": true
+        },
+        {
+          "pkg": "com.tcl.onlinesupport",
+          "note": "restarts even when disabled on this build, so pointless",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Stock launcher and setup wizard, for a custom launcher (see the header: launcher first, Wi-Fi re-joined first)",
+      "packages": [
+        {
+          "pkg": "com.google.android.apps.tv.launcherx",
+          "note": "Google TV's launcher (Home, recommendations, profiles)"
+        },
+        {
+          "pkg": "com.google.android.tungsten.setupwraith",
+          "note": "setup wizard; claims Home once launcherx is off"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/tcl-85qm7k-google-tv/debloat.txt",
+    "commit": "e63c72080a417a129c555c1c275c7c733bf718ac"
+  }
+}

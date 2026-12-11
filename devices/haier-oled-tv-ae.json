@@ -1,0 +1,111 @@
+{
+  "schema": 1,
+  "id": "haier-oled-tv-ae",
+  "name": "Haier OLED TV AE",
+  "tested": {
+    "os": "Google TV 14",
+    "sdk": 34,
+    "build": null
+  },
+  "launcher": "com.google.android.apps.tv.launcherx",
+  "keep": [],
+  "groups": [
+    {
+      "title": "Telemetry, retail demo, partner content on the stock home",
+      "packages": [
+        {
+          "pkg": "com.google.android.feedback",
+          "note": "Google usage feedback"
+        },
+        {
+          "pkg": "tv.anoki.acr.anokiacroptin",
+          "note": "Anoki ACR opt-in: recognises what is on screen, boot receiver"
+        },
+        {
+          "pkg": "fusion.android.tv.demo",
+          "note": "retail demo, boot receiver"
+        },
+        {
+          "pkg": "com.mediatek.android.leanbacklauncher.partnercustomizer",
+          "note": "partner rows on the stock home"
+        },
+        {
+          "pkg": "com.haier.oemtabprovider",
+          "note": "the \"Haier\" tab on the Google TV home; re-enabled at every boot"
+        }
+      ]
+    },
+    {
+      "title": "Haier content, IoT, cleaner, manual",
+      "packages": [
+        {
+          "pkg": "com.haierubic.usmartdevice",
+          "note": "Haier smart-device / IoT service, boot receiver"
+        },
+        {
+          "pkg": "it.hon.service",
+          "note": "Haier hOn appliance service, boot receiver"
+        },
+        {
+          "pkg": "com.haier.tvhousekeeper",
+          "note": "\"TV housekeeper\" cleaner"
+        },
+        {
+          "pkg": "com.haier.emanual",
+          "note": "on-TV manual"
+        },
+        {
+          "pkg": "ru.haier.evo",
+          "note": "Haier Evo (Russia): Yandex Ads, AppMetrica, Firebase push, claims HOME; re-enabled at every boot"
+        },
+        {
+          "pkg": "com.haier.apps.evoSmart",
+          "note": "Evo remote-button receiver; comment out with ru.haier.evo if you use the Evo button; re-enabled at every boot"
+        }
+      ]
+    },
+    {
+      "title": "By owner choice: apps the owner does not use. This set has these off; uncomment the ones you don't use.",
+      "packages": [
+        {
+          "pkg": "com.netflix.ninja",
+          "note": "Netflix",
+          "optional": true
+        },
+        {
+          "pkg": "com.amazon.amazonvideo.livingroom",
+          "note": "Prime Video (also feeds the promo row on the stock home)",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.youtube.tvmusic",
+          "note": "YouTube Music",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.play.games",
+          "note": "Google Play Games",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.marvin.talkback",
+          "note": "TalkBack",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Google TV home handover. setupwraith owned the only saved Wi-Fi network here (dumpsys wifi | grep -o 'cname=[^ ]*');",
+      "packages": [
+        {
+          "pkg": "com.google.android.tungsten.setupwraith"
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/haier-oled-tv-ae/debloat.txt",
+    "commit": "e63c72080a417a129c555c1c275c7c733bf718ac"
+  }
+}

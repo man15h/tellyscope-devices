@@ -241,11 +241,66 @@
           "optional": true
         }
       ]
+    },
+    {
+      "title": "Off on the fifth unit, not tried on the other units. Uncomment any line to disable it too. The first six are for",
+      "packages": [
+        {
+          "pkg": "com.sony.dtv.youview",
+          "note": "YouView, a UK broadcast service",
+          "optional": true
+        },
+        {
+          "pkg": "com.youview.tv.servicehost",
+          "note": "YouView's reporting and update services",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.hbbtvlauncher",
+          "note": "HbbTV",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.tuningconfirmation_dvbt",
+          "note": "DVB-T tuning prompt",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.tuningconfirmation_dvbs",
+          "note": "DVB-S tuning prompt",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.tvxlauncher.titlelist",
+          "note": "Recorded Title List tile",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.onetimeinitializer",
+          "note": "first-boot setup, runs once",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.syncadapters.calendar",
+          "note": "calendar sync",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.marvin.talkback",
+          "note": "TalkBack screen reader; keep it if anyone relies on it",
+          "optional": true
+        },
+        {
+          "pkg": "com.netflix.ninja",
+          "note": "Netflix",
+          "optional": true
+        }
+      ]
     }
   ],
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-kd-55xf7596/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "e63c72080a417a129c555c1c275c7c733bf718ac"
   }
 }

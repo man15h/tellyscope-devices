@@ -1,0 +1,158 @@
+{
+  "schema": 1,
+  "id": "jvc-lt-39vah3055",
+  "name": "JVC LT-39VAH3055",
+  "tested": {
+    "os": "Android TV 11",
+    "sdk": 30,
+    "build": "RTOC.250820.001"
+  },
+  "launcher": null,
+  "keep": [],
+  "groups": [
+    {
+      "title": "Vestel telemetry and extras",
+      "packages": [
+        {
+          "pkg": "com.vestel.vestelreporter",
+          "note": "Vestel reporter: INTERNET + BOOT_COMPLETED, no UI"
+        },
+        {
+          "pkg": "com.vestel.tv.speedup",
+          "note": "\"speed up\" cleaner"
+        },
+        {
+          "pkg": "com.vestel.tv.eib",
+          "note": "E-User Manual (E-Benutzerhandbuch)"
+        },
+        {
+          "pkg": "fusion.android.tv.demo",
+          "note": "retail demo mode"
+        },
+        {
+          "pkg": "com.mstar.android.tv.disclaimercustomization",
+          "note": "disclaimer screen used only by first-run setup"
+        }
+      ]
+    },
+    {
+      "title": "Ads and recommendations",
+      "packages": [
+        {
+          "pkg": "com.cltv.fast",
+          "note": "FAST ad-supported channel rows (a TV input of its own: TVINPUT_ALLOW=1)",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.tvrecommendations",
+          "note": "recommendation rows for the stock launcher"
+        },
+        {
+          "pkg": "com.google.android.leanbacklauncher.partnercustomizer",
+          "note": "partner rows for the launcher"
+        },
+        {
+          "pkg": "com.google.android.partnersetup",
+          "note": "partner-app attribution"
+        },
+        {
+          "pkg": "com.google.android.feedback",
+          "note": "Market Feedback Agent"
+        }
+      ]
+    },
+    {
+      "title": "Android leftovers",
+      "packages": [
+        {
+          "pkg": "com.google.android.onetimeinitializer",
+          "note": "one-time setup leftovers"
+        },
+        {
+          "pkg": "com.android.printspooler",
+          "note": "printing"
+        },
+        {
+          "pkg": "com.google.android.syncadapters.calendar",
+          "note": "calendar sync"
+        },
+        {
+          "pkg": "com.android.providers.calendar",
+          "note": "calendar provider"
+        },
+        {
+          "pkg": "com.android.cts.ctsshim",
+          "note": "Android test shim"
+        },
+        {
+          "pkg": "com.android.cts.priv.ctsshim",
+          "note": "Android test shim"
+        },
+        {
+          "pkg": "com.android.dynsystem",
+          "note": "Dynamic System Updates"
+        },
+        {
+          "pkg": "com.android.htmlviewer",
+          "note": "internal HTML viewer"
+        },
+        {
+          "pkg": "com.android.hotspot2.osulogin",
+          "note": "Passpoint hotspot sign-in"
+        },
+        {
+          "pkg": "com.android.backupconfirm",
+          "note": "backup confirmation dialogs"
+        },
+        {
+          "pkg": "com.android.wallpaperbackup",
+          "note": "wallpaper backup agent"
+        }
+      ]
+    },
+    {
+      "title": "Google apps",
+      "packages": [
+        {
+          "pkg": "com.google.android.play.games",
+          "note": "Play Games"
+        }
+      ]
+    },
+    {
+      "title": "This set has these off; uncomment the ones you don't use",
+      "packages": [
+        {
+          "pkg": "com.google.android.videos",
+          "note": "Play Movies & TV (a TV input of its own: TVINPUT_ALLOW=1)",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.youtube.tvmusic",
+          "note": "YouTube Music",
+          "optional": true
+        },
+        {
+          "pkg": "com.disney.disneyplus",
+          "note": "Disney+",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.katniss",
+          "note": "Google Assistant / voice search: the remote's mic stops working",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.backdrop",
+          "note": "Google ambient screensaver; set another one first:",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/jvc-lt-39vah3055/debloat.txt",
+    "commit": "e63c72080a417a129c555c1c275c7c733bf718ac"
+  }
+}

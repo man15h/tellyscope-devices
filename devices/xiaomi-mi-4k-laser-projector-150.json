@@ -1,0 +1,128 @@
+{
+  "schema": 1,
+  "id": "xiaomi-mi-4k-laser-projector-150",
+  "name": "Xiaomi Mi 4K Laser Projector 150\"",
+  "tested": {
+    "os": "Android TV 9",
+    "sdk": 28,
+    "build": "PQ3B.190705.003.3117"
+  },
+  "launcher": "com.google.android.tvlauncher",
+  "keep": [],
+  "groups": [
+    {
+      "title": "Telemetry and partner auto-installs",
+      "packages": [
+        {
+          "pkg": "com.google.android.feedback"
+        },
+        {
+          "pkg": "com.google.android.tv.bugreportsender"
+        },
+        {
+          "pkg": "android.autoinstalls.config.xiaomi"
+        },
+        {
+          "pkg": "com.google.android.apps.nbu.smartconnect.tv",
+          "note": "Google data meter / VPN client"
+        }
+      ]
+    },
+    {
+      "title": "Recommendations, ambient content and the Formovie user manual",
+      "packages": [
+        {
+          "pkg": "com.google.android.leanbacklauncher.recommendations"
+        },
+        {
+          "pkg": "com.google.android.tvrecommendations"
+        },
+        {
+          "pkg": "com.google.android.backdrop"
+        },
+        {
+          "pkg": "cn.formovie.fengos.usermanual"
+        }
+      ]
+    },
+    {
+      "title": "Unused system apps",
+      "packages": [
+        {
+          "pkg": "com.android.camera2",
+          "note": "autofocus still works through Fengmi imaging without Camera2"
+        },
+        {
+          "pkg": "com.android.printspooler"
+        },
+        {
+          "pkg": "com.fengmi.testsuite",
+          "note": "factory test suite: disabled, never launched"
+        }
+      ]
+    },
+    {
+      "title": "Optional streaming apps, disabled on the tested unit by owner choice. Uncomment only apps you do not use.",
+      "packages": [
+        {
+          "pkg": "com.google.android.youtube.tv",
+          "optional": true
+        },
+        {
+          "pkg": "com.espn.score_center",
+          "optional": true
+        },
+        {
+          "pkg": "com.cbsnews.ott",
+          "optional": true
+        },
+        {
+          "pkg": "com.ted.android.tv",
+          "optional": true
+        },
+        {
+          "pkg": "com.nousguide.android.rbtv",
+          "optional": true
+        },
+        {
+          "pkg": "com.amazon.amazonvideo.livingroom",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.youtube.tvmusic",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.play.games",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.videos",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Optional voice assistant and Chromecast/mirroring, disabled on the tested unit by owner choice.",
+      "packages": [
+        {
+          "pkg": "com.google.android.katniss",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.speech.pumpkin",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.apps.mediashell",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/xiaomi-mi-4k-laser-projector-150/debloat.txt",
+    "commit": "e63c72080a417a129c555c1c275c7c733bf718ac"
+  }
+}

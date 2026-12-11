@@ -2,7 +2,7 @@
   "schema": 1,
   "source": {
     "repo": "Gathin23/cleanyourtv",
-    "commit": "b3ba652f81ef752d45ac93a950dd9256a09b3ada"
+    "commit": "e63c72080a417a129c555c1c275c7c733bf718ac"
   },
   "devices": [
     {
@@ -252,6 +252,14 @@
       "sdk": 34,
       "file": "devices/benq-e55-760.json",
       "sha256": "7c73760293202cfe7b4b75f173e3340e0a50139c2d5b9c94c31fa75c39f32e2e"
+    },
+    {
+      "id": "benq-e65-730",
+      "name": "BenQ E65-730",
+      "match": null,
+      "sdk": 30,
+      "file": "devices/benq-e65-730.json",
+      "sha256": "91a0bb845e8236c5fa43085fca306ae9c041be1ee8b560d1c26d1c239620d1c8"
     },
     {
       "id": "benq-gp520",
@@ -675,7 +683,7 @@
       "match": null,
       "sdk": 34,
       "file": "devices/google-tv-streamer-4k-kirkwood.json",
-      "sha256": "71644dafa7ae1df46b6dae658daaaa3b77c492ef49e253025ed3fd4e2307575e"
+      "sha256": "e860b4dbbbd9a03dde2e32e39e1bcae33fa9b9eaebd97f2d061672dc80d56608"
     },
     {
       "id": "grundig-50gfu7850b",
@@ -726,6 +734,14 @@
       "sha256": "97892916ef80366b2e66c6344e09ef8c83956a5046b78ba863adede51a47ecb8"
     },
     {
+      "id": "haier-h75s5ug",
+      "name": "Haier H75S5UG",
+      "match": null,
+      "sdk": null,
+      "file": "devices/haier-h75s5ug.json",
+      "sha256": "48bbcfe8c07f86df3a8d96fce7e17ebea9c455d42d49426bf968eec28bf9e26d"
+    },
+    {
       "id": "haier-hr9216eu",
       "name": "Haier MatrixTV GE",
       "match": null,
@@ -764,6 +780,14 @@
       "sdk": 34,
       "file": "devices/haier-matrixtv-de.json",
       "sha256": "0271e96312e235adb68b0e591c2b0659ec76e1f006e30d61a928557450bb1236"
+    },
+    {
+      "id": "haier-oled-tv-ae",
+      "name": "Haier OLED TV AE",
+      "match": null,
+      "sdk": 34,
+      "file": "devices/haier-oled-tv-ae.json",
+      "sha256": "02649613b95358edb0580a0c6ac29de873d4459b16efef798d137359a026410b"
     },
     {
       "id": "hikeen-smart-rtd285o",
@@ -915,7 +939,7 @@
       "match": null,
       "sdk": null,
       "file": "devices/hisense-smarttv-4k-ffm.json",
-      "sha256": "587d72864935b72e241ba4c708a017ae10cec8ece3367426e33ad7a2beab6515"
+      "sha256": "5cdc93c50c4005d0fe9c3071d57bcdf50a7f79d8a5f8df19d22f56f07f8471f6"
     },
     {
       "id": "hisense-u7-wutaishan",
@@ -964,6 +988,14 @@
       "sdk": 34,
       "file": "devices/homatics-box-4k-v2.json",
       "sha256": "5265ce099f18271676964fc7d96c9db79b72ab7a22b7c5eb174e795eaeb312a6"
+    },
+    {
+      "id": "homatics-box-r-4k-plus",
+      "name": "Homatics Box R 4K Plus",
+      "match": null,
+      "sdk": 34,
+      "file": "devices/homatics-box-r-4k-plus.json",
+      "sha256": "0ecf74db37b0bf86d1253233628148735184067ae1e40711b3ad912ccc2d67e9"
     },
     {
       "id": "homeplus-stb-6252c",
@@ -1083,7 +1115,15 @@
       "match": null,
       "sdk": 30,
       "file": "devices/jvc-android-tv-menlo.json",
-      "sha256": "f03dcb8c7c01cacdb7a3e7d490dcb522218678ebd7f8890882afcaa165f48871"
+      "sha256": "da36e5256bd97c5c2636b7b98f3d6dd1032ce44fdea73f45430bda18de24cf76"
+    },
+    {
+      "id": "jvc-lt-39vah3055",
+      "name": "JVC LT-39VAH3055",
+      "match": null,
+      "sdk": 30,
+      "file": "devices/jvc-lt-39vah3055.json",
+      "sha256": "28b83fb0c824528f9f5c348aea191826a867951656843997686947cc641ee3a3"
     },
     {
       "id": "jvc-lt-43km348",
@@ -1118,6 +1158,14 @@
       "sha256": "68b41feecdbea409a286a95750fb2b28f31780744b9017683ae809c70108a5fa"
     },
     {
+      "id": "kagis-4k-android-tv-yeongdeungpo",
+      "name": "KAGIS 4K Android TV",
+      "match": null,
+      "sdk": 30,
+      "file": "devices/kagis-4k-android-tv-yeongdeungpo.json",
+      "sha256": "9d20cff30106be90357038b25e1ac9ad28d8d54db0f17e9d4b6feae94cbfa302"
+    },
+    {
       "id": "kalley-43g200",
       "name": "Kalley 43G200",
       "match": null,
@@ -1148,6 +1196,14 @@
       "sdk": 30,
       "file": "devices/kivi-43u740nb.json",
       "sha256": "817a76b367eff20998d9652ac3bc763d9d6ef1195e290f063521606b54bf891d"
+    },
+    {
+      "id": "kivi-65u710kb",
+      "name": "KIVI 65U710KB",
+      "match": null,
+      "sdk": 30,
+      "file": "devices/kivi-65u710kb.json",
+      "sha256": "391cdceca47a245272fc37e2dc1db8adb1a6266599133ef9624bf36af6f58f94"
     },
     {
       "id": "kodak-55ca0909",
@@ -1286,12 +1342,28 @@
       "sha256": "d29210df2b6ddc6dcc100f307df57c07d096b58e853bd4496af4e3ccd8d88c9f"
     },
     {
+      "id": "mecool-km2",
+      "name": "MECOOL KM2",
+      "match": null,
+      "sdk": 34,
+      "file": "devices/mecool-km2.json",
+      "sha256": "5bd263e51b23ade3052a0cb34d2cf021429254e9a1aae50d8e22ad91d4a084de"
+    },
+    {
       "id": "mediatek-m7332",
       "name": "MediaTek m7332 Android TV board",
       "match": null,
       "sdk": 30,
       "file": "devices/mediatek-m7332.json",
       "sha256": "998c4d248a08b016f54b4183c8434d735299ce5cb14cf948790cfd1dac2fe095"
+    },
+    {
+      "id": "metz-40mtc6120z",
+      "name": "METZ 40MTC6120Z",
+      "match": null,
+      "sdk": null,
+      "file": "devices/metz-40mtc6120z.json",
+      "sha256": "932e809480bc361047764333b1adad3c1286f8741465b1fbc4123d4c5ace52d2"
     },
     {
       "id": "metz-43mub8000",
@@ -1606,6 +1678,14 @@
       "sha256": "b523d39c99a858e25121d59432d1f1b79966302a3ff25b977cacc0c5d0fdb95f"
     },
     {
+      "id": "philips-24na-4k",
+      "name": "Philips 24NA-4K",
+      "match": null,
+      "sdk": 34,
+      "file": "devices/philips-24na-4k.json",
+      "sha256": "5ac02f063444fd7caa9f8d3dd7f1889a8e8ef0f3f9355b3283a5935dc0c28052"
+    },
+    {
       "id": "philips-32pfs6402",
       "name": "Philips 32PFS6402/12",
       "match": null,
@@ -1789,7 +1869,7 @@
       "match": null,
       "sdk": null,
       "file": "devices/philips-google-tv-ta1.json",
-      "sha256": "1144a1a353a097b65c375c095f2a50eed9ad12ce595f9d83c46913eca33fb6ec"
+      "sha256": "8269ab191cfbc716056f0a9171d3bcd04573ca14fe299957f2914d36dd0e53ce"
     },
     {
       "id": "philips-google-tv-ta7",
@@ -1936,6 +2016,14 @@
       "sha256": "37d8edce73d94d032d3e1d4792010d1b153b612c027cde593c2290106a1fb169"
     },
     {
+      "id": "rocktek-g2-next",
+      "name": "RockTek G2 Next",
+      "match": null,
+      "sdk": 34,
+      "file": "devices/rocktek-g2-next.json",
+      "sha256": "9bc52f7ddde960380169e81e1563ac07a5528acabf797f78e933f89a227c3deb"
+    },
+    {
       "id": "rocktek-g2",
       "name": "RockTek G2",
       "match": null,
@@ -2014,6 +2102,14 @@
       "sdk": null,
       "file": "devices/sber-salute-tv-pb766.json",
       "sha256": "dcedc6db1095d90486397c609b5b8329e8048951744d0721f6b1a4fe4809da78"
+    },
+    {
+      "id": "sber-salute-tv-t5d",
+      "name": "Sber Salute TV",
+      "match": null,
+      "sdk": 33,
+      "file": "devices/sber-salute-tv-t5d.json",
+      "sha256": "efa8368bb94d25cf626a9efdca0934591e4e01d0f7bd2ef4adc70b83386e6058"
     },
     {
       "id": "seleco-tv39020hda9smart",
@@ -2301,7 +2397,7 @@
       "match": null,
       "sdk": 28,
       "file": "devices/sony-bravia-4k-gb.json",
-      "sha256": "ebc6108a298b3cc1a99c45b66f68665057e97fe7ded1ea1fb96585005ba89b39"
+      "sha256": "159c47c4b12baa2ff9a8f090df62cab219abbd709364c031e5e15590455313ad"
     },
     {
       "id": "sony-bravia-4k-ur2",
@@ -2472,6 +2568,14 @@
       "sha256": "c3b32fdc30a8c50f01bab4fddd8440c8fec5a331e08eba069f5cfe60d19788c1"
     },
     {
+      "id": "sony-kd-43x8200e",
+      "name": "Sony BRAVIA KD-43X8200E",
+      "match": null,
+      "sdk": 28,
+      "file": "devices/sony-kd-43x8200e.json",
+      "sha256": "51bcb91f3a01f5d6e367b797ddb4fde489ebd5789a90cf2f67c1eebf9ce104a8"
+    },
+    {
       "id": "sony-kd-49x8000g-hk",
       "name": "Sony BRAVIA KD-49X8000G",
       "match": null,
@@ -2501,7 +2605,7 @@
       "match": null,
       "sdk": 24,
       "file": "devices/sony-kd-55x8000c.json",
-      "sha256": "0f6f15639196fa48aee6db36145240f0caae5573aede1f40da303bc428cdca6d"
+      "sha256": "2264baf2142048427dfbfcfd46e3746207415e4c9564105f2d77d6771fb9c80e"
     },
     {
       "id": "sony-kd-55x80j",
@@ -2549,7 +2653,7 @@
       "match": null,
       "sdk": 28,
       "file": "devices/sony-kd-55xf7596.json",
-      "sha256": "55a174590763d06febbcffdc644caa0076fff76e238b488e61a831e64e2c0079"
+      "sha256": "255ed6a0b167f0dd567eb49ac739b5d77478a713db6c3b8f6fb5df6b2efb6f9f"
     },
     {
       "id": "sony-kd-55xf8096",
@@ -2760,6 +2864,14 @@
       "sha256": "5bd55b78b7ea2c28e58852e83a9d46fb28621636eb14f0260db5689d40484ee7"
     },
     {
+      "id": "tanix-tx6s",
+      "name": "Tanix TX6S",
+      "match": null,
+      "sdk": 29,
+      "file": "devices/tanix-tx6s.json",
+      "sha256": "2af8daf30494230194f5a83f8af0527292ace7636c3cec01897699920b92bcc1"
+    },
+    {
       "id": "tcl-32es570f",
       "name": "TCL 32ES570F",
       "match": null,
@@ -2861,7 +2973,7 @@
       "match": null,
       "sdk": null,
       "file": "devices/tcl-43p7l.json",
-      "sha256": "afb08982b51b41a363afbedadc9719b24ae633b8f061c6b6226d79ad875f1d08"
+      "sha256": "b476e603a2dc0f08feff0d946559b6d7adf4c4db6de71a504e5bcbc3374c1c5e"
     },
     {
       "id": "tcl-43s434",
@@ -2877,7 +2989,7 @@
       "match": null,
       "sdk": 30,
       "file": "devices/tcl-43s450f-ca.json",
-      "sha256": "a855223161325fe05ff1c1340eb8d0428e8a6f05b4255ce8baf27be711f3c23a"
+      "sha256": "30c00931e8a5083faceccc24a1d5f0f9fc3911f259d1126188eb5d00b49a2d61"
     },
     {
       "id": "tcl-43s5400a",
@@ -3237,7 +3349,7 @@
       "match": null,
       "sdk": 30,
       "file": "devices/tcl-75p635.json",
-      "sha256": "6c5fa6de2b598780f675a02fb903c4d66ef0d7f9404578a558c88047cfd2fa58"
+      "sha256": "61db6580b1a8964fea8b3425be9002184b6a0bb5226ddbf37883e1433966e56c"
     },
     {
       "id": "tcl-75p8k",
@@ -3246,6 +3358,14 @@
       "sdk": 31,
       "file": "devices/tcl-75p8k.json",
       "sha256": "bdac50c3fbb24c4cf84e0fd3db4c9f12645bb4f94123d45c6e674c95b48d162b"
+    },
+    {
+      "id": "tcl-85qm7k-google-tv",
+      "name": "TCL 85QM7K",
+      "match": null,
+      "sdk": 31,
+      "file": "devices/tcl-85qm7k-google-tv.json",
+      "sha256": "97370f8e87b2912b37fea66b210c0a6ad68e9311db1c77c5656770fb1b62ffa9"
     },
     {
       "id": "tcl-85rm7l-google-tv",
@@ -3429,7 +3549,7 @@
       "match": null,
       "sdk": null,
       "file": "devices/tcl-g08-us-google-tv.json",
-      "sha256": "562534b0f931753a96f1d6f23121b1236216f49e155acb2164109367dbba7fdf"
+      "sha256": "9d99cd3d665105f2c1c6543c4bec1f817fe1f1f9e8704b70d3574c1290ee2111"
     },
     {
       "id": "tcl-g09-google-tv",
@@ -3437,7 +3557,7 @@
       "match": null,
       "sdk": null,
       "file": "devices/tcl-g09-google-tv.json",
-      "sha256": "e322136b05065d4afdc53eb31be1234261a9e7b314bb7c76cf5188657863fe1f"
+      "sha256": "8ddce08a465bbfceee8d266f5e1dc02d619e32d16dcdacd46b7a841c512966b9"
     },
     {
       "id": "tcl-g10-google-tv",
@@ -3557,7 +3677,7 @@
       "match": null,
       "sdk": 34,
       "file": "devices/thomson-65qg7c14.json",
-      "sha256": "3a7a726624d6779dd7a45a7ff020fdf4b254d27b4e2eb756f64794bae90d6465"
+      "sha256": "2ac46e03b968c73d5c758ced6f8c067390145663ba908b4141b6c7bd658d6211"
     },
     {
       "id": "thomson-atv-r1",
@@ -3792,12 +3912,36 @@
       "sha256": "7e523b78d3d9aff84ebeb7cbf1885906614655dd55bac419a711a160cf48a7d6"
     },
     {
+      "id": "walton-gsmart-2ktv",
+      "name": "WALTON GSMART 2KTV",
+      "match": null,
+      "sdk": null,
+      "file": "devices/walton-gsmart-2ktv.json",
+      "sha256": "13caa4f98094b9b67bf245b8eeb4d5b1f0dd5e4ac1015d0438bec3f701cacf46"
+    },
+    {
+      "id": "wanbo-vali-1-pro",
+      "name": "Wanbo Vali 1 Pro projector",
+      "match": null,
+      "sdk": 34,
+      "file": "devices/wanbo-vali-1-pro.json",
+      "sha256": "e8a7a7161c89ada0ffcff7b3e3f1067027fa95882968aec679461d486ce16b7c"
+    },
+    {
       "id": "wanbo-x5-pro",
       "name": "Wanbo X5 Pro projector",
       "match": null,
       "sdk": 34,
       "file": "devices/wanbo-x5-pro.json",
       "sha256": "bf8862a6383e072148928902e570c294075d6a54b3479985c24d180faa48a4de"
+    },
+    {
+      "id": "wimius-g2",
+      "name": "WiMiUS G2 projector",
+      "match": null,
+      "sdk": 34,
+      "file": "devices/wimius-g2.json",
+      "sha256": "33fd49b13e10f3a5a0205796794439c06bc57d9afc129785aa81ecca86e4651a"
     },
     {
       "id": "xgimi-horizon-20",
@@ -3821,7 +3965,7 @@
       "match": null,
       "sdk": 30,
       "file": "devices/xgimi-mogo-2.json",
-      "sha256": "311f82afcc26e9a108277a8d44abc90537dac2281c9b405d39438240abdd0db9"
+      "sha256": "6bd4e80b0ebbe326af4a4bbcdc5bc4ab38b57b3d2e1bf5f9af431374b6ca6837"
     },
     {
       "id": "xgimi-mogo-3-pro",
@@ -3886,6 +4030,14 @@
       "sdk": 30,
       "file": "devices/xiaomi-fire-tv-aftne4e43f.json",
       "sha256": "3df14f174c8ec29773e223d8b31082bfaf38db90f80b8f2743c94bad708d2321"
+    },
+    {
+      "id": "xiaomi-mi-4k-laser-projector-150",
+      "name": "Xiaomi Mi 4K Laser Projector 150\"",
+      "match": null,
+      "sdk": 28,
+      "file": "devices/xiaomi-mi-4k-laser-projector-150.json",
+      "sha256": "09da910d8817ef55b23bcb6c38600581cc67f00edc1a82c412922e84d66fc4d6"
     },
     {
       "id": "xiaomi-mi-box-3",

@@ -1,0 +1,119 @@
+{
+  "schema": 1,
+  "id": "haier-h75s5ug",
+  "name": "Haier H75S5UG",
+  "tested": {
+    "os": "Android TV 14",
+    "sdk": null,
+    "build": null
+  },
+  "launcher": "com.google.android.tvlauncher",
+  "keep": [],
+  "groups": [
+    {
+      "title": "Boot-time app manager: apply in the first batch, as on the Candy sibling",
+      "packages": [
+        {
+          "pkg": "com.cvte.haier.tv.appmanager",
+          "note": "re-enables disabled apps at boot"
+        }
+      ]
+    },
+    {
+      "title": "Content recognition and retail demo",
+      "packages": [
+        {
+          "pkg": "tv.anoki.acr.anokiacroptin",
+          "note": "Anoki ACR opt-in (the vendor ACR daemon is firmware and keeps running)"
+        },
+        {
+          "pkg": "fusion.android.tv.demo",
+          "note": "retail demo"
+        }
+      ]
+    },
+    {
+      "title": "Haier auto-install, smart-device service and cleaner",
+      "packages": [
+        {
+          "pkg": "android.autoinstalls.config.haier.hanyang",
+          "note": "Haier auto-install stub"
+        },
+        {
+          "pkg": "com.haierubic.usmartdevice",
+          "note": "Haier smart-device (hOn) service"
+        },
+        {
+          "pkg": "com.haier.tvhousekeeper",
+          "note": "\"TV housekeeper\" memory cleaner"
+        }
+      ]
+    },
+    {
+      "title": "Google extras",
+      "packages": [
+        {
+          "pkg": "com.google.android.partnersetup",
+          "note": "partner-app attribution"
+        },
+        {
+          "pkg": "com.google.android.feedback",
+          "note": "Market Feedback Agent"
+        },
+        {
+          "pkg": "com.android.tv.feedbackconsent",
+          "note": "feedback consent prompt"
+        },
+        {
+          "pkg": "com.google.android.syncadapters.calendar",
+          "note": "calendar sync"
+        }
+      ]
+    },
+    {
+      "title": "Ad services",
+      "packages": [
+        {
+          "pkg": "com.android.adservices.api",
+          "note": "Privacy Sandbox ad services"
+        },
+        {
+          "pkg": "com.android.ondevicepersonalization.services",
+          "note": "on-device ad personalisation"
+        },
+        {
+          "pkg": "com.android.federatedcompute.services",
+          "note": "federated learning for ad personalisation"
+        }
+      ]
+    },
+    {
+      "title": "Stock-home rows (after the new launcher is Home)",
+      "packages": [
+        {
+          "pkg": "com.google.android.tvrecommendations",
+          "note": "recommendation and sponsored rows; the firmware turns it back on at every boot"
+        },
+        {
+          "pkg": "com.mediatek.android.leanbacklauncher.partnercustomizer",
+          "note": "partner rows for the stock home"
+        }
+      ]
+    },
+    {
+      "title": "This set has these off; uncomment the ones you don't use",
+      "packages": [
+        {
+          "pkg": "com.google.android.youtube.tvmusic",
+          "note": "YouTube Music",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/haier-h75s5ug/debloat.txt",
+    "commit": "e63c72080a417a129c555c1c275c7c733bf718ac"
+  }
+}

@@ -51,6 +51,9 @@
         {
           "pkg": "com.google.android.marvin.talkback",
           "note": "re-enable if you need the screen reader"
+        },
+        {
+          "pkg": "com.google.android.audioproxy"
         }
       ]
     },
@@ -70,6 +73,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/google-tv-streamer-4k-kirkwood/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "e63c72080a417a129c555c1c275c7c733bf718ac"
   }
 }
