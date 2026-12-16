@@ -87,6 +87,14 @@ class ParseList(unittest.TestCase):
             d = build.parse_list(f"# {prose}\n\n# Junk\ncom.a.b\n")
             self.assertEqual(d["tested"]["build"], want, prose)
 
+    def test_a_package_named_in_the_header_leaves_it_the_header(self):
+        # Like xiaomi-smart-projector-c025rgn, whose header lists what the factory left disabled.
+        d = build.parse_list("# Acme P1 (model P1), Android 14 (SDK 34)\n# Factory-disabled on this unit:\n#   com.a.b\n\n# Junk\ncom.c.d\n")
+        self.assertEqual(d["name"], "Acme P1")
+        self.assertEqual(d["tested"]["sdk"], 34)
+        self.assertEqual([g["title"] for g in d["groups"]], ["Junk"])
+        self.assertEqual([p["pkg"] for g in d["groups"] for p in g["packages"]], ["com.c.d"])
+
     def test_shell_metacharacters_are_not_package_names(self):
         d = build.parse_list("# T\n\n# Bad\ncom.a.b;reboot\n$(reboot)\ncom.ok.one\n")
         self.assertEqual([p["pkg"] for g in d["groups"] for p in g["packages"]], ["com.ok.one"])

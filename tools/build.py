@@ -94,7 +94,9 @@ def parse_list(text):
             elif not packages:
                 heading.append(line.lstrip("#").strip())
         title = heading[0].rstrip(":") if heading else ""
-        if not packages:
+        # The first block opening with prose is the header, even when it names a package in passing:
+        # "Factory-disabled on this unit:" followed by "#   com.google.android.youtube.tvmusic".
+        if not packages or (not header and not groups and not keep and len(heading) > 1 and block is blocks[0]):
             if not groups and not keep:
                 header += [line.lstrip("#").strip() for line in block]
             continue
