@@ -143,10 +143,10 @@ class Reports(unittest.TestCase):
     def test_an_amazon_code_is_the_model(self):
         r = build.reports("", {"tv": "Amazon Fire TV Stick 4K, 2nd gen 2023 (AFTKM, karat), Brazil"})
         self.assertEqual(r["model"], ["AFTKM"])
-        self.assertNotIn("codes", r)
+        self.assertEqual(r["codes"], ["karat"])
         r = build.reports("", {"tv": "Insignia 42\" F20 Fire TV (NS-42F201NA22, AFTEAMR311, blanche)"})
         self.assertEqual(r["model"], ["AFTEAMR311"])
-        self.assertEqual(r["codes"], ["NS-42F201NA22"])
+        self.assertEqual(r["codes"], ["NS-42F201NA22", "blanche"])
 
     def test_quoted_and_getprop_models(self):
         r = build.reports('# Philips 55OLED708/12, Poland\n# ro.product.model=Philips Google TV TA1  ro.product.device=PH1M_WW_9972\n'
