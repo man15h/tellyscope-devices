@@ -232,9 +232,12 @@ def reports(text, tv):
     known = {v.lower() for k in ("model", "device", "product") for v in out.get(k, [])} \
         | {v.lower() for v in CLIENT_TYPE.findall(text)}
     for piece in re.split(r"[,;/]|\bon\b|\band\b", re.sub(QUOTED, ",", bracket)):
-        piece = piece.strip()
-        for w in [piece] if re.fullmatch(CODE, piece) else [w for w in piece.split() if re.search(r"[\d_]", w)]:
-            if w.lower() in known or CHIP.fullmatch(w) or re.fullmatch(r"(19|20)\d\d|\d+[KkPp]|\d+(\.\d+)?", w):
+        # A bracket nested in the bracket leaves "(G03_4K_GB" or "MT9676)": strip it before the filters see the word.
+        piece = piece.strip(" ()")
+        words = [w.strip("()") for w in piece.split()]
+        for w in [piece] if re.fullmatch(CODE, piece) else [w for w in words if re.search(r"[\d_]", w)]:
+            if w.lower() in known or CHIP.fullmatch(w) or re.fullmatch(r"(19|20)\d\d|\d+[KkPp]|\d+(\.\d+)?", w) \
+                    or re.match(r"(ro|persist)\.", w):
                 continue
             if re.search(r"[\d_]", w) or re.fullmatch(r"[a-z]{3,}", w):
                 add("codes", [w])

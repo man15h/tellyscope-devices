@@ -135,6 +135,11 @@ class Reports(unittest.TestCase):
         self.assertEqual(r["product"], ["BRAVIA_VH2_PA", "C06_2K_GB"])
         self.assertNotIn("codes", r)
 
+    def test_a_nested_bracket_leaves_no_bracket_on_a_code(self):
+        r = build.reports("", {"tv": "TCL UnionTV (Realtek MT9676 (persist.tcl.client_type TCL-LA-RT41KB-S1), "
+                                     "board V8-R51MT05-LF1V652 (G03_4K_GB)), Latin America"})
+        self.assertEqual(r["codes"], ["V8-R51MT05-LF1V652", "G03_4K_GB"])
+
     def test_quoted_and_getprop_models(self):
         r = build.reports('# Philips 55OLED708/12, Poland\n# ro.product.model=Philips Google TV TA1  ro.product.device=PH1M_WW_9972\n'
                           '# Sony (model string "BRAVIA 4K GB ATV3"), ro.product.model is "SmartTV 4K FFM"', None)
