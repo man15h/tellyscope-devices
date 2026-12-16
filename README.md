@@ -168,6 +168,7 @@ logos too, so a logo doesn't have to be used in `lists/streaming.json` here.
 `{"schema", "source": {"repo", "commit"}, "devices": [{"id", "name", "match", "reports", "sdk", "file", "sha256"}], "lists": {"<name>": {"file", "sha256"}}, "logos": {"<logo>": {"file", "sha256"}}}`,
 one `devices` entry per device file, with `match` copied from `match/<id>.json` (`null` when there is
 none), `reports` copied from the device file and `sdk` from `tested.sdk`; `lists` has `launchers`, `labels`, `streaming` and `protected`.
+Each `devices` entry is one compact line; the rest is indented like the device files. It is still plain JSON.
 
 ## Contributing
 
