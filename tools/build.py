@@ -94,9 +94,10 @@ def parse_list(text):
             elif not packages:
                 heading.append(line.lstrip("#").strip())
         title = heading[0].rstrip(":") if heading else ""
-        # The first block opening with prose is the header, even when it names a package in passing:
-        # "Factory-disabled on this unit:" followed by "#   com.google.android.youtube.tvmusic".
-        if not packages or (not header and not groups and not keep and len(heading) > 1 and block is blocks[0]):
+        # The first block opening with prose is the header, even when it names a commented package in passing:
+        # "Factory-disabled on this unit:" followed by "#   com.google.android.youtube.tvmusic". An uncommented
+        # line is a list entry, never a mention, so such a block stays a group.
+        if not packages or (block is blocks[0] and len(heading) > 1 and all(p.get("optional") for p in packages)):
             if not groups and not keep:
                 header += [line.lstrip("#").strip() for line in block]
             continue
@@ -488,6 +489,9 @@ def check():
                 errors.append(f"match/{mf.name}: '{key}' must be a list of non-empty strings")
     for df in sorted((ROOT / "devices").glob("*.json")):
         device = json.loads(df.read_text(encoding="utf-8"))
+        # The app drops a list without a name from the index, so it could not be shown even by hand.
+        if not (isinstance(device.get("name"), str) and device["name"].strip()):
+            errors.append(f"devices/{df.name}: 'name' must be a non-empty string")
         names = [p["pkg"] for p in device["keep"]] + \
                 [p["pkg"] for g in device["groups"] for p in g["packages"]]
         errors += [f"devices/{df.name}: not a package name: {n!r}"
