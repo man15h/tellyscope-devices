@@ -237,7 +237,6 @@
   ],
   "reports": {
     "device": [
-      "are",
       "MT9655"
     ],
     "chipset": [
@@ -248,7 +247,7 @@
       3789
     ],
     "region": [
-      "China JuUI"
+      "China"
     ]
   },
   "source": {

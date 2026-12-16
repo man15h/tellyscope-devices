@@ -79,9 +79,6 @@
     }
   ],
   "reports": {
-    "model": [
-      "examples"
-    ],
     "device": [
       "umeda"
     ]

@@ -151,9 +151,6 @@
     }
   ],
   "reports": {
-    "model": [
-      "says"
-    ],
     "device": [
       "tarzan"
     ],

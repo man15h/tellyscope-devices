@@ -52,8 +52,7 @@
   ],
   "reports": {
     "model": [
-      "SmartTV",
-      "properties"
+      "SmartTV"
     ],
     "device": [
       "SmartTV",

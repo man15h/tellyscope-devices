@@ -144,6 +144,59 @@ class Reports(unittest.TestCase):
         self.assertEqual(r["region"], ["Spain"])
         self.assertEqual(r["names"], ["KD-43XF8096"])
 
+    def test_prose_words_after_a_label(self):
+        for line in ("odm/vendor/system partitions report MiTV-MOOQ1, only ro.product.model says MOOQ3.",
+                     "Third unit: the same model again (system language es-ES).",
+                     "Check the PatchWall block and the device doc before disabling it.",
+                     "Only the product layer is renamed BenQ_GP01.",
+                     "The model is unconfirmed, the label is unknown, model not set, ro.product.model properties.",
+                     "Device are, device differs, device strings, product identity, product codename here.",
+                     "Brand model reports, model examples, model ro.product.model, US model Android TV 9."):
+            r = build.reports("# " + line, None)
+            for key in ("model", "device", "product"):
+                self.assertNotIn(key, r, line)
+
+    def test_another_lists_values_are_not_read(self):
+        r = build.reports('# Aiwa AI PONT (device osaka). Same "AI PONT" family as examples/rca-ai-pont '
+                          "(device redwood, stock tvlauncher) and examples/benq-e55-760.", None)
+        self.assertEqual(r["device"], ["osaka"])
+        r = build.reports("# Mecool KM2 (device LAS). Not the KM2 Plus (examples/mecool-km2-plus/, device YYC).", None)
+        self.assertEqual(r["device"], ["LAS"])
+
+    def test_chip_names_are_not_models(self):
+        self.assertNotIn("model", build.reports("# Tesla Q55E655GUS, MediaTek mt5896 (SoC model MT9676).", None))
+        r = build.reports("", {"tv": 'TCL / FFalcon China (tcl9655_cn, MediaTek MT9655 "merak", UTT2.250416.001 AU01)'})
+        self.assertNotIn("model", r)
+        self.assertIn("mt9655", r["chipset"])
+
+    def test_year_before_model_and_second_tested_model(self):
+        r = build.reports("# Philips 55PUS7503/12 (TP Vision TPM171E, device PH7M_EU_5596), Europe, 2018 model "
+                          "Second tested model: Philips 50PUS7303/12, Europe", None)
+        self.assertNotIn("model", r)
+        self.assertIn("Philips 50PUS7303/12", r["names"])
+        self.assertEqual(build.reports('# TCL Smart TV Pro, Android 12 Model "Smart TV Pro", device G08', None)["model"],
+                         ["Smart TV Pro"])
+
+    def test_region_stops_at_firmware_and_build(self):
+        for tv, region in (("Sony KD-55X8509C (BRAVIA_ATV2), EU firmware", ["EU"]),
+                           ("TCL 50S434 (BeyondTV), US AR02 build", ["US"]),
+                           ("Xiaomi MiTV-MSSP1 (MiTV-MSSP1), firmware PI.5925", None),
+                           ("JVC LT-39VAH3055 (tokyo), build RTOC.250820.001", None),
+                           ("Xiaomi MiTV-AXSO2 (MiTV-AXSO2), Android 11", None),
+                           ("Xiaomi Mi Box S (MIBOX4, oneday), streaming box", None),
+                           ("Philips 55OLED707 (PH1M), UK, Poland, Germany", None)):
+            self.assertEqual(build.reports("", {"tv": tv}).get("region"), region, tv)
+
+    def test_names_are_retail_names(self):
+        for tv, names in (('Hotack Smart2K (pjt), also sold as "Whale TV 95C8"', None),
+                          ("TCL 75P8K / 55 (G10)", None),
+                          ("Byintek U4 / 1080P (U4)", None),
+                          ("Fire TV Stick Lite / HD, 1st gen 2020 (sheldon)", None),
+                          ("TCL ES560 / likely 32ES560 (G06)", ["32ES560"]),
+                          ("TCL C845X2 / 75C845X2, UK/Europe (G10)", ["75C845X2"])):
+            self.assertEqual(build.reports("", {"tv": tv}).get("names"), names, tv)
+        self.assertEqual(build.reports('# Hotack Smart2K, device name "Whale TV 95C8"', None)["names"], ["Whale TV 95C8"])
+
 
 class Index(unittest.TestCase):
     def test_every_device_is_listed_and_unmatched_ones_have_null_match(self):

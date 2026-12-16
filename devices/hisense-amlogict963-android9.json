@@ -41,9 +41,6 @@
     }
   ],
   "reports": {
-    "model": [
-      "unconfirmed"
-    ],
     "device": [
       "AMLOGICT963"
     ],

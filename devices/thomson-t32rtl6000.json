@@ -157,7 +157,6 @@
   ],
   "reports": {
     "device": [
-      "strings",
       "R1"
     ],
     "product": [

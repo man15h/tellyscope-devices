@@ -79,9 +79,6 @@
     ],
     "chipset": [
       "m5621"
-    ],
-    "region": [
-      "firmware PI.5926"
     ]
   },
   "source": {

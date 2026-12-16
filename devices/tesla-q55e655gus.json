@@ -74,9 +74,6 @@
     }
   ],
   "reports": {
-    "model": [
-      "MT9676"
-    ],
     "device": [
       "sepolia"
     ],
