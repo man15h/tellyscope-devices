@@ -373,5 +373,39 @@ class CheckDevicesTest(unittest.TestCase):
         self.assertIn("devices/acer-ar3-r3.json: 'name' must be a non-empty string", err.getvalue())
 
 
+class CheckReaderTest(unittest.TestCase):
+    """index.json as the released apps read it: a row they drop is a TV they can't show."""
+
+    def setUp(self):
+        import json
+        self.index = json.loads((build.ROOT / "index.json").read_text(encoding="utf-8"))
+
+    def errors(self):
+        import json
+        return "\n".join(build.check_reader(json.dumps(self.index)))
+
+    def test_the_committed_index_reads(self):
+        self.assertEqual(self.errors(), "")
+
+    def test_a_row_the_app_drops_fails(self):
+        rows = self.index["devices"]
+        rows[0]["sha256"] = "x"
+        rows[1]["name"] = "\u200e "
+        rows[2]["sdk"] = "34"
+        rows[3]["file"] = "devices/a b.json"
+        e = self.errors()
+        for line in ("row 1: 'sha256'", "row 2: 'name'", "row 3: 'sdk'", "row 4: 'file'"):
+            self.assertIn(line, e)
+
+    def test_an_id_unlike_its_device_file_fails(self):
+        self.index["devices"][0]["id"] = "acer-other"
+        self.assertIn("devices/acer-ar3-r3.json: the app needs", self.errors())
+
+    def test_too_deep_or_too_big_fails(self):
+        self.assertEqual(build.depth('{"a": "[[[", "b": [[{}]]}'), 3)
+        self.assertIn("nested over 32", "\n".join(build.check_reader('{"x": ' + "[" * 33 + "]" * 33 + "}")))
+        self.assertIn("over 2097152 bytes", "\n".join(build.check_reader('{"x": "' + "a" * (2 << 20) + '"}')))
+
+
 if __name__ == "__main__":
     unittest.main()
