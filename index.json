@@ -2,7 +2,7 @@
   "schema": 1,
   "source": {
     "repo": "Gathin23/cleanyourtv",
-    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
+    "commit": "30b33f18004ff56db85a6c015cdfa75e6cf711fd"
   },
   "devices": [
     {
@@ -790,6 +790,14 @@
       "sha256": "2821138935b82775ba8912d8cf3a90a872c992d9db10bc3e52ae9a61e4a08008"
     },
     {
+      "id": "haier-s4-50",
+      "name": "Haier Smart TV S4 50\"",
+      "match": null,
+      "sdk": null,
+      "file": "devices/haier-s4-50.json",
+      "sha256": "2e9b30916485d2674340aae3da0e921d3a62075c257fbe7b7364e74d3e146d5d"
+    },
+    {
       "id": "hikeen-smart-rtd285o",
       "name": "Hikeen smart TV",
       "match": null,
@@ -907,7 +915,7 @@
       "match": null,
       "sdk": null,
       "file": "devices/hisense-hismarttv-a4-android11.json",
-      "sha256": "03a2a4ac0ca47feb0e83c9ec327da11ce9c7123108fac78e46b519967c51d7d3"
+      "sha256": "83ae63b1b01a6a356d2865004e2232f1913dbee0a16175c33cbd4e5029b03712"
     },
     {
       "id": "hisense-hismarttv-a4",
@@ -929,9 +937,9 @@
       "id": "hisense-smarttv-4k-ffm-lushan",
       "name": "Hisense SmartTV 4K FFM",
       "match": null,
-      "sdk": null,
+      "sdk": 31,
       "file": "devices/hisense-smarttv-4k-ffm-lushan.json",
-      "sha256": "b4a85121ad4ebe21d41f34f4796a98e9c1d9e097094fb1d6006222d3651db846"
+      "sha256": "7de9623bd448ec7d6a0367df833d5d8c89bdf4368e4d5e2c2f720e88bddbb812"
     },
     {
       "id": "hisense-smarttv-4k-ffm",
@@ -2333,7 +2341,7 @@
       "match": null,
       "sdk": null,
       "file": "devices/skyworth-swtv-21ae.json",
-      "sha256": "e1d901f765b2406a6d6c98fad4312cbabe0150aed8a25663e98b98e0933ca380"
+      "sha256": "495e55072744aa06a8638b43027ba5bb71d8f578a46c89cf15f62285c496ecef"
     },
     {
       "id": "skyworth-swtv-22ae-fhd-android11",
@@ -2389,7 +2397,7 @@
       "match": null,
       "sdk": null,
       "file": "devices/sony-bravia-4k-gb-us.json",
-      "sha256": "9f2bde038f239ecbc3c37dd00d51d157dd98ed0c30ebe9a9d5cf1d6bb7844bab"
+      "sha256": "428b34edb27d3f87a397b192c9b4659fbb1a141f20f0876f96b8e5f6c0061f26"
     },
     {
       "id": "sony-bravia-4k-gb",
@@ -2413,7 +2421,7 @@
       "match": null,
       "sdk": 29,
       "file": "devices/sony-bravia-4k-ur3.json",
-      "sha256": "b63038b2f66318e92ddb4a4b28e2e241bb6c0386112bb57ca7365f4d18da6211"
+      "sha256": "2c07e1333452bd29ca3363ed5032d47bbeba1434e711ec257333329da4b019f4"
     },
     {
       "id": "sony-bravia-4k-vh1",

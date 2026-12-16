@@ -1,0 +1,164 @@
+{
+  "schema": 1,
+  "id": "haier-s4-50",
+  "name": "Haier Smart TV S4 50\"",
+  "tested": {
+    "os": "Android TV 14",
+    "sdk": null,
+    "build": null
+  },
+  "launcher": "com.google.android.tvlauncher",
+  "keep": [],
+  "groups": [
+    {
+      "title": "Boot-time app manager: apply in the first batch, as on the Candy and H75S5UG siblings",
+      "packages": [
+        {
+          "pkg": "com.cvte.haier.tv.appmanager",
+          "note": "Haier/CVTE app manager started at boot"
+        }
+      ]
+    },
+    {
+      "title": "Content recognition, retail demo, auto-install",
+      "packages": [
+        {
+          "pkg": "tv.anoki.acr.anokiacroptin",
+          "note": "Anoki ACR opt-in (the vendor ACR daemon is firmware and keeps running)"
+        },
+        {
+          "pkg": "fusion.android.tv.demo",
+          "note": "retail demo"
+        },
+        {
+          "pkg": "android.autoinstalls.config.haier.hanyang",
+          "note": "Haier partner auto-install stub"
+        }
+      ]
+    },
+    {
+      "title": "Haier extras (Russian market)",
+      "packages": [
+        {
+          "pkg": "com.haierubic.usmartdevice",
+          "note": "Haier smart-device (hOn) service; process still started at boot, see above"
+        },
+        {
+          "pkg": "com.haier.gamingbar",
+          "note": "Gaming Bar overlay and its global key receivers; process still started at boot"
+        },
+        {
+          "pkg": "ru.haier.evo",
+          "note": "EVO home with AppMetrica, AppsFlyer and Firebase push; its Home accessibility service was not enabled"
+        },
+        {
+          "pkg": "com.haier.apps.evoSmart",
+          "note": "EVO local-apps catalogue; the remote's EVO button does nothing after this"
+        },
+        {
+          "pkg": "com.haier.apps",
+          "note": "holds KinopoiskActivity: the remote's Kinopoisk button does nothing after this"
+        },
+        {
+          "pkg": "com.haier.tvhousekeeper",
+          "note": "\"TV housekeeper\" memory cleaner"
+        }
+      ]
+    },
+    {
+      "title": "Google extras",
+      "packages": [
+        {
+          "pkg": "com.google.android.feedback",
+          "note": "Market Feedback Agent"
+        },
+        {
+          "pkg": "com.android.tv.feedbackconsent",
+          "note": "feedback consent prompt"
+        },
+        {
+          "pkg": "com.google.android.syncadapters.calendar",
+          "note": "calendar sync, about 120 MB RSS"
+        },
+        {
+          "pkg": "com.google.android.videos",
+          "note": "Google TV app; the stock home's \"Shop\" tab is the launcher's own and stays"
+        },
+        {
+          "pkg": "com.google.android.play.games",
+          "note": "Play Games"
+        },
+        {
+          "pkg": "com.google.android.backdrop",
+          "note": "Ambient mode screensaver (the screensaver was off on this set)"
+        },
+        {
+          "pkg": "com.mstar.android.tv.disclaimercustomization",
+          "note": "first-run legal disclaimer"
+        }
+      ]
+    },
+    {
+      "title": "Ad services",
+      "packages": [
+        {
+          "pkg": "com.android.adservices.api",
+          "note": "Privacy Sandbox ad services"
+        },
+        {
+          "pkg": "com.android.ondevicepersonalization.services",
+          "note": "on-device ad personalisation"
+        },
+        {
+          "pkg": "com.android.federatedcompute.services",
+          "note": "federated learning for ad personalisation"
+        }
+      ]
+    },
+    {
+      "title": "Stock-home rows. On the stock home these three also took the Inputs and Wi-Fi icons off its top bar, so they",
+      "packages": [
+        {
+          "pkg": "com.google.android.tvrecommendations",
+          "note": "recommendation and sponsored rows",
+          "optional": true
+        },
+        {
+          "pkg": "com.mediatek.android.leanbacklauncher.partnercustomizer",
+          "note": "partner rows for the stock home",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.partnersetup",
+          "note": "partner-app attribution",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "This set has these off; uncomment the ones you don't use",
+      "packages": [
+        {
+          "pkg": "com.netflix.ninja",
+          "note": "Netflix; the firmware turns it back on at every boot (see above)",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.katniss",
+          "note": "Assistant and voice search; also turned back on at every boot",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.tv.assistant",
+          "note": "Assistant LED service (stays off)",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/haier-s4-50/debloat.txt",
+    "commit": "30b33f18004ff56db85a6c015cdfa75e6cf711fd"
+  }
+}

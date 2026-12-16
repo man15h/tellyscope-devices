@@ -4,7 +4,7 @@
   "name": "Hisense SmartTV 4K FFM",
   "tested": {
     "os": "Google TV 12",
-    "sdk": null,
+    "sdk": 31,
     "build": null
   },
   "launcher": "com.google.android.apps.tv.launcherx",
@@ -176,6 +176,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/hisense-smarttv-4k-ffm-lushan/debloat.txt",
-    "commit": "a1e948c665abf5af86c3aab08fe05053686a6bf3"
+    "commit": "30b33f18004ff56db85a6c015cdfa75e6cf711fd"
   }
 }

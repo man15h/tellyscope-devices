@@ -142,7 +142,7 @@
       ]
     },
     {
-      "title": "Kept by this owner; safe to disable if you don't use them (all disabled on the X900E list)",
+      "title": "Kept by this owner; safe to disable if you don't use them (all disabled on the X900E list, and",
       "packages": [
         {
           "pkg": "com.google.android.backdrop",
@@ -168,11 +168,46 @@
           "optional": true
         }
       ]
+    },
+    {
+      "title": "Disabled on the X800D by owner's choice; uncomment the ones you don't use",
+      "packages": [
+        {
+          "pkg": "com.google.android.katniss",
+          "note": "Google Assistant / voice search",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.speech.pumpkin",
+          "note": "offline voice-command parser for the Assistant",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.dialservice",
+          "note": "DIAL: phone apps \"cast\" YouTube/Netflix to the TV",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.smarthomesettings",
+          "note": "\"Works with Alexa\" setup (see the note above)",
+          "optional": true
+        },
+        {
+          "pkg": "com.amazon.amazonvideo.livingroom",
+          "note": "Prime Video",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.partnersetup",
+          "note": "Google partner setup/attribution",
+          "optional": true
+        }
+      ]
     }
   ],
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-bravia-4k-gb-us/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "30b33f18004ff56db85a6c015cdfa75e6cf711fd"
   }
 }
