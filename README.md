@@ -31,13 +31,12 @@ but the user can pick it. A match rule whose device is gone is skipped.
 ## How an app uses it
 
 1. Download `index.json` (cache it, revalidate with the ETag).
-2. Read `ro.product.manufacturer`, `ro.product.model`, `ro.product.device` and `ro.build.version.sdk`
-   from the TV, and look for an entry whose `match` fits. With no fit, compare what the TV reports with
-   each entry's `reports`. Matching is done on the phone. With no fit at all, let the user pick their
-   TV from the index by `name`.
+2. Find the TV's list, as in [Finding the TV's list](#finding-the-tvs-list). Matching is done on the phone. With no
+   list found, let the user pick their TV from the index by `name`.
 3. Download only that entry's `file` and check it against `sha256`.
-4. Show the list. Pre-tick only when the entry was matched (or picked) and the TV's SDK equals `sdk`, and only packages
-   that are installed, enabled and not marked `optional`. Anything weaker is shown unticked.
+4. Show the list. Pre-tick only when the list was picked, matched by its rule, or found exact by values and passing
+   the app check, and the TV's SDK equals `sdk`; and only packages that are installed, enabled and not marked
+   `optional`. Lists to choose from, and anything weaker, are shown unticked.
 
 An app that sees a `schema` it doesn't know shows no suggestions.
 
@@ -48,6 +47,58 @@ The files under `lists/` and `logos/` work the same way: the index gives each on
 proves nothing about who wrote it. The protection is the review before merge, plus the app's own rules:
 `keep` can only add to the packages an app refuses to touch, never remove from them, and an app acts
 only on packages the TV itself lists.
+
+### Finding the TV's list
+
+This is what Tellyscope does; another app can do the same from the index alone.
+
+**Read from the TV:** `ro.product.brand`, `ro.product.manufacturer`, `ro.product.model`, `ro.product.device`,
+`ro.product.name` (the product), `ro.build.version.sdk`, and the device name (`settings get global device_name`).
+The owner can change the device name, so it is never in a `match` rule.
+
+**Compare squashed:** lowercase, letters and digits only, so `MiTV-AXFR0` equals `mitv axfr0`. A value agrees
+when it equals one of the list's values squashed and is at least 3 characters (2 for a device or product equal to
+the list's own `device` or `product`, like `R4`).
+
+**Each list's maker.** The index has no maker field. It is the first word of `name`, unless no list's `id` starts
+with that word (the part before the first `-`) and a later word of `name` equals the list's own id prefix:
+"Chromecast with Google TV" (`google-…`) is Google's, "Skyworth Coocaa K3" stays Skyworth's.
+
+**The TV's maker:** a list maker equal to the TV's brand, else to its manufacturer. Else the one maker of 3 letters
+or more that is whole words of the brand or manufacturer ("Chengdu XGIMI Tech Co., Ltd." is XGIMI's, "Acerbis" is
+not Acer's). The brand goes first: a Toshiba made by Hisense is Toshiba's. Only that maker's lists take part from
+step 3 on; no maker, no list.
+
+**In order, the first that gives a list wins:**
+
+1. Picked by hand: that list.
+2. A `match` rule fits: that list. Every key in the rule equals one of its values, ignoring case.
+3. Exact by values. Per list, the fields that agree:
+   - model: the TV's model with `reports.model` or `codes`, or the model's core with the core of `name` or any of
+     `names`. A core is the words without the maker and without projector, tv, smart, android, google, box,
+     streaming, stick, player, squashed, 3 characters or more.
+   - device: with `reports.device` or `codes`. product: with `reports.product` or `codes`.
+   - name: the device name's core with the core of `name` or `names`.
+   - A list with empty `reports` agrees only on a model or device name that is whole consecutive words of its
+     `name` (split on spaces) or of its `id` (split on `-`).
+
+   Two rules decide:
+   - **A differing code rules a list out:** the TV's device or product is not one of the list's non-empty
+     `reports.device` or `reports.product`.
+   - **A list loses only to one that agrees on a value it gives.** A beats B when A agrees on a field B does not
+     and B gives that field: `name` always, `model` when B has a `reports.model` or no `reports` at all, `device`
+     and `product` when B has them.
+
+   One list left of several that agree: exact. One list agreed at all: exact when it agrees on two fields, or no
+   other list of the maker agrees on the same field (ruled out or not); otherwise it is offered alone.
+4. Several fit: the lists left after step 3 are offered to choose from.
+5. Near: nothing agrees, so offer the lists whose `name` or `names` are close: the TV's model or device name,
+   without the maker, is whole consecutive words of the list's name, or the list's core is whole words of it.
+6. None.
+
+**Pre-tick** only a list from steps 1 or 2, or an exact one from step 3 when the TV has at least 75% of that list's
+non-optional packages installed (on or off). Below that, the exact list is offered unticked instead. Then step 4 of
+[How an app uses it](#how-an-app-uses-it) applies.
 
 ## Use your own lists
 
@@ -64,7 +115,8 @@ launchers may turn on an accessibility service is decided inside the app, never 
 
 ## File format
 
-All files are plain JSON (UTF-8, no comments).
+All files are plain JSON (UTF-8, no comments). Keys can be added under schema 1, and a reader ignores keys it does
+not know; a change an old reader would misread raises `schema`.
 
 ### `match/<id>.json`
 
