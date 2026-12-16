@@ -140,6 +140,14 @@ class Reports(unittest.TestCase):
                                      "board V8-R51MT05-LF1V652 (G03_4K_GB)), Latin America"})
         self.assertEqual(r["codes"], ["V8-R51MT05-LF1V652", "G03_4K_GB"])
 
+    def test_an_amazon_code_is_the_model(self):
+        r = build.reports("", {"tv": "Amazon Fire TV Stick 4K, 2nd gen 2023 (AFTKM, karat), Brazil"})
+        self.assertEqual(r["model"], ["AFTKM"])
+        self.assertNotIn("codes", r)
+        r = build.reports("", {"tv": "Insignia 42\" F20 Fire TV (NS-42F201NA22, AFTEAMR311, blanche)"})
+        self.assertEqual(r["model"], ["AFTEAMR311"])
+        self.assertEqual(r["codes"], ["NS-42F201NA22"])
+
     def test_quoted_and_getprop_models(self):
         r = build.reports('# Philips 55OLED708/12, Poland\n# ro.product.model=Philips Google TV TA1  ro.product.device=PH1M_WW_9972\n'
                           '# Sony (model string "BRAVIA 4K GB ATV3"), ro.product.model is "SmartTV 4K FFM"', None)

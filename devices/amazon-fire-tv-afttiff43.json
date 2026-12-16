@@ -222,11 +222,11 @@
     }
   ],
   "reports": {
+    "model": [
+      "AFTTIFF43"
+    ],
     "device": [
       "brandenburg"
-    ],
-    "codes": [
-      "AFTTIFF43"
     ]
   },
   "source": {

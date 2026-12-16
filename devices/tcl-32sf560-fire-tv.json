@@ -355,11 +355,11 @@
     }
   ],
   "reports": {
+    "model": [
+      "AFTSHN02"
+    ],
     "device": [
       "shine"
-    ],
-    "codes": [
-      "AFTSHN02"
     ]
   },
   "source": {

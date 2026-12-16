@@ -167,6 +167,9 @@
     }
   ],
   "reports": {
+    "model": [
+      "AFTKA"
+    ],
     "device": [
       "kara"
     ]

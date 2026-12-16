@@ -176,12 +176,14 @@
     }
   ],
   "reports": {
+    "model": [
+      "AFTEAMR311"
+    ],
     "device": [
       "blanche"
     ],
     "codes": [
-      "NS-42F201NA22",
-      "AFTEAMR311"
+      "NS-42F201NA22"
     ]
   },
   "source": {

@@ -411,11 +411,13 @@
     }
   ],
   "reports": {
+    "model": [
+      "AFTMA2857F"
+    ],
     "device": [
       "shine"
     ],
     "codes": [
-      "AFTMA2857F",
       "L32MB-FPEU"
     ]
   },
