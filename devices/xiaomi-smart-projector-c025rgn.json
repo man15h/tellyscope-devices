@@ -1,24 +1,15 @@
 {
   "schema": 1,
   "id": "xiaomi-smart-projector-c025rgn",
-  "name": "",
+  "name": "Xiaomi Smart Projector",
   "tested": {
-    "os": null,
-    "sdk": null,
-    "build": null
+    "os": "Android 14",
+    "sdk": 34,
+    "build": "UKNV.260130.001"
   },
-  "launcher": null,
+  "launcher": "com.google.android.apps.tv.launcherx",
   "keep": [],
   "groups": [
-    {
-      "title": "Xiaomi Smart Projector (model C025RGN, codename/product \"tianshanrm\", board tianshan, FORMOVIE ODM,",
-      "packages": [
-        {
-          "pkg": "com.google.android.youtube.tvmusic",
-          "optional": true
-        }
-      ]
-    },
     {
       "title": "Google telemetry and partner auto-installs",
       "packages": [
