@@ -236,9 +236,26 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "BRAVIA 4K GB ATV3"
+    ],
+    "device": [
+      "BRAVIA_ATV3_4K"
+    ],
+    "product": [
+      "BRAVIA_ATV3_4K_BR"
+    ],
+    "chipset": [
+      "mt5891"
+    ],
+    "region": [
+      "Brazil"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-xbr-55x805g-br/debloat.txt",
-    "commit": "8672e68e8a24c1258e4662cd11daa4ed13795dad"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

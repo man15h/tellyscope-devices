@@ -134,6 +134,20 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "AiPlus4K"
+    ],
+    "device": [
+      "yeongdeungpo"
+    ],
+    "product": [
+      "KAGIS_4K_ATV"
+    ],
+    "chipset": [
+      "m7322"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/kagis-4k-android-tv-yeongdeungpo/debloat.txt",

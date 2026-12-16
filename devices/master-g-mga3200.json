@@ -148,9 +148,27 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "R1",
+      "strings"
+    ],
+    "product": [
+      "MASTER-G"
+    ],
+    "codes": [
+      "R1`"
+    ],
+    "ram_mb": [
+      1536
+    ],
+    "region": [
+      "Chile"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/master-g-mga3200/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

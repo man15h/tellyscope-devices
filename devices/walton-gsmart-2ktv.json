@@ -150,6 +150,7 @@
       ]
     }
   ],
+  "reports": {},
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/walton-gsmart-2ktv/debloat.txt",

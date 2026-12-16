@@ -44,9 +44,23 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "himalaya"
+    ],
+    "product": [
+      "AURZEN_BOOMAIR"
+    ],
+    "chipset": [
+      "m7332"
+    ],
+    "ram_mb": [
+      1741
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/aurzen-boom-air/debloat.txt",
-    "commit": "fe6cdcefa817da9f6facd3a17a3c5a086124f258"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

@@ -349,9 +349,29 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "BRAVIA_VH1",
+      "Valhalla_EU"
+    ],
+    "product": [
+      "codename",
+      "BRAVIA_VH1_EU",
+      "BRAVIA_VH1_UC"
+    ],
+    "codes": [
+      "KD-55XH9096",
+      "KD-65XH9296",
+      "XBR-55X900H"
+    ],
+    "chipset": [
+      "mt5895",
+      "mt5835"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-bravia-4k-vh1/debloat.txt",
-    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

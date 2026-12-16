@@ -94,9 +94,26 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "DV8519B-Telekom"
+    ],
+    "product": [
+      "TelekomTV-STB"
+    ],
+    "codes": [
+      "DV8519B"
+    ],
+    "ram_mb": [
+      2048
+    ],
+    "region": [
+      "Hungary"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/telekom-tv-sdmc-dv8519b/debloat.txt",
-    "commit": "001a44883f2bdbd02717728568d14a6e08f721df"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

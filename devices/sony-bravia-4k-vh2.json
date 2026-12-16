@@ -289,9 +289,23 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "BRAVIA_VH2"
+    ],
+    "product": [
+      "BRAVIA_VH2_EU"
+    ],
+    "codes": [
+      "KD-55X80J",
+      "XR-65A83J",
+      "XR-55X90J",
+      "XR-55X90JK"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-bravia-4k-vh2/debloat.txt",
-    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

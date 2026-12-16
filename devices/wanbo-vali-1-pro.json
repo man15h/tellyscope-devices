@@ -100,6 +100,26 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Vali1 Pro"
+    ],
+    "device": [
+      "coorg"
+    ],
+    "product": [
+      "Vali1_Pro"
+    ],
+    "chipset": [
+      "mt5896"
+    ],
+    "ram_mb": [
+      1843
+    ],
+    "region": [
+      "Switzerland"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/wanbo-vali-1-pro/debloat.txt",

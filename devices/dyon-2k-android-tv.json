@@ -93,9 +93,23 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "komagome"
+    ],
+    "chipset": [
+      "m5621"
+    ],
+    "ram_mb": [
+      922
+    ],
+    "region": [
+      "Germany"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/dyon-2k-android-tv/debloat.txt",
-    "commit": "76a9312cd9ac378fc8698f31427805af32c6f965"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

@@ -259,9 +259,33 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "QM163E"
+    ],
+    "device": [
+      "QM16XE_U"
+    ],
+    "product": [
+      "QM16XE_U"
+    ],
+    "names": [
+      "55PUS6581/12",
+      "Philips 55PUS6581/12"
+    ],
+    "chipset": [
+      "mt5890"
+    ],
+    "ram_mb": [
+      1331
+    ],
+    "region": [
+      "Europe and Turkey"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/philips-49pus6561/debloat.txt",
-    "commit": "8672e68e8a24c1258e4662cd11daa4ed13795dad"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

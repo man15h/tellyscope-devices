@@ -139,9 +139,37 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "merak"
+    ],
+    "device": [
+      "tcl9655_cn"
+    ],
+    "product": [
+      "MT9655_4K_CN",
+      "tcl9655_cn_an64"
+    ],
+    "codes": [
+      "UTT2.250416.001",
+      "AU01"
+    ],
+    "names": [
+      "FFalcon China"
+    ],
+    "chipset": [
+      "mt9655",
+      "tcl9655_cn",
+      "mt9655_4k_cn",
+      "tcl9655_cn_an64"
+    ],
+    "ram_mb": [
+      3789
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-mt9655-cn-android14/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

@@ -279,9 +279,20 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "karat"
+    ],
+    "names": [
+      "2nd gen 2023"
+    ],
+    "region": [
+      "Brazil"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/amazon-fire-tv-stick-4k-2023/debloat.txt",
-    "commit": "b3ba652f81ef752d45ac93a950dd9256a09b3ada"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

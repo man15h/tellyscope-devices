@@ -166,9 +166,29 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "VIDAA_TV"
+    ],
+    "device": [
+      "MTK9652"
+    ],
+    "codes": [
+      "hisense_m7642_cn"
+    ],
+    "names": [
+      "85U7G PRO"
+    ],
+    "chipset": [
+      "mt9652"
+    ],
+    "region": [
+      "China"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/hisense-65e5h/debloat.txt",
-    "commit": "001a44883f2bdbd02717728568d14a6e08f721df"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

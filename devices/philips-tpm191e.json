@@ -144,9 +144,39 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "PH9M_EA_5599"
+    ],
+    "product": [
+      "PH9M_EA_5599"
+    ],
+    "names": [
+      "50PUS8505",
+      "55OLED854",
+      "65OLED804",
+      "50PUS7354",
+      "43PUS7304",
+      "50PUS7304/12",
+      "65PUS8204",
+      "65PUS7354",
+      "70PUS8545",
+      "58PUS8505",
+      "65OLED894"
+    ],
+    "chipset": [
+      "mt5887"
+    ],
+    "ram_mb": [
+      2048
+    ],
+    "region": [
+      "Europe"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/philips-tpm191e/debloat.txt",
-    "commit": "04aec4b7c763ed642d3994d25e5b89dd57014a6d"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

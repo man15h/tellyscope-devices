@@ -89,9 +89,23 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "cupid-p2"
+    ],
+    "product": [
+      "cupid_p2"
+    ],
+    "codes": [
+      "Q5001"
+    ],
+    "region": [
+      "streaming box"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/skyworth-xiaopai-p3/debloat.txt",
-    "commit": "baadd07a7d095cc3ea72e6ccb615987bf1fb97c4"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

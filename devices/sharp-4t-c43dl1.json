@@ -117,9 +117,21 @@
       ]
     }
   ],
+  "reports": {
+    "codes": [
+      "AQUOS-TVJ21-2",
+      "tcve2uj"
+    ],
+    "ram_mb": [
+      3072
+    ],
+    "region": [
+      "Japan"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sharp-4t-c43dl1/debloat.txt",
-    "commit": "095b71ad93d99ea28d94d97b06385709d354b795"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

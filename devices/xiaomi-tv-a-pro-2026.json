@@ -198,9 +198,20 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "river"
+    ],
+    "codes": [
+      "MiTV-MZTU0"
+    ],
+    "names": [
+      "55"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/xiaomi-tv-a-pro-2026/debloat.txt",
-    "commit": "76a9312cd9ac378fc8698f31427805af32c6f965"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

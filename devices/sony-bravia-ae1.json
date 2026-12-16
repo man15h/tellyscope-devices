@@ -156,9 +156,30 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "BRAVIA 4K AE1"
+    ],
+    "device": [
+      "BRAVIA_AE_M6L"
+    ],
+    "product": [
+      "BRAVIA_AE1_EU"
+    ],
+    "codes": [
+      "A95L",
+      "AE1"
+    ],
+    "chipset": [
+      "mt5838"
+    ],
+    "region": [
+      "EU"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-bravia-ae1/debloat.txt",
-    "commit": "095b71ad93d99ea28d94d97b06385709d354b795"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

@@ -176,9 +176,29 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "SWTV"
+    ],
+    "product": [
+      "SW3H_ATV_G"
+    ],
+    "codes": [
+      "SW3H_ATV"
+    ],
+    "chipset": [
+      "mt5886"
+    ],
+    "ram_mb": [
+      1638
+    ],
+    "region": [
+      "Europe"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/metz-43mub8000/debloat.txt",
-    "commit": "ddc3b2cdce299a5f30aa2da2437edc40f3cf6f2e"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

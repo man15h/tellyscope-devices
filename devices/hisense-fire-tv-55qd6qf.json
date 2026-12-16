@@ -250,9 +250,26 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "ginza"
+    ],
+    "codes": [
+      "AFTOLCBC82"
+    ],
+    "names": [
+      "43QD65QFC Fire TV"
+    ],
+    "ram_mb": [
+      1843
+    ],
+    "region": [
+      "Canada and US"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/hisense-fire-tv-55qd6qf/debloat.txt",
-    "commit": "ddc3b2cdce299a5f30aa2da2437edc40f3cf6f2e"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

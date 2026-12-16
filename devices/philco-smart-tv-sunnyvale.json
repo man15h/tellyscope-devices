@@ -101,9 +101,20 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "sunnyvale"
+    ],
+    "ram_mb": [
+      922
+    ],
+    "region": [
+      "Brazil"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/philco-smart-tv-sunnyvale/debloat.txt",
-    "commit": "04aec4b7c763ed642d3994d25e5b89dd57014a6d"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

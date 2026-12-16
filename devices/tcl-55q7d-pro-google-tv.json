@@ -196,9 +196,34 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Smart TV Pro"
+    ],
+    "device": [
+      "G08"
+    ],
+    "product": [
+      "G08_4K_GB"
+    ],
+    "names": [
+      "65Q7D Pro",
+      "50QM8B"
+    ],
+    "chipset": [
+      "tcl9618",
+      "mt9653"
+    ],
+    "client_type": [
+      "TCL-EU-MT9653-S1"
+    ],
+    "region": [
+      "EU Google TV build"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-55q7d-pro-google-tv/debloat.txt",
-    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

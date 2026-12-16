@@ -85,9 +85,21 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "AI PONT"
+    ],
+    "product": [
+      "GTVU64BQ",
+      "differs"
+    ],
+    "ram_mb": [
+      2048
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/benq-e55-760/debloat.txt",
-    "commit": "d043b6f90e6132f9bd9b4b652da1f43640d1f0b7"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

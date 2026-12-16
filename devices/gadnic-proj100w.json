@@ -124,9 +124,26 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "YYT"
+    ],
+    "codes": [
+      "HP46B"
+    ],
+    "chipset": [
+      "hp46b"
+    ],
+    "ram_mb": [
+      1946
+    ],
+    "region": [
+      "Argentina"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/gadnic-proj100w/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

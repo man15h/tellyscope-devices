@@ -149,6 +149,24 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Philips-24NA-4K"
+    ],
+    "device": [
+      "eleonas"
+    ],
+    "product": [
+      "SW10_Philips"
+    ],
+    "chipset": [
+      "mt9676",
+      "mt5896"
+    ],
+    "region": [
+      "US"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/philips-24na-4k/debloat.txt",

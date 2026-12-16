@@ -120,6 +120,14 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "angleeUHD"
+    ],
+    "codes": [
+      "MiProjL1"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/xiaomi-mi-4k-laser-projector-150/debloat.txt",

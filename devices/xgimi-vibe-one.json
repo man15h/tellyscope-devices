@@ -178,9 +178,26 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "WM03H"
+    ],
+    "device": [
+      "altai"
+    ],
+    "product": [
+      "seal2"
+    ],
+    "chipset": [
+      "m7332"
+    ],
+    "ram_mb": [
+      2048
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/xgimi-vibe-one/debloat.txt",
-    "commit": "3c122bc073f7a9a83de251621e6e31d90dd96109"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

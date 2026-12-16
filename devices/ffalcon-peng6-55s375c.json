@@ -153,9 +153,23 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "tc8000_ay30a2"
+    ],
+    "codes": [
+      "鹏6",
+      "55S375C",
+      "55\"",
+      "TC8000"
+    ],
+    "ram_mb": [
+      3072
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/ffalcon-peng6-55s375c/debloat.txt",
-    "commit": "3f175120f9802ab4364f61d040db9aa78ec71493"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

@@ -107,6 +107,11 @@
       ]
     }
   ],
+  "reports": {
+    "ram_mb": [
+      900
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/metz-40mtc6120z/debloat.txt",

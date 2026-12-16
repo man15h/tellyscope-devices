@@ -119,9 +119,19 @@
       ]
     }
   ],
+  "reports": {
+    "codes": [
+      "freeguy",
+      "mt9653)",
+      "OS2.0.23.0.RFTMATV"
+    ],
+    "chipset": [
+      "mt9653"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/xiaomi-mitv-mftr0/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

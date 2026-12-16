@@ -65,9 +65,20 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "BeyondTV"
+    ],
+    "product": [
+      "BeyondTV5"
+    ],
+    "chipset": [
+      "rtd2851"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-32s334/debloat.txt",
-    "commit": "095b71ad93d99ea28d94d97b06385709d354b795"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

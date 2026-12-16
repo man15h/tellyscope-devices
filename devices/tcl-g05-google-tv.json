@@ -181,9 +181,27 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "G05"
+    ],
+    "product": [
+      "G05_4K_US"
+    ],
+    "names": [
+      "TCL 55Q750G"
+    ],
+    "chipset": [
+      "mt5889",
+      "mt9615"
+    ],
+    "ram_mb": [
+      2765
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-g05-google-tv/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

@@ -149,9 +149,30 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "BeyondTV2"
+    ],
+    "device": [
+      "BeyondTV"
+    ],
+    "product": [
+      "BeyondTV2"
+    ],
+    "chipset": [
+      "rtd2851",
+      "rtd285o"
+    ],
+    "ram_mb": [
+      2048
+    ],
+    "client_type": [
+      "TCL-LA-RT2851-S1"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-beyondtv2-latin-america/debloat.txt",
-    "commit": "57733360177173c880a023380a864114a03feb25"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

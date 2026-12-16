@@ -156,9 +156,33 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Smart TV"
+    ],
+    "device": [
+      "BeyondTV4"
+    ],
+    "product": [
+      "C03_4K_NA"
+    ],
+    "codes": [
+      "4-Series",
+      "rtd288o"
+    ],
+    "chipset": [
+      "rtd288o"
+    ],
+    "ram_mb": [
+      2048
+    ],
+    "region": [
+      "US AR02 build"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-50s434/debloat.txt",
-    "commit": "ddc3b2cdce299a5f30aa2da2437edc40f3cf6f2e"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

@@ -183,9 +183,39 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Smart TV"
+    ],
+    "device": [
+      "G08"
+    ],
+    "product": [
+      "G08_4K_US_NF"
+    ],
+    "codes": [
+      "2023-2024"
+    ],
+    "names": [
+      "65A300W picture-frame TVs",
+      "TCL 65"
+    ],
+    "chipset": [
+      "mt9653"
+    ],
+    "ram_mb": [
+      2519
+    ],
+    "client_type": [
+      "TCL-NA-MT9653-S1"
+    ],
+    "region": [
+      "US"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-55a300w/debloat.txt",
-    "commit": "ddc3b2cdce299a5f30aa2da2437edc40f3cf6f2e"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

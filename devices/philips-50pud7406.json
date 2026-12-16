@@ -201,9 +201,28 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "2020/2021 UHD Android TV",
+      "unknown"
+    ],
+    "device": [
+      "PH0M_EA_T32"
+    ],
+    "product": [
+      "PH0M_LT_T32",
+      "PH0M_EA_T32"
+    ],
+    "ram_mb": [
+      1413
+    ],
+    "region": [
+      "Chile"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/philips-50pud7406/debloat.txt",
-    "commit": "ddc3b2cdce299a5f30aa2da2437edc40f3cf6f2e"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

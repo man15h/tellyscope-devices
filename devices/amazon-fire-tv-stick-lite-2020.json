@@ -386,9 +386,24 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "sheldon"
+    ],
+    "names": [
+      "HD, 1st gen 2020",
+      "1st gen 2020"
+    ],
+    "chipset": [
+      "mt8695"
+    ],
+    "ram_mb": [
+      1024
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/amazon-fire-tv-stick-lite-2020/debloat.txt",
-    "commit": "c2d6e79381add9daa83e116882f6d6b130dc4a73"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

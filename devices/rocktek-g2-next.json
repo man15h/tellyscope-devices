@@ -80,6 +80,11 @@
       ]
     }
   ],
+  "reports": {
+    "codes": [
+      "RT-G2"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/rocktek-g2-next/debloat.txt",

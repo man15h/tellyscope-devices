@@ -101,9 +101,23 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "DV6069Y_TVPLUS"
+    ],
+    "product": [
+      "TVPLUS_OTT"
+    ],
+    "codes": [
+      "DV6069Y"
+    ],
+    "ram_mb": [
+      2048
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/turkcell-tv-plus-4k-box-dv6069y/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

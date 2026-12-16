@@ -163,9 +163,26 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "MIBOX4"
+    ],
+    "device": [
+      "oneday"
+    ],
+    "product": [
+      "oneday"
+    ],
+    "ram_mb": [
+      2048
+    ],
+    "region": [
+      "streaming box"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/xiaomi-mi-box-s/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

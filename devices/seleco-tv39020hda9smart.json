@@ -87,9 +87,20 @@
       ]
     }
   ],
+  "reports": {
+    "product": [
+      "AT_SmartScreen"
+    ],
+    "chipset": [
+      "rtk2842p"
+    ],
+    "region": [
+      "Italy"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/seleco-tv39020hda9smart/debloat.txt",
-    "commit": "baadd07a7d095cc3ea72e6ccb615987bf1fb97c4"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

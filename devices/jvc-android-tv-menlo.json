@@ -164,6 +164,23 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Android TV"
+    ],
+    "device": [
+      "menlo"
+    ],
+    "product": [
+      "BARTU_Jvc"
+    ],
+    "chipset": [
+      "mt5867"
+    ],
+    "region": [
+      "Spain"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/jvc-android-tv-menlo/debloat.txt",

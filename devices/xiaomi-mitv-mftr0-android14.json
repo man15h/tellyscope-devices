@@ -128,9 +128,22 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "here"
+    ],
+    "codes": [
+      "freeguy",
+      "mt9653)",
+      "OS3.0.101.0.UFTMATV"
+    ],
+    "chipset": [
+      "mt9653"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/xiaomi-mitv-mftr0-android14/debloat.txt",
-    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

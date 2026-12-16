@@ -93,9 +93,26 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "tennoji"
+    ],
+    "product": [
+      "MTK9216PA_EKO"
+    ],
+    "codes": [
+      "T56"
+    ],
+    "chipset": [
+      "mt5867"
+    ],
+    "ram_mb": [
+      1434
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/eko-2k-google-tv-tennoji/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

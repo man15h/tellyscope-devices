@@ -112,9 +112,26 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "R2"
+    ],
+    "product": [
+      "PANASONIC"
+    ],
+    "codes": [
+      "RTD285O"
+    ],
+    "chipset": [
+      "rtd285o"
+    ],
+    "ram_mb": [
+      2048
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/panasonic-atv-r2/debloat.txt",
-    "commit": "ddc3b2cdce299a5f30aa2da2437edc40f3cf6f2e"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

@@ -181,6 +181,26 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "G09"
+    ],
+    "product": [
+      "G09_4K_GB",
+      "G09_4K_GB_NF"
+    ],
+    "codes": [
+      "T5M",
+      "50P7K",
+      "(AS23"
+    ],
+    "chipset": [
+      "t5m"
+    ],
+    "ram_mb": [
+      2048
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-g09-google-tv/debloat.txt",

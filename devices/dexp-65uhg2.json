@@ -142,9 +142,26 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "4K PA Google TV"
+    ],
+    "device": [
+      "lakeside"
+    ],
+    "product": [
+      "HKC_4K_GTV_PA"
+    ],
+    "chipset": [
+      "m7332"
+    ],
+    "ram_mb": [
+      2048
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/dexp-65uhg2/debloat.txt",
-    "commit": "ddc3b2cdce299a5f30aa2da2437edc40f3cf6f2e"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

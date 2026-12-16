@@ -84,9 +84,28 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "r34a1"
+    ],
+    "product": [
+      "r34a1"
+    ],
+    "codes": [
+      "be30a3",
+      "txhd2"
+    ],
+    "chipset": [
+      "txhd2",
+      "t950s"
+    ],
+    "ram_mb": [
+      1024
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/stellamore-t950s/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

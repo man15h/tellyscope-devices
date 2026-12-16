@@ -125,6 +125,26 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Thomson TV"
+    ],
+    "device": [
+      "cottongreen"
+    ],
+    "product": [
+      "Thomson_4K_RATV3"
+    ],
+    "names": [
+      "65MG7C15"
+    ],
+    "chipset": [
+      "rtd6748"
+    ],
+    "ram_mb": [
+      1741
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/thomson-65qg7c14/debloat.txt",

@@ -159,9 +159,26 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Smart TV Pro"
+    ],
+    "device": [
+      "G10"
+    ],
+    "product": [
+      "G10_4K_GB_32BIT"
+    ],
+    "chipset": [
+      "rtd6748"
+    ],
+    "ram_mb": [
+      1843
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-55p8ls/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

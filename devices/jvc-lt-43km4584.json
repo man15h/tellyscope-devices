@@ -51,9 +51,20 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "2K SMART TV"
+    ],
+    "device": [
+      "jagalchi"
+    ],
+    "chipset": [
+      "mt5867"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/jvc-lt-43km4584/debloat.txt",
-    "commit": "57c00a40dafe040b0be1f32086e96c05a1a37054"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

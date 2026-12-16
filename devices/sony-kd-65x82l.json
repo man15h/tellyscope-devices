@@ -276,9 +276,29 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "BRAVIA_VH22"
+    ],
+    "product": [
+      "BRAVIA_VH22_M_PA",
+      "BRAVIA_VH22_M_UC"
+    ],
+    "names": [
+      "KD-65X82L",
+      "KD-75X82L",
+      "XR-65X90L",
+      "BRAVIA 4K VH22",
+      "SONY KD-65X82L"
+    ],
+    "chipset": [
+      "mt5835",
+      "mt5895"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-kd-65x82l/debloat.txt",
-    "commit": "8672e68e8a24c1258e4662cd11daa4ed13795dad"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

@@ -95,9 +95,18 @@
       ]
     }
   ],
+  "reports": {
+    "chipset": [
+      "mt5862",
+      "mt5862_bga_1g"
+    ],
+    "region": [
+      "China"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/coocaa-p9-projector/debloat.txt",
-    "commit": "985bbd14d0b01517988724668e310211d72d86fc"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

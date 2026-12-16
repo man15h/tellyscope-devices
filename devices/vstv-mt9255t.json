@@ -212,9 +212,27 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "mt9255t"
+    ],
+    "device": [
+      "mt5862"
+    ],
+    "product": [
+      "mt5862"
+    ],
+    "chipset": [
+      "mt5862",
+      "mt9255t"
+    ],
+    "ram_mb": [
+      1024
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/vstv-mt9255t/debloat.txt",
-    "commit": "311a34b164034514fb1fe0bd526a32b1b46f9070"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

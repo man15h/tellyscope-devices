@@ -107,9 +107,27 @@
       ]
     }
   ],
+  "reports": {
+    "codes": [
+      "rtd285x",
+      "32-bit"
+    ],
+    "names": [
+      "Coocaa 8R40_K5C"
+    ],
+    "chipset": [
+      "rtd285x"
+    ],
+    "ram_mb": [
+      1024
+    ],
+    "region": [
+      "China domestic firmware"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/skyworth-8r40-k5c/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

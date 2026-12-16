@@ -115,9 +115,23 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "R1"
+    ],
+    "product": [
+      "ACER"
+    ],
+    "chipset": [
+      "rtd2841"
+    ],
+    "region": [
+      "India"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/acer-ar32ap2841hdfl/debloat.txt",
-    "commit": "a1e948c665abf5af86c3aab08fe05053686a6bf3"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

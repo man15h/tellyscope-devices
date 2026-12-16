@@ -91,9 +91,26 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "xiaoyushan"
+    ],
+    "names": [
+      "75A53FUA"
+    ],
+    "chipset": [
+      "m7322"
+    ],
+    "ram_mb": [
+      1843
+    ],
+    "region": [
+      "Android 11 firmware RTT2.221108.001"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/hisense-hismarttv-a4-android11/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

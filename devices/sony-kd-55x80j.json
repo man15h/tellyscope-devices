@@ -199,9 +199,24 @@
       ]
     }
   ],
+  "reports": {
+    "product": [
+      "BRAVIA_VH2_M_CN"
+    ],
+    "codes": [
+      "BRAVIA_VH2"
+    ],
+    "chipset": [
+      "mt5895",
+      "bravia_vh2"
+    ],
+    "region": [
+      "China"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-kd-55x80j/debloat.txt",
-    "commit": "c2d6e79381add9daa83e116882f6d6b130dc4a73"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

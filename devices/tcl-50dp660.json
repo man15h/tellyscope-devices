@@ -256,9 +256,35 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Percee TV"
+    ],
+    "device": [
+      "tcl_eu"
+    ],
+    "product": [
+      "Percee TV"
+    ],
+    "codes": [
+      "V8-T658T01-LF1V602",
+      "V570"
+    ],
+    "names": [
+      "L49C2US",
+      "TCL L49C2US"
+    ],
+    "chipset": [
+      "mt5658",
+      "mt5891"
+    ],
+    "ram_mb": [
+      2048
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-50dp660/debloat.txt",
-    "commit": "baadd07a7d095cc3ea72e6ccb615987bf1fb97c4"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

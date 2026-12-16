@@ -89,9 +89,26 @@
       ]
     }
   ],
+  "reports": {
+    "product": [
+      "x30a4"
+    ],
+    "codes": [
+      "TP.SK708D.PC821"
+    ],
+    "chipset": [
+      "t972"
+    ],
+    "ram_mb": [
+      1024
+    ],
+    "region": [
+      "Saudi Arabia"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/super-general-cvte-t972/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

@@ -78,9 +78,20 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "rk3562_projector"
+    ],
+    "codes": [
+      "H726"
+    ],
+    "chipset": [
+      "h726"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/lyncast-x3aq/debloat.txt",
-    "commit": "57c00a40dafe040b0be1f32086e96c05a1a37054"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

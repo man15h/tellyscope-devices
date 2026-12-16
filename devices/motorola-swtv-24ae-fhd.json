@@ -111,9 +111,31 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "beomil"
+    ],
+    "product": [
+      "SW11_TG"
+    ],
+    "codes": [
+      "24LP6000G"
+    ],
+    "names": [
+      "Coocaa",
+      "Telefunken SWTV-24AE-FHD"
+    ],
+    "chipset": [
+      "mt5867"
+    ],
+    "ram_mb": [
+      930,
+      1024
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/motorola-swtv-24ae-fhd/debloat.txt",
-    "commit": "04aec4b7c763ed642d3994d25e5b89dd57014a6d"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

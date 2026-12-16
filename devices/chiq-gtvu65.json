@@ -87,9 +87,27 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "dangni"
+    ],
+    "product": [
+      "GTVU65"
+    ],
+    "names": [
+      "CHiQ L32FM10V"
+    ],
+    "chipset": [
+      "mt5867"
+    ],
+    "ram_mb": [
+      930,
+      1024
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/chiq-gtvu65/debloat.txt",
-    "commit": "3c122bc073f7a9a83de251621e6e31d90dd96109"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

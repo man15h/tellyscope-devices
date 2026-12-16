@@ -111,9 +111,29 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "AI PONT"
+    ],
+    "device": [
+      "sindorim"
+    ],
+    "product": [
+      "ISDB93CH"
+    ],
+    "chipset": [
+      "m7322"
+    ],
+    "ram_mb": [
+      1331
+    ],
+    "region": [
+      "Argentina"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/noblex-db58x7550/debloat.txt",
-    "commit": "8672e68e8a24c1258e4662cd11daa4ed13795dad"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

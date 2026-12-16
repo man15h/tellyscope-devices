@@ -128,9 +128,29 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "BeyondTV"
+    ],
+    "codes": [
+      "RT2851",
+      "rtd285o",
+      "AR04",
+      "V8-R851T02-LF1V674"
+    ],
+    "chipset": [
+      "rt2851"
+    ],
+    "ram_mb": [
+      2048
+    ],
+    "client_type": [
+      "TCL-AP-RT2851-S1"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-50j7000a/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

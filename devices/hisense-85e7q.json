@@ -115,9 +115,28 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "VIDAA_TV"
+    ],
+    "device": [
+      "are",
+      "MT9655"
+    ],
+    "chipset": [
+      "mt9655",
+      "mt5877"
+    ],
+    "ram_mb": [
+      3789
+    ],
+    "region": [
+      "China"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/hisense-85e7q/debloat.txt",
-    "commit": "8672e68e8a24c1258e4662cd11daa4ed13795dad"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

@@ -126,6 +126,17 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "YYJ"
+    ],
+    "product": [
+      "SEI804HM"
+    ],
+    "chipset": [
+      "s905x4"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/homatics-box-r-4k-plus/debloat.txt",

@@ -41,6 +41,25 @@ PNG = b"\x89PNG\r\n\x1a\n"
 LOGO_MAX = (72 * 4, 30 * 4)
 LOGO_BYTES = 64 * 1024
 
+# What a list says its TV reports about itself, read from its header and tv.json (see reports()).
+REPORT_KEYS = ("model", "device", "product", "codes", "names", "chipset", "ram_mb", "client_type", "region")
+CODE = r"[A-Za-z0-9][A-Za-z0-9_.-]*[A-Za-z0-9]|[A-Za-z0-9]"
+QUOTED = r"[\"“]([^\"”]{2,40})[\"”]"
+# An unquoted value after "label:" runs to the next comma, bracket, sentence end or label.
+UNQUOTED = r"([^\s,;()\"“”][^,;()\"“”]*?)(?=\s*(?:[,;()]|\.\s|\s{2}|\s+ro\.|\s+\w+:\s|$))"
+CHIP_MAKER = r"(?:MediaTek|Realtek|Amlogic|HiSilicon|MStar|Rockchip|Allwinner|Novatek)"
+CHIP = re.compile(r"\b(mt\d{4}\w*|m\d{4}\w*|rtd\d{4}\w*|rtk\d{4}\w*|s9\d\d\w*|t9\d\d\w*|hi\d{4}\w*|tcl\d{4}\w*)\b", re.I)
+# ro.build.fingerprint is brand/product/device:version/...
+FINGERPRINT = re.compile(r"\b[\w.-]+/([\w.-]+)/([\w.-]+):\d+(?:\.\d+)*/")
+# TCL's persist.tcl.client_type, like TCL-EU-MT9221-01.
+CLIENT_TYPE = re.compile(r"\b[A-Z]{3,4}-[A-Z]{2}-[A-Z0-9]{4,}-[A-Z0-9]{2}\b")
+RAM = re.compile(r"(\d+(?:\.\d+)?)\s*(GB|MB)(?=\s+(?:of\s+)?(?:usable\s+)?RAM\b|\s*\)|\s*,)", re.I)
+# Words that follow "model" or "device" in prose and are not a value.
+NOT_A_VALUE = {"is", "and", "the", "a", "an", "of", "on", "in", "with", "name", "names", "number", "string", "year",
+               "reports", "says", "itself", "family", "line", "page", "field", "list", "as", "for", "to", "no",
+               "from", "it", "that", "this", "but", "or", "by", "was", "has", "type", "code", "id",
+               "preferences", "settings", "info", "manager"}
+
 
 def dump(obj):
     return json.dumps(obj, indent=2, ensure_ascii=False) + "\n"
@@ -124,6 +143,96 @@ def entry(m, optional=False):
     return e
 
 
+def first_paragraph(text):
+    """The header's first paragraph: where a list names its TV."""
+    lines = []
+    for line in text.split("\n"):
+        line = line.strip()
+        if line in ("", "#"):
+            if lines:
+                break
+            continue
+        lines.append(line.lstrip("#").strip())
+    return " ".join(lines)
+
+
+def labelled(text, *labels):
+    """Values after a label: `label "a b"`, `label: a b` up to the next comma, or `label a` (one word)."""
+    found = []
+    for label in labels:
+        for m in re.finditer(r"(?<![\w.])" + label + r"(?:\s+is)?(?:\s*[=:]?\s*" + QUOTED + r"|\s*:\s*" + UNQUOTED
+                             + r"|(?:\s*=\s*|\s+)(" + CODE + "))", text, re.I):
+            value = m.group(1) or m.group(2) or m.group(3)
+            if value.lower() not in NOT_A_VALUE:
+                found.append(value)
+    return found
+
+
+def reports(text, tv):
+    """What a list's TV reports about itself, from its debloat.txt header and tv.json, for an app to match on.
+    Only labelled values ("model MoGo", "device xgimiapollo", a fingerprint), except the bare codes in
+    tv.json's bracket, which go to `codes` because nothing says which property they are."""
+    tv_name = (tv or {}).get("tv", "")
+    text = tv_name + " ; " + first_paragraph(text)
+    out = {}
+
+    def add(key, values):
+        for v in values:
+            v = v.strip().strip(".")
+            if v and not re.search(r"\.(txt|md)\b|/\w+/", v) and v not in out.setdefault(key, []):
+                out[key].append(v)
+
+    add("model", re.findall(r"ro\.product\.model(?:\s+is)?\s*[=:]?\s*" + QUOTED, text)
+        + re.findall(r"ro\.product\.model\s*[=:]\s*" + UNQUOTED, text)
+        + re.findall(r"ro\.product\.model\s+(" + CODE + ")", text)
+        + labelled(text, r"model(?:\s+string)?", r"customer\s+model")
+        + ["".join(m) for m in re.findall(r"reports(?:\s+as)?(?:\s+model)?\s+(?:" + QUOTED
+                                          + r"|([A-Za-z0-9]*\d[\w.-]*))", text)])
+    add("device", labelled(text, r"ro\.product\.device", r"device", r"code\s*name", r"codename"))
+    add("product", labelled(text, r"ro\.product\.name", r"product"))
+    # ro.build.flavor is the product and the build type: "BRAVIA_VH2_PA-user 10".
+    add("product", re.findall(r"\b([\w.]+)-(?:user|userdebug|eng)\s+\d", text))
+    for product, device in FINGERPRINT.findall(text):
+        add("product", [product])
+        add("device", [device])
+    add("client_type", CLIENT_TYPE.findall(text))
+    chips = re.findall(CHIP_MAKER + r"\s+(" + CODE + ")", text, re.I) \
+        + labelled(text, r"ro\.board\.platform", r"platform") + CHIP.findall(text)
+    add("chipset", [c.lower() for c in chips if re.search(r"\d", c)])
+    ram = {round(float(n) * (1024 if unit.upper() == "GB" else 1)) for n, unit in RAM.findall(text)}
+    out["ram_mb"] = sorted(mb for mb in ram if 256 <= mb <= 16384)
+
+    # tv.json's `tv`: "<name> / <sibling> (<what it reports>, ...), <region>; <other units>".
+    m = re.fullmatch(r"(.*?)\s*\((.*)\)\s*,?\s*([^;()]*)(?:;.*)?", tv_name)
+    name, bracket, region = m.groups() if m else (tv_name.split(",")[0], "", "")
+    if re.fullmatch(r"[^\W\d][\w\s/.'-]*", region.strip()):
+        add("region", [region.strip()])
+    add("model", re.findall(QUOTED, bracket))
+    known = {v.lower() for k in ("model", "device", "product", "client_type") for v in out.get(k, [])}
+    for piece in re.split(r"[,;/]|\bon\b|\band\b", re.sub(QUOTED, ",", bracket)):
+        piece = piece.strip()
+        for w in [piece] if re.fullmatch(CODE, piece) else [w for w in piece.split() if re.search(r"[\d_]", w)]:
+            if w.lower() in known or CHIP.fullmatch(w) or re.fullmatch(r"(19|20)\d\d|\d+[KkPp]|\d+(\.\d+)?", w):
+                continue
+            if re.search(r"[\d_]", w) or re.fullmatch(r"[a-z]{3,}", w):
+                add("codes", [w])
+
+    # Other retail names the list covers: "MoGo 2 / MoGo 2 Pro", a second unit, the name in Settings > About.
+    named = r"(?:the\s+)?((?:[A-Z][A-Za-z]+\s+)?[\w-]*\d[\w/.+-]*)"
+    # "MoGo 2 / MoGo 2 Pro" names siblings; a list after a comma or "and" only where a part has a model number.
+    first, *slashed = name.split(" / ")
+    listed = [re.sub(r"^also\s+", "", n) for n in re.split(r", | and |; ", " / ".join([first] + slashed))[1:]]
+    add("names", [n for n in slashed if len(n.split()) <= 4]
+        + [n for n in listed if " / " not in n and len(n.split()) <= 4 and re.search(r"[A-Za-z]\w*\d|\d\w*[A-Za-z]", n)]
+        + re.findall(r"device\s+name\s+" + QUOTED, text)
+        + re.findall(r"(?i:second|third|fourth|another|other)\s+(?:tested\s+)?(?:unit|model|set)s?\s*[:,]?\s*(?:a\s+)?"
+                     + named, text)
+        + re.findall(r"[Aa]lso sold as " + named, text))
+    # A model under three letters fits nothing in the app ("AI" cut from "AI PONT").
+    out["model"] = [v for v in out.get("model", []) if len(v) >= 3]
+    return {k: out[k] for k in REPORT_KEYS if out.get(k)}
+
+
 def sync(upstream):
     upstream = Path(upstream)
     commit = subprocess.run(["git", "-C", str(upstream), "rev-parse", "HEAD"],
@@ -136,7 +245,10 @@ def sync(upstream):
         if not src.is_file():
             continue
         device = {"schema": SCHEMA, "id": folder.name}
-        device.update(parse_list(src.read_text(encoding="utf-8")))
+        text = src.read_text(encoding="utf-8")
+        device.update(parse_list(text))
+        tv = folder / "tv.json"
+        device["reports"] = reports(text, json.loads(tv.read_text(encoding="utf-8")) if tv.is_file() else None)
         device["source"] = {"repo": UPSTREAM, "path": f"examples/{folder.name}/debloat.txt",
                             "commit": commit}
         df = out / f"{folder.name}.json"
@@ -169,6 +281,7 @@ def build_index():
             "id": device["id"],
             "name": device["name"],
             "match": json.loads(mf.read_text(encoding="utf-8")) if mf.is_file() else None,
+            "reports": device.get("reports", {}),
             "sdk": device["tested"]["sdk"],
             "file": f"devices/{df.name}",
             "sha256": hashlib.sha256(df.read_bytes()).hexdigest(),

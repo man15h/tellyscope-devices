@@ -108,9 +108,24 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Philips Google TV TA2"
+    ],
+    "device": [
+      "PH1M_WW_9972"
+    ],
+    "chipset": [
+      "mt9972",
+      "mt5896"
+    ],
+    "region": [
+      "France"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/philips-65oled908/debloat.txt",
-    "commit": "fe6cdcefa817da9f6facd3a17a3c5a086124f258"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

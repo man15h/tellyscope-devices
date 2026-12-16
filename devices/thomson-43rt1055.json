@@ -128,9 +128,29 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "SPPL 2K ANDROID TV"
+    ],
+    "device": [
+      "sauve"
+    ],
+    "product": [
+      "SPPL_2K_RT41"
+    ],
+    "chipset": [
+      "rtd2841a"
+    ],
+    "ram_mb": [
+      1024
+    ],
+    "region": [
+      "India"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/thomson-43rt1055/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

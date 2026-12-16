@@ -130,9 +130,35 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "BeyondTV2"
+    ],
+    "device": [
+      "BeyondTV"
+    ],
+    "product": [
+      "BeyondTV",
+      "BeyondTV2"
+    ],
+    "codes": [
+      "AR05",
+      "rtd285o)",
+      "CDH-LE554KSMART22",
+      "65P615",
+      "43A8",
+      "AR04"
+    ],
+    "names": [
+      "Hitachi CDH-LE554KSMART22"
+    ],
+    "chipset": [
+      "rtd285o"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-beyondtv2-android-11/debloat.txt",
-    "commit": "095b71ad93d99ea28d94d97b06385709d354b795"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

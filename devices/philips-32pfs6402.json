@@ -219,9 +219,29 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "QM16XE_F"
+    ],
+    "product": [
+      "QM16XE_F"
+    ],
+    "codes": [
+      "QM164E"
+    ],
+    "chipset": [
+      "mt5861"
+    ],
+    "ram_mb": [
+      1638
+    ],
+    "region": [
+      "France"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/philips-32pfs6402/debloat.txt",
-    "commit": "ddc3b2cdce299a5f30aa2da2437edc40f3cf6f2e"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

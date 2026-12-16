@@ -147,9 +147,30 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "BRAVIA_VH21"
+    ],
+    "product": [
+      "BRAVIA_VH21_M_TW"
+    ],
+    "codes": [
+      "XRM-65X95K"
+    ],
+    "chipset": [
+      "mt5895",
+      "mt5835"
+    ],
+    "ram_mb": [
+      3072
+    ],
+    "region": [
+      "Taiwan"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-bravia-4k-vh21-tw/debloat.txt",
-    "commit": "f47c893d285172d175c8f72c32658b1d767b3270"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

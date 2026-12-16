@@ -173,9 +173,37 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "SmartTV 4K FFM",
+      "SmartTV 4K"
+    ],
+    "device": [
+      "lushan"
+    ],
+    "product": [
+      "lushan-NF"
+    ],
+    "codes": [
+      "MT9676)",
+      "65QD5N",
+      "43A7N"
+    ],
+    "names": [
+      "Hisense 65QD5N",
+      "Hisense 43A7N"
+    ],
+    "chipset": [
+      "mt9676",
+      "mt5896"
+    ],
+    "region": [
+      "US"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/hisense-smarttv-4k-ffm-lushan/debloat.txt",
-    "commit": "a1e948c665abf5af86c3aab08fe05053686a6bf3"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

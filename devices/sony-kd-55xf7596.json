@@ -298,6 +298,26 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "BRAVIA 4K GB ATV3"
+    ],
+    "device": [
+      "BRAVIA_ATV3_4K"
+    ],
+    "product": [
+      "BRAVIA_ATV3_4K_EU"
+    ],
+    "chipset": [
+      "mt5891"
+    ],
+    "ram_mb": [
+      2048
+    ],
+    "region": [
+      "EU"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-kd-55xf7596/debloat.txt",

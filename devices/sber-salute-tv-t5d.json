@@ -126,6 +126,23 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "SaluteTV"
+    ],
+    "codes": [
+      "t5d"
+    ],
+    "chipset": [
+      "t5d"
+    ],
+    "ram_mb": [
+      1536
+    ],
+    "region": [
+      "Russia"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sber-salute-tv-t5d/debloat.txt",

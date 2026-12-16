@@ -77,9 +77,23 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "tcth2ux"
+    ],
+    "codes": [
+      "AQUOS-TVX18"
+    ],
+    "chipset": [
+      "mt5891"
+    ],
+    "region": [
+      "Asia"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sharp-aquos-tvx18/debloat.txt",
-    "commit": "a1e948c665abf5af86c3aab08fe05053686a6bf3"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

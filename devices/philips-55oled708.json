@@ -180,9 +180,26 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Philips Google TV TA1"
+    ],
+    "device": [
+      "PH1M_WW_9972"
+    ],
+    "product": [
+      "PH1M_WW_9972"
+    ],
+    "ram_mb": [
+      2867
+    ],
+    "region": [
+      "Poland"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/philips-55oled708/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

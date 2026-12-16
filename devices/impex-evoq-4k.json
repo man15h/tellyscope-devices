@@ -115,9 +115,20 @@
       ]
     }
   ],
+  "reports": {
+    "product": [
+      "GTVU64IP"
+    ],
+    "chipset": [
+      "mt5896"
+    ],
+    "region": [
+      "India"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/impex-evoq-4k/debloat.txt",
-    "commit": "985bbd14d0b01517988724668e310211d72d86fc"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

@@ -190,9 +190,42 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Smart TV Pro"
+    ],
+    "device": [
+      "BeyondTV4"
+    ],
+    "product": [
+      "G03_4K_GB"
+    ],
+    "codes": [
+      "R51MT05",
+      "V8-R51MT05-LF1V652)",
+      "50C635",
+      "60C635",
+      "(G03_4K_GB",
+      "rtd288o"
+    ],
+    "names": [
+      "55C645"
+    ],
+    "chipset": [
+      "rtd2851",
+      "rtd288o",
+      "rtd2851m"
+    ],
+    "ram_mb": [
+      2048
+    ],
+    "region": [
+      "Spain"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-43c645/debloat.txt",
-    "commit": "c2d6e79381add9daa83e116882f6d6b130dc4a73"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

@@ -111,9 +111,26 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Haier MatrixTV DE"
+    ],
+    "device": [
+      "omonia"
+    ],
+    "product": [
+      "HR9676EUF"
+    ],
+    "chipset": [
+      "mt5896"
+    ],
+    "ram_mb": [
+      1843
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/haier-matrixtv-de/debloat.txt",
-    "commit": "f47c893d285172d175c8f72c32658b1d767b3270"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

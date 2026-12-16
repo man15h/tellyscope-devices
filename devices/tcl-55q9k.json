@@ -81,9 +81,23 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "tcl_mt5879_cn"
+    ],
+    "product": [
+      "tcl_mt5879_cn_db"
+    ],
+    "chipset": [
+      "mt5879"
+    ],
+    "ram_mb": [
+      3789
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-55q9k/debloat.txt",
-    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

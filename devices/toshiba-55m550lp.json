@@ -130,9 +130,26 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Toshiba TV with MIC"
+    ],
+    "device": [
+      "songshan"
+    ],
+    "product": [
+      "songshan_emT_FFM"
+    ],
+    "chipset": [
+      "m7632"
+    ],
+    "region": [
+      "Malaysia"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/toshiba-55m550lp/debloat.txt",
-    "commit": "f47c893d285172d175c8f72c32658b1d767b3270"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

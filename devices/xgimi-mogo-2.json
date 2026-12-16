@@ -129,6 +129,20 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "MoGo"
+    ],
+    "device": [
+      "xgimiapollo"
+    ],
+    "product": [
+      "pokemon"
+    ],
+    "names": [
+      "MoGo 2 Pro projector"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/xgimi-mogo-2/debloat.txt",

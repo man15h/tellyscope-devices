@@ -121,9 +121,20 @@
       ]
     }
   ],
+  "reports": {
+    "codes": [
+      "TP.HV553.PC821B"
+    ],
+    "chipset": [
+      "hi3751v553"
+    ],
+    "ram_mb": [
+      1024
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/koryo-smart-tv-hi3751v553/debloat.txt",
-    "commit": "985bbd14d0b01517988724668e310211d72d86fc"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

@@ -78,6 +78,15 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "reports",
+      "AI PONT"
+    ],
+    "device": [
+      "longshan"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/benq-e65-730/debloat.txt",

@@ -172,9 +172,23 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "SEID00BHMG"
+    ],
+    "device": [
+      "HPH"
+    ],
+    "chipset": [
+      "s905x5m"
+    ],
+    "ram_mb": [
+      4096
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/homatics-box-4k-v2/debloat.txt",
-    "commit": "b3ba652f81ef752d45ac93a950dd9256a09b3ada"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

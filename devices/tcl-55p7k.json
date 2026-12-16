@@ -227,9 +227,40 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Smart TV Pro"
+    ],
+    "device": [
+      "G10"
+    ],
+    "product": [
+      "G10_4K_GB",
+      "G10_4K_GB_NF_32BIT"
+    ],
+    "codes": [
+      "RTD2875P)",
+      "55C655",
+      "55T7B",
+      "43T69C",
+      "(G10_4K_GB_NF_32BIT",
+      "AS50"
+    ],
+    "names": [
+      "TCL 55C655",
+      "TCL 55T7B",
+      "TCL 43T69C"
+    ],
+    "chipset": [
+      "rtd2875p"
+    ],
+    "ram_mb": [
+      1843
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-55p7k/debloat.txt",
-    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

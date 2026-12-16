@@ -188,9 +188,33 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Smart TV Pro"
+    ],
+    "device": [
+      "BeyondTV4"
+    ],
+    "product": [
+      "BeyondTV6",
+      "BeyondTV4"
+    ],
+    "codes": [
+      "rtd288o"
+    ],
+    "names": [
+      "TCL 55C635i"
+    ],
+    "chipset": [
+      "rtd288o"
+    ],
+    "region": [
+      "Brazil"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-c635/debloat.txt",
-    "commit": "311a34b164034514fb1fe0bd526a32b1b46f9070"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

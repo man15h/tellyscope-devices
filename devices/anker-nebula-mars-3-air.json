@@ -181,9 +181,26 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "D2325"
+    ],
+    "device": [
+      "taihang"
+    ],
+    "codes": [
+      "Nebula_Mars_2_V2"
+    ],
+    "chipset": [
+      "m7332"
+    ],
+    "region": [
+      "Portugal"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/anker-nebula-mars-3-air/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

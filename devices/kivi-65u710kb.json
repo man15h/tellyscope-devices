@@ -228,6 +228,20 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "bangbae"
+    ],
+    "product": [
+      "MTCMSD6886EU_KIVI"
+    ],
+    "chipset": [
+      "m7322"
+    ],
+    "ram_mb": [
+      1331
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/kivi-65u710kb/debloat.txt",

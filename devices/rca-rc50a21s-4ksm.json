@@ -50,9 +50,33 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "SmartTV",
+      "properties"
+    ],
+    "device": [
+      "SmartTV",
+      "RealtekATV"
+    ],
+    "product": [
+      "RealtekATV"
+    ],
+    "codes": [
+      "mac6p"
+    ],
+    "chipset": [
+      "rtd2851p",
+      "rtd285o",
+      "rtk2851p"
+    ],
+    "ram_mb": [
+      1536
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/rca-rc50a21s-4ksm/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

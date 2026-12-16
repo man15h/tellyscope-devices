@@ -136,9 +136,23 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "osaka"
+    ],
+    "product": [
+      "DVB86BL"
+    ],
+    "chipset": [
+      "mt5867"
+    ],
+    "ram_mb": [
+      1434
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/bpl-32h-e5341/debloat.txt",
-    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

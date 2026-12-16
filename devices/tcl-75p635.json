@@ -139,6 +139,26 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Smart TV"
+    ],
+    "device": [
+      "G07"
+    ],
+    "product": [
+      "G07_4K_GB_NF"
+    ],
+    "codes": [
+      "BeyondTV4"
+    ],
+    "client_type": [
+      "TCL-EU-RTD51A-S1"
+    ],
+    "region": [
+      "AR07 build"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-75p635/debloat.txt",

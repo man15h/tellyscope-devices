@@ -489,9 +489,29 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Smart TV Pro"
+    ],
+    "device": [
+      "G08"
+    ],
+    "product": [
+      "G08_4K_GB"
+    ],
+    "chipset": [
+      "tcl9618"
+    ],
+    "ram_mb": [
+      2458
+    ],
+    "region": [
+      "European firmware"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-q7c-google-tv/debloat.txt",
-    "commit": "fe6cdcefa817da9f6facd3a17a3c5a086124f258"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

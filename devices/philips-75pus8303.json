@@ -226,9 +226,29 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "PH7M_EU_5596"
+    ],
+    "product": [
+      "PH7M_EU_5596"
+    ],
+    "codes": [
+      "TPM171E"
+    ],
+    "chipset": [
+      "mt5891"
+    ],
+    "ram_mb": [
+      1946
+    ],
+    "region": [
+      "Austria"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/philips-75pus8303/debloat.txt",
-    "commit": "b3ba652f81ef752d45ac93a950dd9256a09b3ada"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }
