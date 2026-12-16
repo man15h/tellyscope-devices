@@ -184,6 +184,7 @@ class Reports(unittest.TestCase):
         self.assertEqual(r["product"], ["HaierATVT31FFM"])
         r = build.reports("# Also XGIMI Halo+ (same model XK03H and device xgimigalileo), build RT.3.24.327", None)
         self.assertEqual(r["model"], ["XK03H"])
+        self.assertEqual(build.reports("# XGIMI Horizon S Pro (model XK03H. Tested on one unit)", None)["model"], ["XK03H"])
 
     def test_another_lists_values_are_not_read(self):
         r = build.reports('# Aiwa AI PONT (device osaka). Same "AI PONT" family as examples/rca-ai-pont '

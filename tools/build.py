@@ -181,7 +181,7 @@ def labelled(text, *labels, whole=False):
     """Values after a label: `label "a b"`, `label: a b` up to the next comma, or `label a` (one word).
     With `whole`, `label a` only where the value ends at `a`: "model XK03H and device", not "model Haier Android TV"."""
     found = []
-    ends = r"(?![\w.-])(?!\s+(?-i:[A-Z0-9]))" if whole else ""
+    ends = r"(?![\w-]|\.\w)(?!\s+(?-i:[A-Z0-9]))" if whole else ""
     for label in labels:
         for m in re.finditer(r"(?<![\w.])" + label + r"(?:\s+is)?(?:\s*[=:]?\s*" + QUOTED + r"|\s*:\s*" + UNQUOTED
                              + r"|(?:\s*=\s*|\s+)(" + CODE + ")" + ends + ")", text, re.I):
