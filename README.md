@@ -72,22 +72,25 @@ step 3 on; no maker, no list.
 **In order, the first that gives a list wins:**
 
 1. Picked by hand: that list.
-2. A `match` rule fits: that list. Every key in the rule equals one of its values, ignoring case.
-3. Exact by values. Per list, the fields that agree:
-   - model: the TV's model with `reports.model` or `codes`, or the model's core with the core of `name` or any of
-     `names`. A core is the words without the maker and without projector, tv, smart, android, google, box,
-     streaming, stick, player, squashed, 3 characters or more.
-   - device: with `reports.device` or `codes`. product: with `reports.product` or `codes`.
-   - name: the device name's core with the core of `name` or `names`.
-   - A list with empty `reports` agrees only on a model or device name that is whole consecutive words of its
-     `name` (split on spaces) or of its `id` (split on `-`).
+2. A `match` rule fits: that list. It fits when, for every key in the rule, the TV's value for that key equals one
+   of the rule's values, ignoring case; a key the TV doesn't report fails the rule.
+3. Exact by values. `model`, `device`, `product`, `codes` and `names` below all sit under the list's `reports`. Per
+   list, the fields that agree:
+   - model: the TV's model with `reports.model` or `reports.codes`, or the model's core with the core of `name` or
+     any of `reports.names`. A core is the words without the maker and without projector, tv, smart, android,
+     google, box, streaming, stick, player, squashed, 3 characters or more.
+   - device: with `reports.device` or `reports.codes`. product: with `reports.product` or `reports.codes`.
+   - name: the device name's core with the core of `name` or `reports.names`.
+   - A list with empty `reports` agrees only on a model or device name of 3 characters or more, squashed, that is
+     whole consecutive words of its `name` (split on spaces) or of its `id` (split on `-`).
 
    Two rules decide:
-   - **A differing code rules a list out:** the TV's device or product is not one of the list's non-empty
-     `reports.device` or `reports.product`.
+   - **A differing code rules a list out:** the TV reports a device or product, and it is not one of the list's
+     non-empty `reports.device` or `reports.product`. A value the TV leaves blank rules nothing out.
    - **A list loses only to one that agrees on a value it gives.** A beats B when A agrees on a field B does not
      and B gives that field: `name` always, `model` when B has a `reports.model` or no `reports` at all, `device`
-     and `product` when B has them.
+     and `product` when B has them. When every list that agrees is beaten by another, none is dropped: all of
+     them stay, and step 4 offers them.
 
    One list left of several that agree: exact. One list agreed at all: exact when it agrees on two fields, or no
    other list of the maker agrees on the same field (ruled out or not); otherwise it is offered alone.
@@ -97,8 +100,8 @@ step 3 on; no maker, no list.
 6. None.
 
 **Pre-tick** only a list from steps 1 or 2, or an exact one from step 3 when the TV has at least 75% of that list's
-non-optional packages installed (on or off). Below that, the exact list is offered unticked instead. Then step 4 of
-[How an app uses it](#how-an-app-uses-it) applies.
+non-optional packages installed (on or off); a list with no non-optional packages passes. Below that, the exact list
+is offered unticked instead. Then step 4 of [How an app uses it](#how-an-app-uses-it) applies.
 
 ## Use your own lists
 
