@@ -76,8 +76,7 @@
   ],
   "reports": {
     "device": [
-      "R3GS",
-      "R3_GTV"
+      "R3GS"
     ],
     "product": [
       "ARTEL"

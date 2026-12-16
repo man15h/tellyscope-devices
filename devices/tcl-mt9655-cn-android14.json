@@ -140,9 +140,6 @@
     }
   ],
   "reports": {
-    "model": [
-      "merak"
-    ],
     "device": [
       "tcl9655_cn"
     ],

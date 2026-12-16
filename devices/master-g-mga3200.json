@@ -150,8 +150,7 @@
   ],
   "reports": {
     "device": [
-      "R1",
-      "strings"
+      "R1"
     ],
     "product": [
       "MASTER-G"

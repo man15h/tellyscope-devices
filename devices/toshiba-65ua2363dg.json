@@ -170,8 +170,7 @@
   ],
   "reports": {
     "model": [
-      "Android TV",
-      "not"
+      "Android TV"
     ],
     "device": [
       "finch"

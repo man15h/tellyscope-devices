@@ -133,9 +133,6 @@
     }
   ],
   "reports": {
-    "device": [
-      "doc"
-    ],
     "codes": [
       "MiTV-ASTR0",
       "blueplanet"

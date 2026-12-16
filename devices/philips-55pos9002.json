@@ -137,9 +137,6 @@
     }
   ],
   "reports": {
-    "model": [
-      "Android"
-    ],
     "device": [
       "PH7M_EU_5596"
     ],

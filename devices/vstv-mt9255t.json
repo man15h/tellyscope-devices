@@ -213,9 +213,6 @@
     }
   ],
   "reports": {
-    "model": [
-      "mt9255t"
-    ],
     "device": [
       "mt5862"
     ],

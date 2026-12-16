@@ -144,8 +144,7 @@
   ],
   "reports": {
     "device": [
-      "SW4H_FF",
-      "SW4H"
+      "SW4H_FF"
     ],
     "product": [
       "SW4H_FF_B"

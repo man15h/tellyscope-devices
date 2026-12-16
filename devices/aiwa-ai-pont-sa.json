@@ -109,8 +109,7 @@
   ],
   "reports": {
     "device": [
-      "osaka",
-      "redwood"
+      "osaka"
     ],
     "product": [
       "ISDB86AW"

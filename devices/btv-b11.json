@@ -100,9 +100,6 @@
   "reports": {
     "product": [
       "franklin"
-    ],
-    "region": [
-      "streaming box"
     ]
   },
   "source": {

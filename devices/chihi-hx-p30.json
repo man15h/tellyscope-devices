@@ -222,9 +222,6 @@
     }
   ],
   "reports": {
-    "product": [
-      "identity"
-    ],
     "codes": [
       "H713",
       "h713m_tuna_p3"

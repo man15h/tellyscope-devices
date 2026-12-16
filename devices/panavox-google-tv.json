@@ -141,8 +141,7 @@
   ],
   "reports": {
     "model": [
-      "PANAVOX Google TV",
-      "ro.product.model"
+      "PANAVOX Google TV"
     ],
     "device": [
       "dongnae"

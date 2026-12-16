@@ -133,9 +133,6 @@
   "reports": {
     "device": [
       "nino"
-    ],
-    "region": [
-      "firmware PI.5925"
     ]
   },
   "source": {

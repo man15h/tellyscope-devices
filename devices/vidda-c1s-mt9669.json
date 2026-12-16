@@ -169,14 +169,13 @@
     ],
     "chipset": [
       "mt9669",
-      "m7642",
-      "mt9653"
+      "m7642"
     ],
     "ram_mb": [
       3686
     ],
     "region": [
-      "China JuUI"
+      "China"
     ]
   },
   "source": {

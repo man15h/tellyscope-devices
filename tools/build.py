@@ -58,7 +58,14 @@ RAM = re.compile(r"(\d+(?:\.\d+)?)\s*(GB|MB)(?=\s+(?:of\s+)?(?:usable\s+)?RAM\b|
 NOT_A_VALUE = {"is", "and", "the", "a", "an", "of", "on", "in", "with", "name", "names", "number", "string", "year",
                "reports", "says", "itself", "family", "line", "page", "field", "list", "as", "for", "to", "no",
                "from", "it", "that", "this", "but", "or", "by", "was", "has", "type", "code", "id",
-               "preferences", "settings", "info", "manager"}
+               "preferences", "settings", "info", "manager", "again", "here", "examples", "unconfirmed", "label",
+               "not", "unknown", "properties", "are", "differs", "strings", "doc", "layer", "identity", "codename",
+               "first", "second", "third", "same", "android"}
+# The word before "model" makes it not the TV's model: "SoC model MT9676", "tested model: …",
+# "2018 model Second" (a year, not "Android 12 model").
+NOT_MODEL_BEFORE = r"(?<!SoC\s)(?<!chip\s)(?<!tested\s)(?<!(?:19|20)\d\d\s)"
+# Words that end a region: "China firmware 23.2", "US AR02 build", "EU Google TV build".
+REGION_END = {"firmware", "build", "market", "domestic", "Android", "Google", "JuUI"}
 
 
 def dump(obj):
@@ -163,7 +170,7 @@ def labelled(text, *labels):
         for m in re.finditer(r"(?<![\w.])" + label + r"(?:\s+is)?(?:\s*[=:]?\s*" + QUOTED + r"|\s*:\s*" + UNQUOTED
                              + r"|(?:\s*=\s*|\s+)(" + CODE + "))", text, re.I):
             value = m.group(1) or m.group(2) or m.group(3)
-            if value.lower() not in NOT_A_VALUE:
+            if value.lower() not in NOT_A_VALUE and not value.startswith("ro."):
                 found.append(value)
     return found
 
@@ -173,19 +180,24 @@ def reports(text, tv):
     Only labelled values ("model MoGo", "device xgimiapollo", a fingerprint), except the bare codes in
     tv.json's bracket, which go to `codes` because nothing says which property they are."""
     tv_name = (tv or {}).get("tv", "")
-    text = tv_name + " ; " + first_paragraph(text)
+    # A sentence about examples/<other list> gives that TV's values ("Same family as examples/rca-ai-pont (device redwood)").
+    # Also a bracket that names one: "Not the KM2 Plus (examples/mecool-km2-plus/, device YYC)".
+    text = re.sub(r"\([^()]*examples/[^()]*\)|examples/[\w./-]+(?:\s*\([^)]*\))?", "", tv_name + " ; " + first_paragraph(text))
+    # A chip's code name in quotes is not the model: MediaTek MT9655 ("merak").
+    chip_alias = re.compile(r"(" + CHIP_MAKER + r"\s+(?:" + CODE + r"))\s*\(?\s*" + QUOTED + r"\)?", re.I)
+    chip_names = {m.group(2) for m in chip_alias.finditer(text)}
     out = {}
 
     def add(key, values):
         for v in values:
             v = v.strip().strip(".")
-            if v and not re.search(r"\.(txt|md)\b|/\w+/", v) and v not in out.setdefault(key, []):
+            if v and not (key in ("model", "device", "product") and (v.lower() in NOT_A_VALUE or v.startswith("ro."))) and not re.search(r"\.(txt|md)\b|/\w+/", v) and v not in out.setdefault(key, []):
                 out[key].append(v)
 
     add("model", re.findall(r"ro\.product\.model(?:\s+is)?\s*[=:]?\s*" + QUOTED, text)
         + re.findall(r"ro\.product\.model\s*[=:]\s*" + UNQUOTED, text)
         + re.findall(r"ro\.product\.model\s+(" + CODE + ")", text)
-        + labelled(text, r"model(?:\s+string)?", r"customer\s+model")
+        + labelled(text, NOT_MODEL_BEFORE + r"model(?:\s+string)?", r"customer\s+model")
         + ["".join(m) for m in re.findall(r"reports(?:\s+as)?(?:\s+model)?\s+(?:" + QUOTED
                                           + r"|([A-Za-z0-9]*\d[\w.-]*))", text)])
     add("device", labelled(text, r"ro\.product\.device", r"device", r"code\s*name", r"codename"))
@@ -205,8 +217,13 @@ def reports(text, tv):
     # tv.json's `tv`: "<name> / <sibling> (<what it reports>, ...), <region>; <other units>".
     m = re.fullmatch(r"(.*?)\s*\((.*)\)\s*,?\s*([^;()]*)(?:;.*)?", tv_name)
     name, bracket, region = m.groups() if m else (tv_name.split(",")[0], "", "")
-    if re.fullmatch(r"[^\W\d][\w\s/.'-]*", region.strip()):
-        add("region", [region.strip()])
+    words = []
+    for w in region.split() if re.fullmatch(r"[^\W\d][\w\s/.'-]*", region.strip()) else []:
+        if w in REGION_END or re.search(r"\d", w) or (w[0].islower() and w != "and"):
+            break
+        words.append(w)
+    if words and words[-1] != "and" and not re.search(r"\b(box|stick)\b", region):
+        add("region", [" ".join(words)])
     add("model", re.findall(QUOTED, bracket))
     known = {v.lower() for k in ("model", "device", "product", "client_type") for v in out.get(k, [])}
     for piece in re.split(r"[,;/]|\bon\b|\band\b", re.sub(QUOTED, ",", bracket)):
@@ -229,7 +246,11 @@ def reports(text, tv):
                      + named, text)
         + re.findall(r"[Aa]lso sold as " + named, text))
     # A model under three letters fits nothing in the app ("AI" cut from "AI PONT").
-    out["model"] = [v for v in out.get("model", []) if len(v) >= 3]
+    out["model"] = [v for v in out.get("model", []) if len(v) >= 3 and not CHIP.fullmatch(v) and v not in chip_names]
+    # A name carries a letter and is not a size, a resolution or a generation: "HD", "55", "1080P", "1st gen 2018".
+    names = [re.sub(r"^likely\s+", "", n.strip("\"“” ").split(", ")[0]) for n in out.get("names", [])]
+    out["names"] = list(dict.fromkeys(n for n in names if len(n) >= 3 and re.search(r"[A-Za-z]", n) and not re.fullmatch(r"\d+[KkPp]", n)
+                                      and not re.search(r"\bgen(eration)?\b", n, re.I)))
     return {k: out[k] for k in REPORT_KEYS if out.get(k)}
 
 
