@@ -239,11 +239,11 @@
     }
   ],
   "reports": {
+    "model": [
+      "AFTCIBFBD1"
+    ],
     "device": [
       "coyote"
-    ],
-    "codes": [
-      "AFTCIBFBD1"
     ]
   },
   "source": {

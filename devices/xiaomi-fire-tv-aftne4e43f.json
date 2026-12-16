@@ -154,11 +154,11 @@
     }
   ],
   "reports": {
+    "model": [
+      "AFTNE4E43F"
+    ],
     "device": [
       "ginzaeu"
-    ],
-    "codes": [
-      "AFTNE4E43F"
     ]
   },
   "source": {

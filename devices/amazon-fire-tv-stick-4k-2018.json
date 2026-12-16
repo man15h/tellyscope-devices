@@ -424,6 +424,9 @@
     }
   ],
   "reports": {
+    "model": [
+      "AFTMM"
+    ],
     "device": [
       "mantis"
     ]

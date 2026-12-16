@@ -387,6 +387,9 @@
     }
   ],
   "reports": {
+    "model": [
+      "AFTSS"
+    ],
     "device": [
       "sheldon"
     ]

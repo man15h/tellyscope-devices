@@ -219,11 +219,11 @@
     }
   ],
   "reports": {
+    "model": [
+      "AFTEU014"
+    ],
     "device": [
       "greta"
-    ],
-    "codes": [
-      "AFTEU014"
     ]
   },
   "source": {

@@ -238,6 +238,10 @@ def reports(text, tv):
         piece = piece.strip(" ()")
         words = [w.strip("()") for w in piece.split()]
         for w in [piece] if re.fullmatch(CODE, piece) else [w for w in words if re.search(r"[\d_]", w)]:
+            # Amazon's model codes (AFTKM, AFTDCT31) are what a Fire TV reports as ro.product.model, digit or not.
+            if re.fullmatch(r"AFT[A-Z0-9]+", w):
+                add("model", [w])
+                continue
             if w.lower() in known or CHIP.fullmatch(w) or re.fullmatch(r"(19|20)\d\d|\d+[KkPp]|\d+(\.\d+)?", w) \
                     or re.match(r"(ro|persist)\.", w):
                 continue

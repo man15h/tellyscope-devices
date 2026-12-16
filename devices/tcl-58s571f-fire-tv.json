@@ -164,11 +164,11 @@
     }
   ],
   "reports": {
+    "model": [
+      "AFTDEC012E"
+    ],
     "device": [
       "ginza"
-    ],
-    "codes": [
-      "AFTDEC012E"
     ]
   },
   "source": {

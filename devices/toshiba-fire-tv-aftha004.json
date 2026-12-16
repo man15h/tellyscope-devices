@@ -147,11 +147,11 @@
     }
   ],
   "reports": {
+    "model": [
+      "AFTHA004"
+    ],
     "device": [
       "hazel"
-    ],
-    "codes": [
-      "AFTHA004"
     ]
   },
   "source": {

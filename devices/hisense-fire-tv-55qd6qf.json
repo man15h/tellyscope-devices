@@ -251,11 +251,11 @@
     }
   ],
   "reports": {
+    "model": [
+      "AFTOLCBC82"
+    ],
     "device": [
       "ginza"
-    ],
-    "codes": [
-      "AFTOLCBC82"
     ],
     "names": [
       "43QD65QFC Fire TV"

@@ -67,8 +67,8 @@ with that word (the part before the first `-`) and a later word of `name` equals
 **The TV's maker:** a list maker equal to the TV's brand, else to its manufacturer. Else the one maker of 3 letters
 or more that is whole words of the brand or manufacturer ("Chengdu XGIMI Tech Co., Ltd." is XGIMI's, "Acerbis" is
 not Acer's). The brand goes first: a Toshiba made by Hisense is Toshiba's. Only that maker's lists take part from
-step 3 on; no maker, no list. A TV whose maker is Amazon is compared with every maker's lists, since a Fire TV that
-Insignia, TCL or Toshiba builds reports "Amazon" as its manufacturer.
+step 3 on; no maker, no list. A TV whose maker is Amazon is compared with every maker's lists, since a Fire TV another
+maker builds can report "Amazon" as its manufacturer, as seen on an Insignia.
 
 **In order, the first that gives a list wins:**
 
@@ -159,7 +159,7 @@ otherwise.
 
 | Key | From | |
 |---|---|---|
-| `model` | `ro.product.model=…`, `model "…"`, `model …`, `reports as "…"`, a quoted name in `tv.json` | `ro.product.model`; under three letters, a chip name and prose ("model says") are dropped |
+| `model` | `ro.product.model=…`, `model "…"`, `model …`, `reports as "…"`, a quoted name or an Amazon code (`AFT…`) in `tv.json` | `ro.product.model`; under three letters, a chip name and prose ("model says") are dropped |
 | `device` | `ro.product.device=…`, `device …`, `codename …`, the fingerprint | `ro.product.device` |
 | `product` | `ro.product.name=…`, `product …`, the fingerprint, the build flavor (`<product>-user 10`) | `ro.product.name` |
 | `codes` | bare codes in `tv.json`'s brackets | one of model, device or product, the list doesn't say which |
