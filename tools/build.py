@@ -196,7 +196,9 @@ def reports(text, tv):
 
     add("model", re.findall(r"ro\.product\.model(?:\s+is)?\s*[=:]?\s*" + QUOTED, text)
         + re.findall(r"ro\.product\.model\s*[=:]\s*" + UNQUOTED, text)
-        + re.findall(r"ro\.product\.model\s+(" + CODE + ")", text)
+        # Unquoted, the whole value up to a comma, bracket or slash ("Smart 2K ATV4"), or none: a cut model fits no TV.
+        + [v for v in re.findall(r"ro\.product\.model\s+((?:" + CODE + r")(?:\s+(?:" + CODE + r")){0,3})(?=\s*(?:[,;()/]|\.\s|\.?$))",
+                                 text) if v.split()[0].lower() not in NOT_A_VALUE]
         + labelled(text, NOT_MODEL_BEFORE + r"model(?:\s+string)?", r"customer\s+model")
         + ["".join(m) for m in re.findall(r"reports(?:\s+as)?(?:\s+model)?\s+(?:" + QUOTED
                                           + r"|([A-Za-z0-9]*\d[\w.-]*))", text)])

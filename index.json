@@ -8242,7 +8242,6 @@
       "match": null,
       "reports": {
         "model": [
-          "Android",
           "Smart TV"
         ],
         "device": [
@@ -8260,7 +8259,7 @@
       },
       "sdk": 28,
       "file": "devices/tcl-43s434.json",
-      "sha256": "0d0a6bcad9c3715c84dfdcc775df08242b13a0036b20c8effbf4fe098bb9594c"
+      "sha256": "99385b2e355cb27c50e88052ca9eb28ec4c47f3639346e3ade0f834953da02c3"
     },
     {
       "id": "tcl-43s450f-ca",
@@ -11163,7 +11162,7 @@
       "match": null,
       "reports": {
         "model": [
-          "Smart"
+          "Smart 2K ATV4"
         ],
         "device": [
           "hamamatsucho"
@@ -11177,7 +11176,7 @@
       },
       "sdk": 28,
       "file": "devices/vu-premium-fhd-43-hamamatsucho.json",
-      "sha256": "adf04dee942bd3981bfcf46e2e9a283f7d1295b014e8d5c3d8644492f1a69942"
+      "sha256": "3abf22c37fbb90e51250042e9470d5dcfca840f178c07efd03dfab09e40cf0c4"
     },
     {
       "id": "vu-vibe-tv",
