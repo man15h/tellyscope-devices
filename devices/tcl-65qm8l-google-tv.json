@@ -224,9 +224,26 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Smart TV Pro"
+    ],
+    "device": [
+      "G17"
+    ],
+    "product": [
+      "G17_4K_US"
+    ],
+    "names": [
+      "75QM8L"
+    ],
+    "chipset": [
+      "tcl9655"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-65qm8l-google-tv/debloat.txt",
-    "commit": "c2d6e79381add9daa83e116882f6d6b130dc4a73"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

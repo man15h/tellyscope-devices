@@ -157,9 +157,27 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "BRAVIA_VH1_CN"
+    ],
+    "product": [
+      "BRAVIA_VH1",
+      "BRAVIA_VH1_CN"
+    ],
+    "chipset": [
+      "mt5895"
+    ],
+    "ram_mb": [
+      2970
+    ],
+    "region": [
+      "China"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-x9000h-cn/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

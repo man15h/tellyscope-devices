@@ -59,9 +59,23 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "khardi"
+    ],
+    "product": [
+      "KTC_INCLO_4K_EU_23GV1"
+    ],
+    "chipset": [
+      "rtd6748"
+    ],
+    "region": [
+      "Taiwan"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/inclo-google-tv-4k/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

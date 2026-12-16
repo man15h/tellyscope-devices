@@ -166,9 +166,23 @@
       ]
     }
   ],
+  "reports": {
+    "codes": [
+      "RT2841"
+    ],
+    "names": [
+      "likely 32ES560"
+    ],
+    "chipset": [
+      "rt2841"
+    ],
+    "client_type": [
+      "TCL-EU-RT2841-S1"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-es560/debloat.txt",
-    "commit": "ddc3b2cdce299a5f30aa2da2437edc40f3cf6f2e"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

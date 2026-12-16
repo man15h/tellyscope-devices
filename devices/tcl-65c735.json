@@ -209,9 +209,26 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Smart TV Pro"
+    ],
+    "device": [
+      "G05"
+    ],
+    "product": [
+      "G05_4K_GB"
+    ],
+    "ram_mb": [
+      2765
+    ],
+    "region": [
+      "France"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-65c735/debloat.txt",
-    "commit": "ddc3b2cdce299a5f30aa2da2437edc40f3cf6f2e"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

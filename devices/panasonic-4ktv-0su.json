@@ -204,9 +204,26 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "SW4H"
+    ],
+    "product": [
+      "SW4H_PANATV"
+    ],
+    "chipset": [
+      "m7332"
+    ],
+    "ram_mb": [
+      1741
+    ],
+    "region": [
+      "Gulf region"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/panasonic-4ktv-0su/debloat.txt",
-    "commit": "3f175120f9802ab4364f61d040db9aa78ec71493"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

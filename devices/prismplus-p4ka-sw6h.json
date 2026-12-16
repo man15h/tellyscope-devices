@@ -101,9 +101,14 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "SW6H"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/prismplus-p4ka-sw6h/debloat.txt",
-    "commit": "001a44883f2bdbd02717728568d14a6e08f721df"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

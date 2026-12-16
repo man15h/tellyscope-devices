@@ -171,9 +171,17 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "vip7802_bell"
+    ],
+    "codes": [
+      "VIP7802"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/bell-fibe-tv-vip7802/debloat.txt",
-    "commit": "f47c893d285172d175c8f72c32658b1d767b3270"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

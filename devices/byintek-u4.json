@@ -86,9 +86,27 @@
       ]
     }
   ],
+  "reports": {
+    "codes": [
+      "RG_HS352"
+    ],
+    "names": [
+      "1080P"
+    ],
+    "chipset": [
+      "hi3751v350",
+      "hi3751v352f_dmo"
+    ],
+    "ram_mb": [
+      1024
+    ],
+    "region": [
+      "Brazil"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/byintek-u4/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

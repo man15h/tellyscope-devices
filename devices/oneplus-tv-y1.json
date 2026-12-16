@@ -116,9 +116,23 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "shibuya"
+    ],
+    "product": [
+      "OnePlus_Y_Series"
+    ],
+    "names": [
+      "Model Y 32\""
+    ],
+    "ram_mb": [
+      922
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/oneplus-tv-y1/debloat.txt",
-    "commit": "a1e948c665abf5af86c3aab08fe05053686a6bf3"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

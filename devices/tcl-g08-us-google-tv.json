@@ -202,6 +202,36 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Smart TV Pro"
+    ],
+    "device": [
+      "G08"
+    ],
+    "product": [
+      "G08_4K_US"
+    ],
+    "names": [
+      "55Q77K",
+      "55A400U",
+      "TCL 55Q77K"
+    ],
+    "chipset": [
+      "tcl9618",
+      "mt9653",
+      "mt5896"
+    ],
+    "ram_mb": [
+      2458
+    ],
+    "client_type": [
+      "TCL-NA-MT9653-S1"
+    ],
+    "region": [
+      "US firmware"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-g08-us-google-tv/debloat.txt",

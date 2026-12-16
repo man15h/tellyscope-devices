@@ -92,9 +92,28 @@
       ]
     }
   ],
+  "reports": {
+    "product": [
+      "m7332_eu"
+    ],
+    "codes": [
+      "TP.MT9632.PC752"
+    ],
+    "chipset": [
+      "m7332",
+      "mt9632",
+      "m7332_eu"
+    ],
+    "ram_mb": [
+      1536
+    ],
+    "region": [
+      "Iran"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/xvision-50xyu765/debloat.txt",
-    "commit": "8672e68e8a24c1258e4662cd11daa4ed13795dad"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

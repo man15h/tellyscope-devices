@@ -189,9 +189,26 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "VIDAA_TV"
+    ],
+    "device": [
+      "MT9603"
+    ],
+    "product": [
+      "D3K"
+    ],
+    "chipset": [
+      "mt9603"
+    ],
+    "region": [
+      "China"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/hisense-55d3kh/debloat.txt",
-    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

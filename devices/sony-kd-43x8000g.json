@@ -249,9 +249,21 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "BRAVIA_ATV3_4K"
+    ],
+    "product": [
+      "BRAVIA",
+      "BRAVIA_ATV3_4K_PA"
+    ],
+    "region": [
+      "APAC"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-kd-43x8000g/debloat.txt",
-    "commit": "baadd07a7d095cc3ea72e6ccb615987bf1fb97c4"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

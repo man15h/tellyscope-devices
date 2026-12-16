@@ -256,9 +256,24 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "aquaman"
+    ],
+    "codes": [
+      "MDZ-24-AA",
+      "MiTV-AESP0"
+    ],
+    "names": [
+      "first generation 1080p"
+    ],
+    "ram_mb": [
+      1024
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/xiaomi-mitv-aesp0/debloat.txt",
-    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

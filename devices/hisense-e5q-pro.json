@@ -109,9 +109,20 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "VIDAA_TV"
+    ],
+    "chipset": [
+      "mt9653"
+    ],
+    "region": [
+      "China"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/hisense-e5q-pro/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

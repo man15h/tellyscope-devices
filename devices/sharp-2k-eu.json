@@ -125,9 +125,26 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "martin"
+    ],
+    "product": [
+      "SHARP_2K_ATV2"
+    ],
+    "chipset": [
+      "mt5867"
+    ],
+    "ram_mb": [
+      935
+    ],
+    "region": [
+      "EU"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sharp-2k-eu/debloat.txt",
-    "commit": "985bbd14d0b01517988724668e310211d72d86fc"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

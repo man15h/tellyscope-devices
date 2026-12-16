@@ -113,9 +113,28 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "cvt_mt5863_col"
+    ],
+    "codes": [
+      "TP.MT5510.PB781"
+    ],
+    "chipset": [
+      "mt5659",
+      "mt5510",
+      "mt5863"
+    ],
+    "ram_mb": [
+      1024
+    ],
+    "region": [
+      "Colombia"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/challenger-32t22bt/debloat.txt",
-    "commit": "fe6cdcefa817da9f6facd3a17a3c5a086124f258"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

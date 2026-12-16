@@ -67,9 +67,23 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "BenQGP01"
+    ],
+    "device": [
+      "khandala"
+    ],
+    "product": [
+      "layer"
+    ],
+    "chipset": [
+      "m7632"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/benq-gp520/debloat.txt",
-    "commit": "b3ba652f81ef752d45ac93a950dd9256a09b3ada"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

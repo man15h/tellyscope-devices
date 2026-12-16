@@ -94,6 +94,57 @@ class ParseList(unittest.TestCase):
             self.assertIsNone(build.PACKAGE.fullmatch(bad), bad)
 
 
+class Reports(unittest.TestCase):
+    MOGO = {"tv": "XGIMI MoGo 2 / MoGo 2 Pro projector (MoGo, xgimiapollo, pokemon)", "brand": "XGIMI"}
+    MOGO_HEADER = """\
+# XGIMI MoGo 2 projector (model MoGo, device xgimiapollo, product pokemon), Android TV 11 (SDK 30),
+# build RTT0.211222.001 / 2.13.192 release-keys.
+#
+# Second unit (MoGo 2 Pro by its Cast name, same model MoGo, device xgimiapollo): the model's own notes.
+"""
+
+    def test_labelled_values_and_sibling_names(self):
+        self.assertEqual(build.reports(self.MOGO_HEADER, self.MOGO), {
+            "model": ["MoGo"], "device": ["xgimiapollo"], "product": ["pokemon"], "names": ["MoGo 2 Pro projector"]})
+
+    def test_only_the_first_paragraph_counts(self):
+        self.assertNotIn("Cast", str(build.reports(self.MOGO_HEADER, None)))
+
+    def test_the_acme_header(self):
+        r = build.reports(LIST, None)
+        self.assertEqual((r["model"], r["device"]), (["AV55"], ["acmeone"]))
+
+    def test_fingerprint_flavor_and_client_type(self):
+        r = build.reports("# TCL L40S66E (device C06, TCL client type TCL-LA-MT9221-01, 1 GB RAM),\n"
+                          "# fingerprint TCL/C06_2K_GB/C06:11/AR2101/AR14:user/release-keys, MediaTek mt9221\n"
+                          "# firmware BRAVIA_VH2_PA-user 10 QTG3.200305.006", None)
+        self.assertEqual(r["device"], ["C06"])
+        self.assertEqual(r["product"], ["BRAVIA_VH2_PA", "C06_2K_GB"])
+        self.assertEqual(r["client_type"], ["TCL-LA-MT9221-01"])
+        self.assertEqual(r["chipset"], ["mt9221"])
+        self.assertEqual(r["ram_mb"], [1024])
+
+    def test_quoted_and_getprop_models(self):
+        r = build.reports('# Philips 55OLED708/12, Poland\n# ro.product.model=Philips Google TV TA1  ro.product.device=PH1M_WW_9972\n'
+                          '# Sony (model string "BRAVIA 4K GB ATV3"), ro.product.model is "SmartTV 4K FFM"', None)
+        self.assertEqual(r["model"], ["SmartTV 4K FFM", "Philips Google TV TA1", "BRAVIA 4K GB ATV3"])
+        self.assertEqual(r["device"], ["PH1M_WW_9972"])
+
+    def test_prose_is_not_a_value(self):
+        r = build.reports("# Acme 55 (the device's remote, model AI PONT, product no. 02605), device name shown", None)
+        self.assertNotIn("device", r)
+        self.assertNotIn("model", r)
+        self.assertNotIn("product", r)
+
+    def test_tv_json_bracket_and_region(self):
+        r = build.reports("", {"tv": "Sony BRAVIA KD-55XF8096 (2018, \"BRAVIA 4K GB ATV3\", BRAVIA_ATV3_4K_EU, MediaTek MT5891), Spain; second unit KD-43XF8096, Ukraine"})
+        self.assertEqual(r["model"], ["BRAVIA 4K GB ATV3"])
+        self.assertEqual(r["codes"], ["BRAVIA_ATV3_4K_EU"])
+        self.assertEqual(r["chipset"], ["mt5891"])
+        self.assertEqual(r["region"], ["Spain"])
+        self.assertEqual(r["names"], ["KD-43XF8096"])
+
+
 class Index(unittest.TestCase):
     def test_every_device_is_listed_and_unmatched_ones_have_null_match(self):
         index = build.build_index()
@@ -105,6 +156,10 @@ class Index(unittest.TestCase):
             self.assertEqual(d["match"] is not None, matched, d["id"])
         self.assertIsNone(by_id["xgimi-horizon-s-pro"]["match"])
         self.assertEqual(by_id["philips-55oled708"]["match"]["manufacturer"], ["TPV"])
+        self.assertEqual(by_id["xgimi-mogo-2"]["reports"]["model"], ["MoGo"])
+        self.assertEqual(by_id["xgimi-mogo-2"]["reports"]["device"], ["xgimiapollo"])
+        self.assertEqual([d["id"] for d in index["devices"] if "xgimiapollo" in d["reports"].get("device", [])],
+                         ["xgimi-mogo-2"])
 
 
 class KeepCommit(unittest.TestCase):
@@ -136,6 +191,11 @@ class RealLists(unittest.TestCase):
                 for g in d["groups"]:
                     for p in g["packages"]:
                         self.assertRegex(p["pkg"], "^" + build.PACKAGE.pattern + "$")
+                self.assertLessEqual(set(d["reports"]), set(build.REPORT_KEYS))
+                for key, values in d["reports"].items():
+                    self.assertTrue(values)
+                    kind = int if key == "ram_mb" else str
+                    self.assertTrue(all(isinstance(v, kind) and str(v).strip() for v in values), key)
 
 
 class Lists(unittest.TestCase):

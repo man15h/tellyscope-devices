@@ -91,9 +91,27 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Haier MatrixTV CE"
+    ],
+    "device": [
+      "deto"
+    ],
+    "product": [
+      "HRT56EU"
+    ],
+    "ram_mb": [
+      1413,
+      1434
+    ],
+    "region": [
+      "Thailand"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/haier-h32s80efx/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

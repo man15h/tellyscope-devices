@@ -150,6 +150,20 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "5555"
+    ],
+    "device": [
+      "tokyo"
+    ],
+    "product": [
+      "Ata"
+    ],
+    "region": [
+      "build RTOC.250820.001"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/jvc-lt-39vah3055/debloat.txt",

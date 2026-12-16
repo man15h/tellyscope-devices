@@ -346,6 +346,20 @@
       ]
     }
   ],
+  "reports": {
+    "codes": [
+      "PH1M_WW_9972"
+    ],
+    "names": [
+      "Philips 55OLED718/12"
+    ],
+    "ram_mb": [
+      2867
+    ],
+    "region": [
+      "Russia"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/philips-google-tv-ta1/debloat.txt",

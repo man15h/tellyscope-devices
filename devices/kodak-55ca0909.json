@@ -179,9 +179,29 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "SWTV"
+    ],
+    "device": [
+      "SW3_ATV"
+    ],
+    "product": [
+      "SW3_ATV_T"
+    ],
+    "chipset": [
+      "mt5886"
+    ],
+    "ram_mb": [
+      1229
+    ],
+    "region": [
+      "India"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/kodak-55ca0909/debloat.txt",
-    "commit": "04aec4b7c763ed642d3994d25e5b89dd57014a6d"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

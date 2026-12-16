@@ -132,9 +132,14 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "magnolia"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/xiaomi-mitv4i-magnolia/debloat.txt",
-    "commit": "57c00a40dafe040b0be1f32086e96c05a1a37054"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

@@ -190,9 +190,34 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "BeyondTV2"
+    ],
+    "device": [
+      "BeyondTV"
+    ],
+    "product": [
+      "BeyondTV2"
+    ],
+    "codes": [
+      "V8-R851T02-LF1V363"
+    ],
+    "chipset": [
+      "rtd2851",
+      "rt2851",
+      "rtd285o"
+    ],
+    "ram_mb": [
+      2048
+    ],
+    "client_type": [
+      "TCL-EU-RT2851-S1"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-65x10/debloat.txt",
-    "commit": "baadd07a7d095cc3ea72e6ccb615987bf1fb97c4"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

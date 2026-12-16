@@ -98,9 +98,23 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "elliniko"
+    ],
+    "product": [
+      "KTC_JVC_4K_24GV1"
+    ],
+    "chipset": [
+      "mt5896"
+    ],
+    "ram_mb": [
+      1843
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/jvc-4k-smart-tv-elliniko/debloat.txt",
-    "commit": "718f98c96e6823045fd1fd82edd73d70deaf01fa"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

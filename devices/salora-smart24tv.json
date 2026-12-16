@@ -126,9 +126,33 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Android TV"
+    ],
+    "device": [
+      "tokyo"
+    ],
+    "product": [
+      "Ata",
+      "Aslan"
+    ],
+    "names": [
+      "Hitachi 32HAK4258"
+    ],
+    "chipset": [
+      "m5621"
+    ],
+    "ram_mb": [
+      1024
+    ],
+    "region": [
+      "Italy"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/salora-smart24tv/debloat.txt",
-    "commit": "001a44883f2bdbd02717728568d14a6e08f721df"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

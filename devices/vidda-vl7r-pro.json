@@ -235,9 +235,25 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "are",
+      "MT9655"
+    ],
+    "chipset": [
+      "mt9655",
+      "mt5877"
+    ],
+    "ram_mb": [
+      3789
+    ],
+    "region": [
+      "China JuUI"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/vidda-vl7r-pro/debloat.txt",
-    "commit": "311a34b164034514fb1fe0bd526a32b1b46f9070"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

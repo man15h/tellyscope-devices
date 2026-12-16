@@ -186,9 +186,27 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Toshiba TV"
+    ],
+    "device": [
+      "hayward"
+    ],
+    "product": [
+      "huashan_emT"
+    ],
+    "chipset": [
+      "mt5867",
+      "mt4310"
+    ],
+    "region": [
+      "EU"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/toshiba-43v35kp/debloat.txt",
-    "commit": "3c122bc073f7a9a83de251621e6e31d90dd96109"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

@@ -60,9 +60,29 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "RC860G"
+    ],
+    "device": [
+      "R3_GTV"
+    ],
+    "product": [
+      "KALLEY"
+    ],
+    "chipset": [
+      "rtd2841a"
+    ],
+    "ram_mb": [
+      1536
+    ],
+    "region": [
+      "Latin America"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/kalley-43g200/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

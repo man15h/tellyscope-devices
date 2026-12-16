@@ -221,9 +221,35 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Smart TV Pro"
+    ],
+    "device": [
+      "G10"
+    ],
+    "product": [
+      "G10_4K_GB"
+    ],
+    "codes": [
+      "C6KS"
+    ],
+    "names": [
+      "Nordics",
+      "55"
+    ],
+    "chipset": [
+      "rtd2875p",
+      "g10",
+      "rtd6748"
+    ],
+    "client_type": [
+      "TCL-EU-RTD75P-S1"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-75p8k/debloat.txt",
-    "commit": "095b71ad93d99ea28d94d97b06385709d354b795"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

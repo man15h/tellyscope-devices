@@ -78,9 +78,17 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "examples"
+    ],
+    "device": [
+      "umeda"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/skyworth-swtv-22ae-fhd-android11/debloat.txt",
-    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

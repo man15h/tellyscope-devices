@@ -75,9 +75,21 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "2K NSTV",
+      "SWTV-22AE-FHD"
+    ],
+    "device": [
+      "umeda"
+    ],
+    "region": [
+      "Vietnam/Global"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/skyworth-swtv-22ae-fhd/debloat.txt",
-    "commit": "57c00a40dafe040b0be1f32086e96c05a1a37054"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

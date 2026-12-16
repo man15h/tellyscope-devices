@@ -111,9 +111,41 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Second",
+      "Philips 50PUS7303/12"
+    ],
+    "device": [
+      "PH7M_EU_5596"
+    ],
+    "product": [
+      "PH7M_EU_5596"
+    ],
+    "codes": [
+      "TPM171E"
+    ],
+    "names": [
+      "50PUS7303/12",
+      "49PUS7502/12",
+      "55PUS7363/12",
+      "55OLED903/12",
+      "Philips 50PUS7303/12",
+      "Philips 49PUS7502/12"
+    ],
+    "chipset": [
+      "mt5891"
+    ],
+    "ram_mb": [
+      1946
+    ],
+    "region": [
+      "Europe"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/philips-55pus7503/debloat.txt",
-    "commit": "f47c893d285172d175c8f72c32658b1d767b3270"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

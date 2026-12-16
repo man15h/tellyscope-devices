@@ -142,9 +142,31 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "RC860G Consumer Control"
+    ],
+    "device": [
+      "R10G"
+    ],
+    "product": [
+      "ACER_FFM",
+      "KALLEY_FFM"
+    ],
+    "chipset": [
+      "rtd2875p",
+      "rtd6748"
+    ],
+    "ram_mb": [
+      2048
+    ],
+    "region": [
+      "Latin America"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/kalley-r10g/debloat.txt",
-    "commit": "57c00a40dafe040b0be1f32086e96c05a1a37054"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

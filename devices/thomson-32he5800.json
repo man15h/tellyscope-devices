@@ -141,9 +141,30 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "UnionTV"
+    ],
+    "codes": [
+      "RT2841"
+    ],
+    "chipset": [
+      "rt2841",
+      "rtd284x"
+    ],
+    "ram_mb": [
+      1434
+    ],
+    "client_type": [
+      "THOM-EU-RT2841-S1"
+    ],
+    "region": [
+      "Spain"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/thomson-32he5800/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

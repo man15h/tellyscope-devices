@@ -108,9 +108,23 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "SW6H"
+    ],
+    "product": [
+      "SW6H_PANATV_NF"
+    ],
+    "codes": [
+      "`thomson-sppl-4k-sw6h"
+    ],
+    "ram_mb": [
+      1946
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/panasonic-4ktv-3su/debloat.txt",
-    "commit": "76a9312cd9ac378fc8698f31427805af32c6f965"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

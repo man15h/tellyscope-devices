@@ -235,6 +235,20 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "SmartTV 4K FFM"
+    ],
+    "device": [
+      "huangshan"
+    ],
+    "ram_mb": [
+      2048
+    ],
+    "region": [
+      "Latin America"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/hisense-smarttv-4k-ffm/debloat.txt",

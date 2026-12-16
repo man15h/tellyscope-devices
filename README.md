@@ -32,8 +32,9 @@ but the user can pick it. A match rule whose device is gone is skipped.
 
 1. Download `index.json` (cache it, revalidate with the ETag).
 2. Read `ro.product.manufacturer`, `ro.product.model`, `ro.product.device` and `ro.build.version.sdk`
-   from the TV, and look for an entry whose `match` fits. Matching is done on the phone. With no fit,
-   let the user pick their TV from the index by `name`.
+   from the TV, and look for an entry whose `match` fits. With no fit, compare what the TV reports with
+   each entry's `reports`. Matching is done on the phone. With no fit at all, let the user pick their
+   TV from the index by `name`.
 3. Download only that entry's `file` and check it against `sha256`.
 4. Show the list. Pre-tick only when the entry was matched (or picked) and the TV's SDK equals `sdk`, and only packages
    that are installed, enabled and not marked `optional`. Anything weaker is shown unticked.
@@ -87,12 +88,30 @@ A TV matches when each field present has one value equal to the TV's property. U
 | `launcher` | package name or `null` | the stock launcher, for display only: an app must ask the TV which app is Home |
 | `keep` | list of entries | packages the list says must stay enabled on this model |
 | `groups` | list of `{title, packages}` | the list itself, in its order and grouping |
+| `reports` | object | what the list's TV reports about itself, read from its header and `tv.json`; see below |
 | `source` | `{repo, path, commit}` | where the list came from; `commit` is the sync that last changed this file, so an unchanged list keeps its older commit (`upstream.txt` has the latest) |
 
 An entry is `{"pkg": "<package>", "note": "<text>", "optional": true}`. `note` and `optional` appear
 only when set. `optional` marks a line the list had commented out (untested, or kept on that unit): show
 it, never pre-tick it. Every `pkg` matches `[A-Za-z][A-Za-z0-9_]*(\.[A-Za-z0-9_]+)+`; `check` fails
 otherwise.
+
+`reports` holds only what the list states, each key a list and left out when the list gives none:
+
+| Key | From | |
+|---|---|---|
+| `model` | `ro.product.model=…`, `model "…"`, `model …`, `reports as "…"`, a quoted name in `tv.json` | `ro.product.model`; under three letters is dropped |
+| `device` | `ro.product.device=…`, `device …`, `codename …`, the fingerprint | `ro.product.device` |
+| `product` | `ro.product.name=…`, `product …`, the fingerprint, the build flavor (`<product>-user 10`) | `ro.product.name` |
+| `codes` | bare codes in `tv.json`'s brackets | one of model, device or product, the list doesn't say which |
+| `names` | `"A / B"` in `tv.json`, "second unit …", "also sold as …", `device name "…"` | other retail names the list covers |
+| `chipset` | `MediaTek MT5891`, `platform …`, chip numbers like `mt5867` | lowercase; for `ro.board.platform` |
+| `ram_mb` | "2 GB RAM", "939 MB" | integers, as written ("about" is dropped) |
+| `client_type` | TCL's `persist.tcl.client_type`, like `TCL-EU-MT9221-01` | |
+| `region` | the words after `tv.json`'s bracket | text, for people |
+
+Only the header's first paragraph and `tv.json`'s `tv` line are read. The headers are free text, so a
+value can be missing or wrong; a hand rule in `match/` wins over anything here.
 
 How a `debloat.txt` becomes a device file: blocks are split on blank lines and bare `#` lines. Prose
 before the first package is the header. Each block's first comment line is its group title. A commented
@@ -149,9 +168,9 @@ logos too, so a logo doesn't have to be used in `lists/streaming.json` here.
 
 ### `index.json`
 
-`{"schema", "source": {"repo", "commit"}, "devices": [{"id", "name", "match", "sdk", "file", "sha256"}], "lists": {"<name>": {"file", "sha256"}}, "logos": {"<logo>": {"file", "sha256"}}}`,
+`{"schema", "source": {"repo", "commit"}, "devices": [{"id", "name", "match", "reports", "sdk", "file", "sha256"}], "lists": {"<name>": {"file", "sha256"}}, "logos": {"<logo>": {"file", "sha256"}}}`,
 one `devices` entry per device file, with `match` copied from `match/<id>.json` (`null` when there is
-none) and `sdk` from `tested.sdk`; `lists` has `launchers`, `labels`, `streaming` and `protected`.
+none), `reports` copied from the device file and `sdk` from `tested.sdk`; `lists` has `launchers`, `labels`, `streaming` and `protected`.
 
 ## Contributing
 

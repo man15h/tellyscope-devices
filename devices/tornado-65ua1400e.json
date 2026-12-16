@@ -156,9 +156,31 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "TORNADO Android TV"
+    ],
+    "device": [
+      "SW4H_FF",
+      "SW4H"
+    ],
+    "product": [
+      "SW4H_Tornado",
+      "SW4H_FF_realme"
+    ],
+    "chipset": [
+      "m7332"
+    ],
+    "ram_mb": [
+      1741
+    ],
+    "region": [
+      "Egypt"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tornado-65ua1400e/debloat.txt",
-    "commit": "718f98c96e6823045fd1fd82edd73d70deaf01fa"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

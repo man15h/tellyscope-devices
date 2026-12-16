@@ -290,9 +290,34 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "BRAVIA_UR3"
+    ],
+    "product": [
+      "BRAVIA_UR3_EU",
+      "BRAVIA_UR3_TW",
+      "BRAVIA_UR3_JP"
+    ],
+    "names": [
+      "KD-55X8000H",
+      "KD-65A8",
+      "XBR-55A8H",
+      "KD-43XH8196",
+      "KD-65XH8096",
+      "KJ-48A9S"
+    ],
+    "chipset": [
+      "mt5893"
+    ],
+    "ram_mb": [
+      2253,
+      2355
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-bravia-4k-ur3/debloat.txt",
-    "commit": "b3ba652f81ef752d45ac93a950dd9256a09b3ada"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

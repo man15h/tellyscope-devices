@@ -125,6 +125,23 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "TX6s"
+    ],
+    "product": [
+      "cupid_p1"
+    ],
+    "codes": [
+      "H616"
+    ],
+    "chipset": [
+      "h616"
+    ],
+    "region": [
+      "streaming box"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tanix-tx6s/debloat.txt",

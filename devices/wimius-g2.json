@@ -114,6 +114,17 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "coorg"
+    ],
+    "product": [
+      "WiMiUS_G2"
+    ],
+    "region": [
+      "build UKN7.260716.024"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/wimius-g2/debloat.txt",

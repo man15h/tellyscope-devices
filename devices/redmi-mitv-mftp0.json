@@ -95,9 +95,26 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "alita"
+    ],
+    "codes": [
+      "MiTV-MFTP0"
+    ],
+    "chipset": [
+      "m7642"
+    ],
+    "ram_mb": [
+      2662
+    ],
+    "region": [
+      "China firmware 23.2.10.6129"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/redmi-mitv-mftp0/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

@@ -128,9 +128,42 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Smart TV",
+      "MT5867"
+    ],
+    "device": [
+      "G13"
+    ],
+    "product": [
+      "G13_2K_GB"
+    ],
+    "codes": [
+      "40\"",
+      "V5C",
+      "AU13",
+      "32V51C",
+      "(AU13)",
+      "AU10",
+      "50S5K",
+      "(AU11"
+    ],
+    "names": [
+      "32V5C"
+    ],
+    "chipset": [
+      "mt9221",
+      "mt5867"
+    ],
+    "ram_mb": [
+      954,
+      1024
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-43s5k/debloat.txt",
-    "commit": "718f98c96e6823045fd1fd82edd73d70deaf01fa"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

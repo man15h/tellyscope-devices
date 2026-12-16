@@ -290,6 +290,20 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "BRAVIA_ATV2"
+    ],
+    "product": [
+      "BRAVIA_ATV2_PA"
+    ],
+    "chipset": [
+      "mt5891"
+    ],
+    "region": [
+      "APAC"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-kd-43x8200e/debloat.txt",

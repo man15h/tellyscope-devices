@@ -103,6 +103,23 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Haier OLED TV AE"
+    ],
+    "device": [
+      "irvine"
+    ],
+    "product": [
+      "HRT51EUOL"
+    ],
+    "chipset": [
+      "mt5889"
+    ],
+    "ram_mb": [
+      2765
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/haier-oled-tv-ae/debloat.txt",

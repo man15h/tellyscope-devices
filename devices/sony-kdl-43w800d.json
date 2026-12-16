@@ -91,9 +91,23 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "BRAVIA 2015"
+    ],
+    "device": [
+      "SVP-DTV15"
+    ],
+    "ram_mb": [
+      1638
+    ],
+    "region": [
+      "India/Pan-Asia firmware"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-kdl-43w800d/debloat.txt",
-    "commit": "c2d6e79381add9daa83e116882f6d6b130dc4a73"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

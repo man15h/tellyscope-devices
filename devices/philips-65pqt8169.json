@@ -88,9 +88,30 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "4K SMART TV",
+      "EcoTV Plus D"
+    ],
+    "device": [
+      "hongkong"
+    ],
+    "product": [
+      "KTC_PHILIPS_4K_DVB_22GV1"
+    ],
+    "chipset": [
+      "m7632"
+    ],
+    "ram_mb": [
+      1843
+    ],
+    "region": [
+      "UAE"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/philips-65pqt8169/debloat.txt",
-    "commit": "3f175120f9802ab4364f61d040db9aa78ec71493"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

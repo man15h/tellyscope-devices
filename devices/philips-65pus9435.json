@@ -201,9 +201,29 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "TPM191E"
+    ],
+    "device": [
+      "PH9M_EA_5599"
+    ],
+    "product": [
+      "PH9M_EA_5599"
+    ],
+    "names": [
+      "55PUS9435/12"
+    ],
+    "chipset": [
+      "mt5887"
+    ],
+    "region": [
+      "Germany"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/philips-65pus9435/debloat.txt",
-    "commit": "04aec4b7c763ed642d3994d25e5b89dd57014a6d"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

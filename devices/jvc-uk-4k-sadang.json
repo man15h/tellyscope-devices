@@ -91,9 +91,26 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "sadang"
+    ],
+    "product": [
+      "MTCMSD6886UK"
+    ],
+    "chipset": [
+      "m7322"
+    ],
+    "ram_mb": [
+      1434
+    ],
+    "region": [
+      "UK"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/jvc-uk-4k-sadang/debloat.txt",
-    "commit": "a1e948c665abf5af86c3aab08fe05053686a6bf3"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

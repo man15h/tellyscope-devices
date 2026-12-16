@@ -111,9 +111,24 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "tcl_mt5879_cn"
+    ],
+    "product": [
+      "tcl_mt5879_cn_db"
+    ],
+    "chipset": [
+      "mt9952",
+      "mt5879"
+    ],
+    "ram_mb": [
+      3584
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-q10g-pro/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

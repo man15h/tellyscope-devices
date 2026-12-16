@@ -94,9 +94,26 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "realme Smart TV"
+    ],
+    "device": [
+      "SW4H_FF"
+    ],
+    "product": [
+      "SW4H_FF_realme"
+    ],
+    "chipset": [
+      "m7332"
+    ],
+    "ram_mb": [
+      1741
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/realme-smart-tv/debloat.txt",
-    "commit": "ddc3b2cdce299a5f30aa2da2437edc40f3cf6f2e"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

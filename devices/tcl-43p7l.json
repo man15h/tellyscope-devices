@@ -214,6 +214,23 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Smart TV Pro"
+    ],
+    "device": [
+      "G10"
+    ],
+    "product": [
+      "G10_4K_GB_32BIT"
+    ],
+    "chipset": [
+      "rtd2875p"
+    ],
+    "ram_mb": [
+      1843
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-43p7l/debloat.txt",

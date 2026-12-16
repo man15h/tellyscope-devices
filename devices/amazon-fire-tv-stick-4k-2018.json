@@ -423,9 +423,17 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "mantis"
+    ],
+    "names": [
+      "1st gen 2018"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/amazon-fire-tv-stick-4k-2018/debloat.txt",
-    "commit": "a1e948c665abf5af86c3aab08fe05053686a6bf3"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

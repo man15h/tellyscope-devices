@@ -77,6 +77,15 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "LEAP-S1"
+    ],
+    "device": [
+      "LAS",
+      "YYC"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/mecool-km2/debloat.txt",

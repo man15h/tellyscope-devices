@@ -113,9 +113,26 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "hayward"
+    ],
+    "codes": [
+      "POLYTRON2K"
+    ],
+    "chipset": [
+      "mt5867"
+    ],
+    "ram_mb": [
+      930
+    ],
+    "region": [
+      "Indonesia"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/polytron-2k-hayward/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

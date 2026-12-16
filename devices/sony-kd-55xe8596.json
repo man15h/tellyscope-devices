@@ -214,9 +214,29 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "BRAVIA 4K GB"
+    ],
+    "device": [
+      "BRAVIA_ATV2"
+    ],
+    "product": [
+      "BRAVIA_ATV2_EU"
+    ],
+    "chipset": [
+      "mt5891"
+    ],
+    "ram_mb": [
+      2048
+    ],
+    "region": [
+      "UK"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-kd-55xe8596/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

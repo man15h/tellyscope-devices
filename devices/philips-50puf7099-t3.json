@@ -113,9 +113,23 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "V560V2_CPFC1_0"
+    ],
+    "device": [
+      "EBONY_V560"
+    ],
+    "ram_mb": [
+      2048
+    ],
+    "region": [
+      "China"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/philips-50puf7099-t3/debloat.txt",
-    "commit": "baadd07a7d095cc3ea72e6ccb615987bf1fb97c4"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

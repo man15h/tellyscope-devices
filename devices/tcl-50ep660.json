@@ -170,9 +170,23 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "BeyondTV"
+    ],
+    "codes": [
+      "AP06"
+    ],
+    "chipset": [
+      "rtd2851"
+    ],
+    "client_type": [
+      "TCL-EU-RT2851-S1"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-50ep660/debloat.txt",
-    "commit": "fe6cdcefa817da9f6facd3a17a3c5a086124f258"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

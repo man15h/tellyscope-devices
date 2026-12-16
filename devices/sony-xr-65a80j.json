@@ -286,9 +286,26 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "BRAVIA 4K VH2"
+    ],
+    "device": [
+      "BRAVIA_VH2"
+    ],
+    "product": [
+      "BRAVIA_VH2_EU"
+    ],
+    "names": [
+      "XR-55A80J"
+    ],
+    "region": [
+      "EU"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-xr-65a80j/debloat.txt",
-    "commit": "ddc3b2cdce299a5f30aa2da2437edc40f3cf6f2e"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

@@ -166,9 +166,23 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "kara"
+    ],
+    "names": [
+      "1st gen 2021"
+    ],
+    "ram_mb": [
+      2048
+    ],
+    "region": [
+      "Colombia"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/amazon-fire-tv-stick-4k-max-2021/debloat.txt",
-    "commit": "3c122bc073f7a9a83de251621e6e31d90dd96109"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

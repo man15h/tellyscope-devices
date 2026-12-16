@@ -135,9 +135,26 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "bangbae"
+    ],
+    "product": [
+      "MTCMSD6886EU_KIVI"
+    ],
+    "chipset": [
+      "m7322"
+    ],
+    "ram_mb": [
+      1331
+    ],
+    "region": [
+      "Ukraine"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/kivi-43u740nb/debloat.txt",
-    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

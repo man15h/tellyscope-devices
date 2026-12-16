@@ -170,9 +170,17 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "venom"
+    ],
+    "ram_mb": [
+      1843
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/xiaomi-mitv-moor0/debloat.txt",
-    "commit": "985bbd14d0b01517988724668e310211d72d86fc"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

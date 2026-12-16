@@ -103,9 +103,27 @@
       ]
     }
   ],
+  "reports": {
+    "codes": [
+      "nt72671_a32",
+      "NT72671"
+    ],
+    "names": [
+      "65Q30"
+    ],
+    "chipset": [
+      "nt72671"
+    ],
+    "ram_mb": [
+      2048
+    ],
+    "region": [
+      "China market"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/skyworth-8n05-q30/debloat.txt",
-    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

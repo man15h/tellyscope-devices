@@ -113,9 +113,23 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "BRAVIA 2015"
+    ],
+    "device": [
+      "SVP-DTV15"
+    ],
+    "ram_mb": [
+      1638
+    ],
+    "region": [
+      "Taiwan firmware"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-kdl-55w800c/debloat.txt",
-    "commit": "76a9312cd9ac378fc8698f31427805af32c6f965"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

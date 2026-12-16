@@ -154,9 +154,26 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "at30a6"
+    ],
+    "codes": [
+      "TP.T962D4.PC756"
+    ],
+    "chipset": [
+      "t962d4"
+    ],
+    "ram_mb": [
+      2048
+    ],
+    "region": [
+      "Russia"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sber-salute-tv-at30a6/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

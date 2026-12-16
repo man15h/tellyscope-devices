@@ -56,9 +56,23 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "marina"
+    ],
+    "product": [
+      "SMARTTECH_4K_ATV3"
+    ],
+    "chipset": [
+      "m7332"
+    ],
+    "ram_mb": [
+      2048
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/smarttech-apollo-premium-4k/debloat.txt",
-    "commit": "8672e68e8a24c1258e4662cd11daa4ed13795dad"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

@@ -180,9 +180,35 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Android"
+    ],
+    "device": [
+      "PH7M_EU_5596"
+    ],
+    "product": [
+      "PH7M_EU_5596"
+    ],
+    "codes": [
+      "TPM171E"
+    ],
+    "names": [
+      "65PUS8602/12"
+    ],
+    "chipset": [
+      "mt5891"
+    ],
+    "ram_mb": [
+      1946
+    ],
+    "region": [
+      "Europe"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/philips-65pus8102/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

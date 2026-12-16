@@ -102,9 +102,20 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "jarvis2"
+    ],
+    "chipset": [
+      "s905x5m"
+    ],
+    "region": [
+      "US"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/onn-4k-pro-gen2/debloat.txt",
-    "commit": "a1e948c665abf5af86c3aab08fe05053686a6bf3"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

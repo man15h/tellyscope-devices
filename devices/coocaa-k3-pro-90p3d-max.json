@@ -113,9 +113,20 @@
       ]
     }
   ],
+  "reports": {
+    "codes": [
+      "8R145_P3DM"
+    ],
+    "chipset": [
+      "rtd2885n"
+    ],
+    "region": [
+      "China market"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/coocaa-k3-pro-90p3d-max/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

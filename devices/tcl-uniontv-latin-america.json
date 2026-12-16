@@ -201,9 +201,45 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "UnionTV"
+    ],
+    "device": [
+      "UnionTV"
+    ],
+    "product": [
+      "UnionTV"
+    ],
+    "codes": [
+      "32HE5800",
+      "RT2841)",
+      "32S6500S",
+      "L40S6500",
+      "(persist.tcl.client_type",
+      "TCL-LA-RT41KB-S1)",
+      "32S5209K",
+      "32S615",
+      "(TCL-EU-RT2841-S1"
+    ],
+    "chipset": [
+      "rt2841",
+      "rtd284x"
+    ],
+    "ram_mb": [
+      1434
+    ],
+    "client_type": [
+      "TCL-LA-RT41KB-S1",
+      "TCL-CA-RT41KA-S1",
+      "TCL-EU-RT2841-S1",
+      "SEM-LA-RT41KB-S1",
+      "THOM-EU-RT2841-S1"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-uniontv-latin-america/debloat.txt",
-    "commit": "a1e948c665abf5af86c3aab08fe05053686a6bf3"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

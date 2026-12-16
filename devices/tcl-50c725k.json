@@ -95,9 +95,33 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Smart TV Pro"
+    ],
+    "device": [
+      "BeyondTV4"
+    ],
+    "product": [
+      "BeyondTV6"
+    ],
+    "codes": [
+      "rtd288o"
+    ],
+    "chipset": [
+      "rtd288o",
+      "rtd2851m"
+    ],
+    "ram_mb": [
+      2048
+    ],
+    "region": [
+      "AR10 build"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-50c725k/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

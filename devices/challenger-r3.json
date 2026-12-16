@@ -66,9 +66,23 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "R3"
+    ],
+    "chipset": [
+      "rtd2841a"
+    ],
+    "ram_mb": [
+      1536
+    ],
+    "region": [
+      "Colombia"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/challenger-r3/debloat.txt",
-    "commit": "3f175120f9802ab4364f61d040db9aa78ec71493"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

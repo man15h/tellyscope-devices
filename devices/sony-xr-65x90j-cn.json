@@ -167,9 +167,26 @@
       ]
     }
   ],
+  "reports": {
+    "product": [
+      "BRAVIA_VH2_M_CN"
+    ],
+    "codes": [
+      "BRAVIA_VH2"
+    ],
+    "chipset": [
+      "mt5895"
+    ],
+    "ram_mb": [
+      3072
+    ],
+    "region": [
+      "China"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-xr-65x90j-cn/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

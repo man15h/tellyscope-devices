@@ -70,6 +70,17 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Google TV Streamer"
+    ],
+    "device": [
+      "kirkwood"
+    ],
+    "ram_mb": [
+      4096
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/google-tv-streamer-4k-kirkwood/debloat.txt",

@@ -133,9 +133,27 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Smart"
+    ],
+    "device": [
+      "10839",
+      "RealtekATV"
+    ],
+    "product": [
+      "RealtekATV"
+    ],
+    "codes": [
+      "RTD285O"
+    ],
+    "chipset": [
+      "rtd285o"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/hikeen-smart-rtd285o/debloat.txt",
-    "commit": "57c00a40dafe040b0be1f32086e96c05a1a37054"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

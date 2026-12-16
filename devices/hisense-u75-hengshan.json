@@ -171,9 +171,32 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "SmartTV 4K FFM"
+    ],
+    "device": [
+      "hengshan"
+    ],
+    "names": [
+      "75U75N",
+      "65U7ESG",
+      "65U86LUA",
+      "75U75LUA",
+      "Hisense 75U75N",
+      "Hisense 55U7N",
+      "Hisense 65U7ESG"
+    ],
+    "ram_mb": [
+      2458
+    ],
+    "region": [
+      "Latin America and US"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/hisense-u75-hengshan/debloat.txt",
-    "commit": "76a9312cd9ac378fc8698f31427805af32c6f965"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

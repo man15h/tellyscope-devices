@@ -230,6 +230,23 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "AFTDEC012E"
+    ],
+    "device": [
+      "ginza"
+    ],
+    "codes": [
+      "S4"
+    ],
+    "ram_mb": [
+      1843
+    ],
+    "region": [
+      "Canada"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-43s450f-ca/debloat.txt",

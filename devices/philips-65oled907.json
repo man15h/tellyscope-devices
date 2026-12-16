@@ -232,9 +232,26 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "2021/22 Philips UHD Android TV"
+    ],
+    "device": [
+      "PH1M_EA_9970A"
+    ],
+    "names": [
+      "55OLED907/12"
+    ],
+    "chipset": [
+      "mt5895"
+    ],
+    "region": [
+      "UK and France"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/philips-65oled907/debloat.txt",
-    "commit": "57733360177173c880a023380a864114a03feb25"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

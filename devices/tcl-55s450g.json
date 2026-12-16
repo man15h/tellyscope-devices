@@ -248,9 +248,30 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Smart TV"
+    ],
+    "device": [
+      "BeyondTV4"
+    ],
+    "product": [
+      "G03_4K_US_NF_DB"
+    ],
+    "codes": [
+      "AR24"
+    ],
+    "names": [
+      "55S450G-CA",
+      "43S450G"
+    ],
+    "region": [
+      "US / CA"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-55s450g/debloat.txt",
-    "commit": "b3ba652f81ef752d45ac93a950dd9256a09b3ada"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

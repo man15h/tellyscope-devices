@@ -44,9 +44,14 @@
       ]
     }
   ],
+  "reports": {
+    "codes": [
+      "R4"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/haam-hm4k75s11tnd/debloat.txt",
-    "commit": "8672e68e8a24c1258e4662cd11daa4ed13795dad"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

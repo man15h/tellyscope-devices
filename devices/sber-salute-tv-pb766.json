@@ -143,9 +143,28 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "MD_CVTE_OVERSEA_MT9256_11_0_1GB_STARKOS"
+    ],
+    "codes": [
+      "TPD.MT9216.PB766"
+    ],
+    "chipset": [
+      "mt9256",
+      "mt9216",
+      "mt5867"
+    ],
+    "ram_mb": [
+      1024
+    ],
+    "region": [
+      "Russia"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sber-salute-tv-pb766/debloat.txt",
-    "commit": "76a9312cd9ac378fc8698f31427805af32c6f965"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

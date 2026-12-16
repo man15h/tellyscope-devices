@@ -290,9 +290,29 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "BeyondTV"
+    ],
+    "product": [
+      "BeyondTV"
+    ],
+    "codes": [
+      "R851T02"
+    ],
+    "chipset": [
+      "rtd2851"
+    ],
+    "ram_mb": [
+      2048
+    ],
+    "client_type": [
+      "TCL-LA-RT2851-S1"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/semp-tcl-50p8m/debloat.txt",
-    "commit": "001a44883f2bdbd02717728568d14a6e08f721df"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

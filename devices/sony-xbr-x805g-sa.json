@@ -244,9 +244,29 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "BRAVIA 4K GB ATV3"
+    ],
+    "product": [
+      "BRAVIA_ATV3_4K_SA"
+    ],
+    "codes": [
+      "BRAVIA_ATV3_4K"
+    ],
+    "chipset": [
+      "mt5891"
+    ],
+    "ram_mb": [
+      2048
+    ],
+    "region": [
+      "Latin America"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-xbr-x805g-sa/debloat.txt",
-    "commit": "04aec4b7c763ed642d3994d25e5b89dd57014a6d"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

@@ -122,9 +122,30 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "SmartTV"
+    ],
+    "device": [
+      "hayward"
+    ],
+    "product": [
+      "huashan_na"
+    ],
+    "chipset": [
+      "mt5867",
+      "mt4310"
+    ],
+    "ram_mb": [
+      935
+    ],
+    "region": [
+      "US"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/hisense-40a4h/debloat.txt",
-    "commit": "c8568fd4e41bbf9504ca1763273d8a218d657a83"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

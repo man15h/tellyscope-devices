@@ -172,9 +172,27 @@
       ]
     }
   ],
+  "reports": {
+    "model": [
+      "Smart TV"
+    ],
+    "device": [
+      "C06"
+    ],
+    "product": [
+      "C06_2K_GB"
+    ],
+    "chipset": [
+      "mt9221",
+      "mt5867"
+    ],
+    "ram_mb": [
+      1024
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-43s5400a/debloat.txt",
-    "commit": "3c122bc073f7a9a83de251621e6e31d90dd96109"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

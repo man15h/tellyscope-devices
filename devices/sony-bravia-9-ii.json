@@ -87,9 +87,27 @@
       ]
     }
   ],
+  "reports": {
+    "device": [
+      "BRAVIA_AE3"
+    ],
+    "product": [
+      "BRAVIA_AE3_PA"
+    ],
+    "codes": [
+      "K-65XR90M2"
+    ],
+    "chipset": [
+      "mt5838",
+      "mt5897"
+    ],
+    "ram_mb": [
+      4608
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-bravia-9-ii/debloat.txt",
-    "commit": "575d73f0f30c329aa7ebaea2bc863943fd9bf7f9"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }

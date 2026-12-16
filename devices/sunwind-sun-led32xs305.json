@@ -55,9 +55,20 @@
       ]
     }
   ],
+  "reports": {
+    "codes": [
+      "TP.MT9256.PB721"
+    ],
+    "chipset": [
+      "mt9256"
+    ],
+    "region": [
+      "Russia"
+    ]
+  },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sunwind-sun-led32xs305/debloat.txt",
-    "commit": "3c122bc073f7a9a83de251621e6e31d90dd96109"
+    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
   }
 }
