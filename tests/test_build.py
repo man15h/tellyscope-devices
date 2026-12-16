@@ -177,6 +177,14 @@ class Reports(unittest.TestCase):
         self.assertEqual(r["model"], ["BeyondTV2"])
         self.assertNotIn("model", build.reports("# ro.product.model Smart 2K ATV4 on this unit while the box says 43", None))
 
+    def test_bare_model_is_read_whole_or_not_at_all(self):
+        r = build.reports('# Haier Smart TV S4 50" (model Haier Android TV FF Pro, product HaierATVT31FFM, device daan, '
+                          "CVTE board, MediaTek m7632), Android TV 14", None)
+        self.assertNotIn("model", r)
+        self.assertEqual(r["product"], ["HaierATVT31FFM"])
+        r = build.reports("# Also XGIMI Halo+ (same model XK03H and device xgimigalileo), build RT.3.24.327", None)
+        self.assertEqual(r["model"], ["XK03H"])
+
     def test_another_lists_values_are_not_read(self):
         r = build.reports('# Aiwa AI PONT (device osaka). Same "AI PONT" family as examples/rca-ai-pont '
                           "(device redwood, stock tvlauncher) and examples/benq-e55-760.", None)

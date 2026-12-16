@@ -177,12 +177,14 @@ def first_paragraph(text):
     return " ".join(lines)
 
 
-def labelled(text, *labels):
-    """Values after a label: `label "a b"`, `label: a b` up to the next comma, or `label a` (one word)."""
+def labelled(text, *labels, whole=False):
+    """Values after a label: `label "a b"`, `label: a b` up to the next comma, or `label a` (one word).
+    With `whole`, `label a` only where the value ends at `a`: "model XK03H and device", not "model Haier Android TV"."""
     found = []
+    ends = r"(?![\w.-])(?!\s+(?-i:[A-Z0-9]))" if whole else ""
     for label in labels:
         for m in re.finditer(r"(?<![\w.])" + label + r"(?:\s+is)?(?:\s*[=:]?\s*" + QUOTED + r"|\s*:\s*" + UNQUOTED
-                             + r"|(?:\s*=\s*|\s+)(" + CODE + "))", text, re.I):
+                             + r"|(?:\s*=\s*|\s+)(" + CODE + ")" + ends + ")", text, re.I):
             value = m.group(1) or m.group(2) or m.group(3)
             if value.lower() not in NOT_A_VALUE and not value.startswith("ro."):
                 found.append(value)
@@ -213,7 +215,7 @@ def reports(text, tv):
         # Unquoted, the whole value up to a comma, bracket or slash ("Smart 2K ATV4"), or none: a cut model fits no TV.
         + [v for v in re.findall(r"ro\.product\.model\s+((?:" + CODE + r")(?:\s+(?:" + CODE + r")){0,3})(?=\s*(?:[,;()/]|\.\s|\.?$))",
                                  text) if v.split()[0].lower() not in NOT_A_VALUE]
-        + labelled(text, NOT_MODEL_BEFORE + r"model(?:\s+string)?", r"customer\s+model")
+        + labelled(text, NOT_MODEL_BEFORE + r"model(?:\s+string)?", r"customer\s+model", whole=True)
         + ["".join(m) for m in re.findall(r"reports(?:\s+as)?(?:\s+model)?\s+(?:" + QUOTED
                                           + r"|([A-Za-z0-9]*\d[\w.-]*))", text)])
     add("device", labelled(text, r"ro\.product\.device", r"device", r"code\s*name", r"codename"))
