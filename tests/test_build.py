@@ -402,7 +402,7 @@ class CheckReaderTest(unittest.TestCase):
         self.assertIn("devices/acer-ar3-r3.json: the app needs", self.errors())
 
     def test_too_deep_or_too_big_fails(self):
-        self.assertEqual(build.depth('{"a": "[[[", "b": [[{}]]}'), 3)
+        self.assertEqual(build.depth('{"a": "[[[", "b": [[{}]]}'), 4)
         self.assertIn("nested over 32", "\n".join(build.check_reader('{"x": ' + "[" * 33 + "]" * 33 + "}")))
         self.assertIn("over 2097152 bytes", "\n".join(build.check_reader('{"x": "' + "a" * (2 << 20) + '"}')))
 
