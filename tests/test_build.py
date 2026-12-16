@@ -156,6 +156,13 @@ class Reports(unittest.TestCase):
             for key in ("model", "device", "product"):
                 self.assertNotIn(key, r, line)
 
+    def test_unquoted_getprop_model_is_read_whole_or_not_at_all(self):
+        r = build.reports("# Vu Premium FHD 43-inch (ro.product.model Smart 2K ATV4, device hamamatsucho), India", None)
+        self.assertEqual(r["model"], ["Smart 2K ATV4"])
+        r = build.reports("# TCL 65X10 QLED, reports ro.product.model BeyondTV2 / device BeyondTV", None)
+        self.assertEqual(r["model"], ["BeyondTV2"])
+        self.assertNotIn("model", build.reports("# ro.product.model Smart 2K ATV4 on this unit while the box says 43", None))
+
     def test_another_lists_values_are_not_read(self):
         r = build.reports('# Aiwa AI PONT (device osaka). Same "AI PONT" family as examples/rca-ai-pont '
                           "(device redwood, stock tvlauncher) and examples/benq-e55-760.", None)
