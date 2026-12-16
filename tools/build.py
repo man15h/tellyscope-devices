@@ -36,6 +36,14 @@ HEX = re.compile(r"#[0-9A-Fa-f]{6}")
 # The Remote's sheet in dark mode; a service's `dark` fill replaces a colour that sinks into it.
 DARK_SHEET = "#161D1D"
 LOGO = re.compile(r"[a-z0-9]+")
+# What released apps (0.15.1 to 0.18 alpha) need to keep an index row, from DeviceLists.kt at v0.17.0.
+LIST_ID = re.compile(r"[A-Za-z0-9][A-Za-z0-9._-]{0,63}")
+DEVICE_FILE = re.compile(r"devices/[A-Za-z0-9][A-Za-z0-9._-]*\.json")
+SHA256 = re.compile(r"[0-9a-f]{64}")
+INDEX_MAX_BYTES = 2 << 20
+INDEX_MAX_DEPTH = 32
+# The app's plainText drops these before it checks a name is not empty.
+NOT_TEXT = re.compile("[\x00-\x1f\x7f-\x9f\u061c\u200e\u200f\u202a-\u202e\u2066-\u2069\u2028\u2029]")
 PNG = b"\x89PNG\r\n\x1a\n"
 # Logos are drawn at four times their size in dp and have to fit the smallest pill, 72 x 30 dp.
 LOGO_MAX = (72 * 4, 30 * 4)
@@ -462,6 +470,51 @@ def check_lists():
     return errors
 
 
+def depth(text):
+    """How deep JSON nests, brackets in strings not counted: the app's own count, before it parses."""
+    deepest = level = 0
+    in_string = escaped = False
+    for c in text:
+        if escaped:
+            escaped = False
+        elif in_string:
+            escaped, in_string = c == "\\", c != '"'
+        elif c == '"':
+            in_string = True
+        elif c in "{[":
+            level += 1
+            deepest = max(deepest, level)
+        elif c in "}]":
+            level -= 1
+    return deepest
+
+
+def check_reader(text):
+    """What the released apps' reader drops or refuses in index.json: a row it drops is a TV it can't show."""
+    errors = []
+    if len(text.encode("utf-8")) > INDEX_MAX_BYTES:
+        errors.append(f"index.json: over {INDEX_MAX_BYTES} bytes, the app refuses it")
+    if depth(text) > INDEX_MAX_DEPTH:
+        errors.append(f"index.json: nested over {INDEX_MAX_DEPTH} deep, the app refuses it")
+    for i, row in enumerate(json.loads(text).get("devices", [])):
+        where = f"index.json: devices row {i + 1}"
+        for key, pattern in (("id", LIST_ID), ("file", DEVICE_FILE), ("sha256", SHA256)):
+            if not (isinstance(row.get(key), str) and pattern.fullmatch(row[key])):
+                errors.append(f"{where}: '{key}' is not one the app keeps: {row.get(key)!r}")
+        if not (isinstance(row.get("name"), str) and NOT_TEXT.sub("", row["name"]).strip()):
+            errors.append(f"{where}: 'name' must be a non-empty string")
+        if not (row.get("sdk") is None or (isinstance(row["sdk"], int) and not isinstance(row["sdk"], bool))):
+            errors.append(f"{where}: 'sdk' must be null or an integer")
+        f = ROOT / str(row.get("file"))
+        if not (isinstance(row.get("file"), str) and f.is_file()):
+            continue
+        device = json.loads(f.read_text(encoding="utf-8"))
+        if device.get("schema") != SCHEMA or device.get("id") != row.get("id") \
+                or not isinstance(device.get("name"), str) or not isinstance(device.get("groups"), list):
+            errors.append(f"{row['file']}: the app needs 'schema' {SCHEMA}, 'id' {row.get('id')!r}, a string 'name' and a 'groups' array")
+    return errors
+
+
 def check():
     errors = []
     for mf in sorted((ROOT / "match").glob("*.json")):
@@ -492,6 +545,8 @@ def check():
     index = ROOT / "index.json"
     if not index.is_file() or index.read_text(encoding="utf-8") != dump_index(build_index()):
         errors.append("index.json is stale: run tools/build.py index")
+    if index.is_file():
+        errors += check_reader(index.read_text(encoding="utf-8"))
     for e in errors:
         print(e, file=sys.stderr)
     return 1 if errors else 0

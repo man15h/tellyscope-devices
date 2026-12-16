@@ -117,6 +117,9 @@ launchers may turn on an accessibility service is decided inside the app, never 
 
 All files are plain JSON (UTF-8, no comments). Keys can be added under schema 1, and a reader ignores keys it does
 not know; a change an old reader would misread raises `schema`.
+Under schema 1 these keys keep their name and type, as released apps need them: in `index.json`'s `devices`, `id`,
+`name`, `file`, `sha256` (strings), `match` (null or an object of string arrays) and `sdk` (null or an integer); in a
+device file, `schema`, `id`, `name` and `groups`. `check` fails on a row those apps would drop.
 
 ### `match/<id>.json`
 
