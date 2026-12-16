@@ -69,6 +69,11 @@ def dump(obj):
     return json.dumps(obj, indent=2, ensure_ascii=False) + "\n"
 
 
+def dump_index(index):
+    """index.json as dump() lays it out, except each device is one compact line: a third of the bytes was layout."""
+    rows = ",\n".join("    " + json.dumps(d, ensure_ascii=False, separators=(",", ":")) for d in index["devices"])
+    return dump({**index, "devices": "@devices"}).replace('"@devices"', "[\n" + rows + "\n  ]" if rows else "[]", 1)
+
 
 def parse_list(text):
     """One debloat.txt -> the parts of a device file that come from it."""
@@ -485,7 +490,7 @@ def check():
                    for n in names if not PACKAGE.fullmatch(n)]
     errors += check_lists()
     index = ROOT / "index.json"
-    if not index.is_file() or index.read_text(encoding="utf-8") != dump(build_index()):
+    if not index.is_file() or index.read_text(encoding="utf-8") != dump_index(build_index()):
         errors.append("index.json is stale: run tools/build.py index")
     for e in errors:
         print(e, file=sys.stderr)
@@ -500,7 +505,7 @@ def main(argv):
     elif argv != ["index"]:
         print(__doc__, file=sys.stderr)
         return 2
-    (ROOT / "index.json").write_text(dump(build_index()), encoding="utf-8")
+    (ROOT / "index.json").write_text(dump_index(build_index()), encoding="utf-8")
     return 0
 
 
