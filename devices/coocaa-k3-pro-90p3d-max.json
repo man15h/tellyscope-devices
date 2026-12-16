@@ -116,12 +116,6 @@
   "reports": {
     "codes": [
       "8R145_P3DM"
-    ],
-    "chipset": [
-      "rtd2885n"
-    ],
-    "region": [
-      "China"
     ]
   },
   "source": {

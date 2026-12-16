@@ -157,16 +157,6 @@
     ],
     "device": [
       "wuyishan"
-    ],
-    "chipset": [
-      "mt9900",
-      "mt5895"
-    ],
-    "ram_mb": [
-      2048
-    ],
-    "region": [
-      "US"
     ]
   },
   "source": {

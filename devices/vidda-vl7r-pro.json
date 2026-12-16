@@ -238,16 +238,6 @@
   "reports": {
     "device": [
       "MT9655"
-    ],
-    "chipset": [
-      "mt9655",
-      "mt5877"
-    ],
-    "ram_mb": [
-      3789
-    ],
-    "region": [
-      "China"
     ]
   },
   "source": {

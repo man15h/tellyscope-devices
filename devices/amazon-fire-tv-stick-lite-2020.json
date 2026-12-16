@@ -389,12 +389,6 @@
   "reports": {
     "device": [
       "sheldon"
-    ],
-    "chipset": [
-      "mt8695"
-    ],
-    "ram_mb": [
-      1024
     ]
   },
   "source": {

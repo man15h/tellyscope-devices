@@ -42,7 +42,7 @@ LOGO_MAX = (72 * 4, 30 * 4)
 LOGO_BYTES = 64 * 1024
 
 # What a list says its TV reports about itself, read from its header and tv.json (see reports()).
-REPORT_KEYS = ("model", "device", "product", "codes", "names", "chipset", "ram_mb", "client_type", "region")
+REPORT_KEYS = ("model", "device", "product", "codes", "names")
 CODE = r"[A-Za-z0-9][A-Za-z0-9_.-]*[A-Za-z0-9]|[A-Za-z0-9]"
 QUOTED = r"[\"“]([^\"”]{2,40})[\"”]"
 # An unquoted value after "label:" runs to the next comma, bracket, sentence end or label.
@@ -53,7 +53,6 @@ CHIP = re.compile(r"\b(mt\d{4}\w*|m\d{4}\w*|rtd\d{4}\w*|rtk\d{4}\w*|s9\d\d\w*|t9
 FINGERPRINT = re.compile(r"\b[\w.-]+/([\w.-]+)/([\w.-]+):\d+(?:\.\d+)*/")
 # TCL's persist.tcl.client_type, like TCL-EU-MT9221-01.
 CLIENT_TYPE = re.compile(r"\b[A-Z]{3,4}-[A-Z]{2}-[A-Z0-9]{4,}-[A-Z0-9]{2}\b")
-RAM = re.compile(r"(\d+(?:\.\d+)?)\s*(GB|MB)(?=\s+(?:of\s+)?(?:usable\s+)?RAM\b|\s*\)|\s*,)", re.I)
 # Words that follow "model" or "device" in prose and are not a value.
 NOT_A_VALUE = {"is", "and", "the", "a", "an", "of", "on", "in", "with", "name", "names", "number", "string", "year",
                "reports", "says", "itself", "family", "line", "page", "field", "list", "as", "for", "to", "no",
@@ -64,12 +63,11 @@ NOT_A_VALUE = {"is", "and", "the", "a", "an", "of", "on", "in", "with", "name", 
 # The word before "model" makes it not the TV's model: "SoC model MT9676", "tested model: …",
 # "2018 model Second" (a year, not "Android 12 model").
 NOT_MODEL_BEFORE = r"(?<!SoC\s)(?<!chip\s)(?<!tested\s)(?<!(?:19|20)\d\d\s)"
-# Words that end a region: "China firmware 23.2", "US AR02 build", "EU Google TV build".
-REGION_END = {"firmware", "build", "market", "domestic", "Android", "Google", "JuUI"}
 
 
 def dump(obj):
     return json.dumps(obj, indent=2, ensure_ascii=False) + "\n"
+
 
 
 def parse_list(text):
@@ -212,25 +210,14 @@ def reports(text, tv):
     for product, device in FINGERPRINT.findall(text):
         add("product", [product])
         add("device", [device])
-    add("client_type", CLIENT_TYPE.findall(text))
-    chips = re.findall(CHIP_MAKER + r"\s+(" + CODE + ")", text, re.I) \
-        + labelled(text, r"ro\.board\.platform", r"platform") + CHIP.findall(text)
-    add("chipset", [c.lower() for c in chips if re.search(r"\d", c)])
-    ram = {round(float(n) * (1024 if unit.upper() == "GB" else 1)) for n, unit in RAM.findall(text)}
-    out["ram_mb"] = sorted(mb for mb in ram if 256 <= mb <= 16384)
 
     # tv.json's `tv`: "<name> / <sibling> (<what it reports>, ...), <region>; <other units>".
     m = re.fullmatch(r"(.*?)\s*\((.*)\)\s*,?\s*([^;()]*)(?:;.*)?", tv_name)
-    name, bracket, region = m.groups() if m else (tv_name.split(",")[0], "", "")
-    words = []
-    for w in region.split() if re.fullmatch(r"[^\W\d][\w\s/.'-]*", region.strip()) else []:
-        if w in REGION_END or re.search(r"\d", w) or (w[0].islower() and w != "and"):
-            break
-        words.append(w)
-    if words and words[-1] != "and" and not re.search(r"\b(box|stick)\b", region):
-        add("region", [" ".join(words)])
+    name, bracket = m.groups()[:2] if m else (tv_name.split(",")[0], "")
     add("model", re.findall(QUOTED, bracket))
-    known = {v.lower() for k in ("model", "device", "product", "client_type") for v in out.get(k, [])}
+    # TCL's client type is not a code the app reads.
+    known = {v.lower() for k in ("model", "device", "product") for v in out.get(k, [])} \
+        | {v.lower() for v in CLIENT_TYPE.findall(text)}
     for piece in re.split(r"[,;/]|\bon\b|\band\b", re.sub(QUOTED, ",", bracket)):
         piece = piece.strip()
         for w in [piece] if re.fullmatch(CODE, piece) else [w for w in piece.split() if re.search(r"[\d_]", w)]:

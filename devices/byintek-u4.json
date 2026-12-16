@@ -89,16 +89,6 @@
   "reports": {
     "codes": [
       "RG_HS352"
-    ],
-    "chipset": [
-      "hi3751v350",
-      "hi3751v352f_dmo"
-    ],
-    "ram_mb": [
-      1024
-    ],
-    "region": [
-      "Brazil"
     ]
   },
   "source": {

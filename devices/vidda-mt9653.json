@@ -141,16 +141,6 @@
     ],
     "device": [
       "MT9653"
-    ],
-    "chipset": [
-      "mt9653",
-      "mt5879"
-    ],
-    "ram_mb": [
-      3891
-    ],
-    "region": [
-      "China"
     ]
   },
   "source": {

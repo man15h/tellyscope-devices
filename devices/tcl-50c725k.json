@@ -107,13 +107,6 @@
     ],
     "codes": [
       "rtd288o"
-    ],
-    "chipset": [
-      "rtd288o",
-      "rtd2851m"
-    ],
-    "ram_mb": [
-      2048
     ]
   },
   "source": {

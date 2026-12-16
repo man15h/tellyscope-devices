@@ -156,10 +156,6 @@
     ],
     "product": [
       "PRISMPLUS_FFM"
-    ],
-    "chipset": [
-      "rtd2875",
-      "rtd6748"
     ]
   },
   "source": {

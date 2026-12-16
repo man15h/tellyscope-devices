@@ -164,15 +164,6 @@
     "product": [
       "BRAVIA_VH1",
       "BRAVIA_VH1_CN"
-    ],
-    "chipset": [
-      "mt5895"
-    ],
-    "ram_mb": [
-      2970
-    ],
-    "region": [
-      "China"
     ]
   },
   "source": {

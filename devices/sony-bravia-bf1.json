@@ -113,9 +113,6 @@
   "reports": {
     "device": [
       "BRAVIA_BF1_4K_A"
-    ],
-    "ram_mb": [
-      2458
     ]
   },
   "source": {

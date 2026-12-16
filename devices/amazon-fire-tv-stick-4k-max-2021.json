@@ -169,12 +169,6 @@
   "reports": {
     "device": [
       "kara"
-    ],
-    "ram_mb": [
-      2048
-    ],
-    "region": [
-      "Colombia"
     ]
   },
   "source": {

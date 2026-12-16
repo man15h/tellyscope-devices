@@ -101,10 +101,6 @@
   "reports": {
     "device": [
       "dongnae"
-    ],
-    "ram_mb": [
-      930,
-      1024
     ]
   },
   "source": {

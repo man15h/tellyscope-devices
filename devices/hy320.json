@@ -100,11 +100,7 @@
       ]
     }
   ],
-  "reports": {
-    "chipset": [
-      "t950s_be311"
-    ]
-  },
+  "reports": {},
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/hy320/debloat.txt",

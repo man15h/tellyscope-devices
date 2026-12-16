@@ -148,12 +148,6 @@
   "reports": {
     "device": [
       "ikebukuro"
-    ],
-    "ram_mb": [
-      922
-    ],
-    "region": [
-      "Italy"
     ]
   },
   "source": {

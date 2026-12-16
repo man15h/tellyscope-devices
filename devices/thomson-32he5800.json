@@ -147,19 +147,6 @@
     ],
     "codes": [
       "RT2841"
-    ],
-    "chipset": [
-      "rt2841",
-      "rtd284x"
-    ],
-    "ram_mb": [
-      1434
-    ],
-    "client_type": [
-      "THOM-EU-RT2841-S1"
-    ],
-    "region": [
-      "Spain"
     ]
   },
   "source": {

@@ -156,16 +156,6 @@
     ],
     "codes": [
       "XRM-65X95K"
-    ],
-    "chipset": [
-      "mt5895",
-      "mt5835"
-    ],
-    "ram_mb": [
-      3072
-    ],
-    "region": [
-      "Taiwan"
     ]
   },
   "source": {

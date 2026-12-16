@@ -169,15 +169,6 @@
     "codes": [
       "4-Series",
       "rtd288o"
-    ],
-    "chipset": [
-      "rtd288o"
-    ],
-    "ram_mb": [
-      2048
-    ],
-    "region": [
-      "US"
     ]
   },
   "source": {

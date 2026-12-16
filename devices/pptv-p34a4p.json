@@ -36,14 +36,7 @@
       ]
     }
   ],
-  "reports": {
-    "ram_mb": [
-      1024
-    ],
-    "region": [
-      "China"
-    ]
-  },
+  "reports": {},
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/pptv-p34a4p/debloat.txt",

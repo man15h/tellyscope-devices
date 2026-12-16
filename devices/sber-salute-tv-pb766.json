@@ -149,17 +149,6 @@
     ],
     "codes": [
       "TPD.MT9216.PB766"
-    ],
-    "chipset": [
-      "mt9256",
-      "mt9216",
-      "mt5867"
-    ],
-    "ram_mb": [
-      1024
-    ],
-    "region": [
-      "Russia"
     ]
   },
   "source": {

@@ -146,12 +146,6 @@
   "reports": {
     "device": [
       "R4"
-    ],
-    "chipset": [
-      "rtd2851m"
-    ],
-    "region": [
-      "India"
     ]
   },
   "source": {

@@ -118,12 +118,6 @@
   "reports": {
     "product": [
       "GTVU64IP"
-    ],
-    "chipset": [
-      "mt5896"
-    ],
-    "region": [
-      "India"
     ]
   },
   "source": {

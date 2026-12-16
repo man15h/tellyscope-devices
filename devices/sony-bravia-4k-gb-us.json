@@ -173,9 +173,6 @@
   "reports": {
     "codes": [
       "BRAVIA_ATV2_UC"
-    ],
-    "chipset": [
-      "mt5891"
     ]
   },
   "source": {

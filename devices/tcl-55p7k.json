@@ -250,12 +250,6 @@
       "TCL 55C655",
       "TCL 55T7B",
       "TCL 43T69C"
-    ],
-    "chipset": [
-      "rtd2875p"
-    ],
-    "ram_mb": [
-      1843
     ]
   },
   "source": {

@@ -128,15 +128,6 @@
       "55OLED903/12",
       "Philips 50PUS7303/12",
       "Philips 49PUS7502/12"
-    ],
-    "chipset": [
-      "mt5891"
-    ],
-    "ram_mb": [
-      1946
-    ],
-    "region": [
-      "Europe"
     ]
   },
   "source": {

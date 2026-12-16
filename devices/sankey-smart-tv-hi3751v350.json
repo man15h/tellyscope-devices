@@ -72,15 +72,7 @@
       ]
     }
   ],
-  "reports": {
-    "chipset": [
-      "hi3751v350",
-      "hi3751v352e_dmo"
-    ],
-    "ram_mb": [
-      1024
-    ]
-  },
+  "reports": {},
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sankey-smart-tv-hi3751v350/debloat.txt",

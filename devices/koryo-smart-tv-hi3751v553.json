@@ -124,12 +124,6 @@
   "reports": {
     "codes": [
       "TP.HV553.PC821B"
-    ],
-    "chipset": [
-      "hi3751v553"
-    ],
-    "ram_mb": [
-      1024
     ]
   },
   "source": {

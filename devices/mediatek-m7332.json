@@ -129,13 +129,6 @@
     ],
     "codes": [
       "firmware"
-    ],
-    "chipset": [
-      "m7332",
-      "m7332_eu"
-    ],
-    "ram_mb": [
-      1843
     ]
   },
   "source": {

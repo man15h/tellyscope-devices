@@ -137,12 +137,6 @@
     ],
     "product": [
       "DVB92KT"
-    ],
-    "chipset": [
-      "mt5867"
-    ],
-    "ram_mb": [
-      1024
     ]
   },
   "source": {

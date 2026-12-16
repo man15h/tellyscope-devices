@@ -95,14 +95,7 @@
       ]
     }
   ],
-  "reports": {
-    "chipset": [
-      "mt9638"
-    ],
-    "region": [
-      "China"
-    ]
-  },
+  "reports": {},
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/skyworth-7t864-h5d/debloat.txt",

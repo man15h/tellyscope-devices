@@ -208,16 +208,6 @@
     ],
     "names": [
       "TCL 55C718"
-    ],
-    "chipset": [
-      "rtd2851",
-      "rt2851"
-    ],
-    "ram_mb": [
-      2048
-    ],
-    "client_type": [
-      "TCL-EU-RT2851-S1"
     ]
   },
   "source": {

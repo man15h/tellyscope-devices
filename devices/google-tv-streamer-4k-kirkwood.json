@@ -76,9 +76,6 @@
     ],
     "device": [
       "kirkwood"
-    ],
-    "ram_mb": [
-      4096
     ]
   },
   "source": {

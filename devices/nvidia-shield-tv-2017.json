@@ -163,9 +163,6 @@
   "reports": {
     "device": [
       "darcy"
-    ],
-    "ram_mb": [
-      3072
     ]
   },
   "source": {

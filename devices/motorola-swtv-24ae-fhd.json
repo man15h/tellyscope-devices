@@ -124,13 +124,6 @@
     "names": [
       "Coocaa",
       "Telefunken SWTV-24AE-FHD"
-    ],
-    "chipset": [
-      "mt5867"
-    ],
-    "ram_mb": [
-      930,
-      1024
     ]
   },
   "source": {

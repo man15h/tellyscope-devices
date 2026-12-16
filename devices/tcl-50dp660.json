@@ -273,13 +273,6 @@
     "names": [
       "L49C2US",
       "TCL L49C2US"
-    ],
-    "chipset": [
-      "mt5658",
-      "mt5891"
-    ],
-    "ram_mb": [
-      2048
     ]
   },
   "source": {

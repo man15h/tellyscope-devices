@@ -65,13 +65,6 @@
     ],
     "product": [
       "MT9676_Sharp"
-    ],
-    "chipset": [
-      "mt9676",
-      "mt9676_sharp"
-    ],
-    "region": [
-      "EU"
     ]
   },
   "source": {

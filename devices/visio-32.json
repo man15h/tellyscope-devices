@@ -89,13 +89,6 @@
   "reports": {
     "codes": [
       "shinagawa"
-    ],
-    "chipset": [
-      "m5621",
-      "mt9638"
-    ],
-    "ram_mb": [
-      1024
     ]
   },
   "source": {

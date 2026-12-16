@@ -90,12 +90,6 @@
   "reports": {
     "product": [
       "AT_SmartScreen"
-    ],
-    "chipset": [
-      "rtk2842p"
-    ],
-    "region": [
-      "Italy"
     ]
   },
   "source": {

@@ -239,15 +239,6 @@
   "reports": {
     "codes": [
       "H713"
-    ],
-    "chipset": [
-      "h713"
-    ],
-    "ram_mb": [
-      1024
-    ],
-    "region": [
-      "India"
     ]
   },
   "source": {

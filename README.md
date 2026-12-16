@@ -105,10 +105,6 @@ otherwise.
 | `product` | `ro.product.name=…`, `product …`, the fingerprint, the build flavor (`<product>-user 10`) | `ro.product.name` |
 | `codes` | bare codes in `tv.json`'s brackets | one of model, device or product, the list doesn't say which |
 | `names` | `"A / B"` in `tv.json`, "second unit …", "also sold as …", `device name "…"` | other retail names the list covers; a size, resolution or "1st gen" is dropped |
-| `chipset` | `MediaTek MT5891`, `platform …`, chip numbers like `mt5867` | lowercase; for `ro.board.platform` |
-| `ram_mb` | "2 GB RAM", "939 MB" | integers, as written ("about" is dropped) |
-| `client_type` | TCL's `persist.tcl.client_type`, like `TCL-EU-MT9221-01` | |
-| `region` | the words after `tv.json`'s bracket, up to "firmware" or "build" | text, for people |
 
 Only the header's first paragraph and `tv.json`'s `tv` line are read, skipping text about another list
 (`examples/<id>` and a bracket after it or around it), which gives that TV's values. The headers are free text, so a

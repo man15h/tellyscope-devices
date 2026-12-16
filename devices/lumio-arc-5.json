@@ -93,11 +93,7 @@
       ]
     }
   ],
-  "reports": {
-    "chipset": [
-      "mt9630"
-    ]
-  },
+  "reports": {},
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/lumio-arc-5/debloat.txt",

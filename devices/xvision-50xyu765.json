@@ -98,17 +98,6 @@
     ],
     "codes": [
       "TP.MT9632.PC752"
-    ],
-    "chipset": [
-      "m7332",
-      "mt9632",
-      "m7332_eu"
-    ],
-    "ram_mb": [
-      1536
-    ],
-    "region": [
-      "Iran"
     ]
   },
   "source": {

@@ -119,17 +119,6 @@
     ],
     "codes": [
       "TP.MT5510.PB781"
-    ],
-    "chipset": [
-      "mt5659",
-      "mt5510",
-      "mt5863"
-    ],
-    "ram_mb": [
-      1024
-    ],
-    "region": [
-      "Colombia"
     ]
   },
   "source": {

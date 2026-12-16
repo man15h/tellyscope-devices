@@ -109,15 +109,6 @@
   "reports": {
     "device": [
       "shinjuku"
-    ],
-    "chipset": [
-      "m5621"
-    ],
-    "ram_mb": [
-      922
-    ],
-    "region": [
-      "Argentina"
     ]
   },
   "source": {

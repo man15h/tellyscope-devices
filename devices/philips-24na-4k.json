@@ -158,13 +158,6 @@
     ],
     "product": [
       "SW10_Philips"
-    ],
-    "chipset": [
-      "mt9676",
-      "mt5896"
-    ],
-    "region": [
-      "US"
     ]
   },
   "source": {

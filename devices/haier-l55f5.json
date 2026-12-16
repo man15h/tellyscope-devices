@@ -130,9 +130,6 @@
   "reports": {
     "codes": [
       "LRM9633_ALI7H_A"
-    ],
-    "chipset": [
-      "mt9633"
     ]
   },
   "source": {

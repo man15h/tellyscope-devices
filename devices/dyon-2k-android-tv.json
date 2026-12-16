@@ -96,15 +96,6 @@
   "reports": {
     "device": [
       "komagome"
-    ],
-    "chipset": [
-      "m5621"
-    ],
-    "ram_mb": [
-      922
-    ],
-    "region": [
-      "Germany"
     ]
   },
   "source": {

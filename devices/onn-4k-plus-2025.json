@@ -101,15 +101,6 @@
     ],
     "device": [
       "coffey"
-    ],
-    "chipset": [
-      "s905x5m"
-    ],
-    "ram_mb": [
-      2048
-    ],
-    "region": [
-      "US"
     ]
   },
   "source": {

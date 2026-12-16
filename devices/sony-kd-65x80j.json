@@ -207,16 +207,6 @@
     ],
     "codes": [
       "BRAVIA_VH2"
-    ],
-    "chipset": [
-      "mt5895",
-      "bravia_vh2"
-    ],
-    "ram_mb": [
-      3072
-    ],
-    "region": [
-      "India"
     ]
   },
   "source": {

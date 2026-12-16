@@ -153,15 +153,6 @@
     ],
     "names": [
       "FFalcon China"
-    ],
-    "chipset": [
-      "mt9655",
-      "tcl9655_cn",
-      "mt9655_4k_cn",
-      "tcl9655_cn_an64"
-    ],
-    "ram_mb": [
-      3789
     ]
   },
   "source": {

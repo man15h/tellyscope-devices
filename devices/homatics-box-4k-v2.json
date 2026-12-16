@@ -178,12 +178,6 @@
     ],
     "device": [
       "HPH"
-    ],
-    "chipset": [
-      "s905x5m"
-    ],
-    "ram_mb": [
-      4096
     ]
   },
   "source": {

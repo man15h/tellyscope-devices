@@ -85,17 +85,7 @@
       ]
     }
   ],
-  "reports": {
-    "chipset": [
-      "m5621"
-    ],
-    "ram_mb": [
-      922
-    ],
-    "region": [
-      "Uzbekistan"
-    ]
-  },
+  "reports": {},
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/artel-43d1200b/debloat.txt",

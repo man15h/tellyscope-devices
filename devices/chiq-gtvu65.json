@@ -96,13 +96,6 @@
     ],
     "names": [
       "CHiQ L32FM10V"
-    ],
-    "chipset": [
-      "mt5867"
-    ],
-    "ram_mb": [
-      930,
-      1024
     ]
   },
   "source": {

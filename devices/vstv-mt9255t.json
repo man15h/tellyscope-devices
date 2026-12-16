@@ -218,13 +218,6 @@
     ],
     "product": [
       "mt5862"
-    ],
-    "chipset": [
-      "mt5862",
-      "mt9255t"
-    ],
-    "ram_mb": [
-      1024
     ]
   },
   "source": {

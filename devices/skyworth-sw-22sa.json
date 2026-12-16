@@ -154,9 +154,6 @@
   "reports": {
     "device": [
       "SW6H"
-    ],
-    "ram_mb": [
-      1946
     ]
   },
   "source": {
