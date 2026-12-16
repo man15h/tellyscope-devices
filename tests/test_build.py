@@ -95,6 +95,11 @@ class ParseList(unittest.TestCase):
         self.assertEqual([g["title"] for g in d["groups"]], ["Junk"])
         self.assertEqual([p["pkg"] for g in d["groups"] for p in g["packages"]], ["com.c.d"])
 
+    def test_an_uncommented_package_after_prose_stays_a_list_entry(self):
+        d = build.parse_list("# Acme P1 (model P1)\n# Disable these:\ncom.a.b\ncom.a.c\n")
+        self.assertEqual([p["pkg"] for g in d["groups"] for p in g["packages"]], ["com.a.b", "com.a.c"])
+        self.assertEqual(d["name"], "")
+
     def test_shell_metacharacters_are_not_package_names(self):
         d = build.parse_list("# T\n\n# Bad\ncom.a.b;reboot\n$(reboot)\ncom.ok.one\n")
         self.assertEqual([p["pkg"] for g in d["groups"] for p in g["packages"]], ["com.ok.one"])
@@ -355,6 +360,33 @@ class Lists(unittest.TestCase):
         big = build.PNG + b"\x00\x00\x00\x0dIHDR" + (1000).to_bytes(4, "big") + (40).to_bytes(4, "big")
         (self.root / "logos" / "netflix.png").write_bytes(big)
         self.assertIn("1000x40 is over 288x120", "\n".join(build.check_lists()))
+
+
+
+class CheckDevicesTest(unittest.TestCase):
+    """devices/: the app drops a list without a name, so check has to catch it first."""
+
+    def test_an_empty_name_fails_check(self):
+        import contextlib
+        import io
+        import json
+        import shutil
+        import tempfile
+        root = Path(tempfile.mkdtemp())
+        self.addCleanup(shutil.rmtree, root)
+        for d in ("devices", "match", "lists", "logos"):
+            shutil.copytree(build.ROOT / d, root / d)
+        shutil.copy(build.ROOT / "index.json", root / "index.json")
+        real, build.ROOT = build.ROOT, root
+        self.addCleanup(setattr, build, "ROOT", real)
+        path = root / "devices" / "acer-ar3-r3.json"
+        device = json.loads(path.read_text(encoding="utf-8"))
+        device["name"] = ""
+        path.write_text(build.dump(device), encoding="utf-8")
+        err = io.StringIO()
+        with contextlib.redirect_stderr(err):
+            self.assertEqual(build.check(), 1)
+        self.assertIn("devices/acer-ar3-r3.json: 'name' must be a non-empty string", err.getvalue())
 
 
 if __name__ == "__main__":
