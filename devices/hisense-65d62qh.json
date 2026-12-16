@@ -184,12 +184,6 @@
     ],
     "device": [
       "MT9653"
-    ],
-    "chipset": [
-      "mt9653"
-    ],
-    "region": [
-      "China"
     ]
   },
   "source": {

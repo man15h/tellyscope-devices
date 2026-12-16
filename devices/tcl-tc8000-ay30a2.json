@@ -132,9 +132,6 @@
   "reports": {
     "codes": [
       "TC8000"
-    ],
-    "ram_mb": [
-      3891
     ]
   },
   "source": {

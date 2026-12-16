@@ -97,9 +97,6 @@
   "reports": {
     "device": [
       "maverick"
-    ],
-    "ram_mb": [
-      1024
     ]
   },
   "source": {

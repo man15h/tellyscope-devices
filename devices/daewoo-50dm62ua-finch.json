@@ -129,9 +129,6 @@
   "reports": {
     "device": [
       "finch"
-    ],
-    "chipset": [
-      "m7332"
     ]
   },
   "source": {

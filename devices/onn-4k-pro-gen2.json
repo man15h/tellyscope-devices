@@ -105,12 +105,6 @@
   "reports": {
     "device": [
       "jarvis2"
-    ],
-    "chipset": [
-      "s905x5m"
-    ],
-    "region": [
-      "US"
     ]
   },
   "source": {

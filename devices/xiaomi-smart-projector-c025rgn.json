@@ -110,10 +110,6 @@
     "codes": [
       "tianshan",
       "T32"
-    ],
-    "chipset": [
-      "t32",
-      "mt9630"
     ]
   },
   "source": {

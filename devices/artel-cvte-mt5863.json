@@ -72,16 +72,6 @@
     ],
     "codes": [
       "TP.MT5510S.PB782"
-    ],
-    "chipset": [
-      "mt5863",
-      "mt5510s"
-    ],
-    "ram_mb": [
-      800
-    ],
-    "region": [
-      "Uzbekistan"
     ]
   },
   "source": {

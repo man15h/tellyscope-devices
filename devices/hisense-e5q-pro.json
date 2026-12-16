@@ -112,12 +112,6 @@
   "reports": {
     "model": [
       "VIDAA_TV"
-    ],
-    "chipset": [
-      "mt9653"
-    ],
-    "region": [
-      "China"
     ]
   },
   "source": {

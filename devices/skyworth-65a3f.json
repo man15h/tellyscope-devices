@@ -48,12 +48,6 @@
   "reports": {
     "codes": [
       "7T641_A3F"
-    ],
-    "chipset": [
-      "mt9633"
-    ],
-    "region": [
-      "China"
     ]
   },
   "source": {

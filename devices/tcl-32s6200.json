@@ -128,16 +128,6 @@
     ],
     "codes": [
       "S65A"
-    ],
-    "chipset": [
-      "mt9221",
-      "mt5867"
-    ],
-    "client_type": [
-      "TCL-EU-MT9221-01"
-    ],
-    "region": [
-      "France"
     ]
   },
   "source": {

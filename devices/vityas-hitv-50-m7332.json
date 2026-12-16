@@ -114,10 +114,6 @@
   "reports": {
     "product": [
       "m7332_vityas"
-    ],
-    "chipset": [
-      "m7332",
-      "m7332_vityas"
     ]
   },
   "source": {

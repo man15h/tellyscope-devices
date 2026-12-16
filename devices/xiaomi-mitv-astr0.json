@@ -136,12 +136,6 @@
     "codes": [
       "MiTV-ASTR0",
       "blueplanet"
-    ],
-    "chipset": [
-      "amlt963d4"
-    ],
-    "ram_mb": [
-      3072
     ]
   },
   "source": {

@@ -95,12 +95,6 @@
     ],
     "product": [
       "DVB64"
-    ],
-    "chipset": [
-      "mt5896"
-    ],
-    "ram_mb": [
-      1843
     ]
   },
   "source": {

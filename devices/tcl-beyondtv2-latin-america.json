@@ -158,16 +158,6 @@
     ],
     "product": [
       "BeyondTV2"
-    ],
-    "chipset": [
-      "rtd2851",
-      "rtd285o"
-    ],
-    "ram_mb": [
-      2048
-    ],
-    "client_type": [
-      "TCL-LA-RT2851-S1"
     ]
   },
   "source": {

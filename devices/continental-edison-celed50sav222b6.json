@@ -86,15 +86,6 @@
   "reports": {
     "device": [
       "guandu"
-    ],
-    "chipset": [
-      "m7632"
-    ],
-    "ram_mb": [
-      1843
-    ],
-    "region": [
-      "France"
     ]
   },
   "source": {

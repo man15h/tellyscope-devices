@@ -101,12 +101,6 @@
   "reports": {
     "product": [
       "rk3328"
-    ],
-    "chipset": [
-      "rk3328"
-    ],
-    "ram_mb": [
-      4096
     ]
   },
   "source": {

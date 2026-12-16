@@ -127,12 +127,6 @@
       "BeyondTV4",
       "R51MT08",
       "V8-R51MT08-LF1V095"
-    ],
-    "chipset": [
-      "rtd2851"
-    ],
-    "ram_mb": [
-      2048
     ]
   },
   "source": {

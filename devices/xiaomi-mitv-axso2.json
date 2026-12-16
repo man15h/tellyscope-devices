@@ -153,9 +153,6 @@
   "reports": {
     "device": [
       "dangalUHD"
-    ],
-    "ram_mb": [
-      2048
     ]
   },
   "source": {

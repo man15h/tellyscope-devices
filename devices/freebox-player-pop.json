@@ -171,9 +171,6 @@
   "reports": {
     "device": [
       "fbx8am"
-    ],
-    "ram_mb": [
-      2048
     ]
   },
   "source": {

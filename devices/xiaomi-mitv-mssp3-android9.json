@@ -111,9 +111,6 @@
   "reports": {
     "device": [
       "machuca"
-    ],
-    "ram_mb": [
-      1843
     ]
   },
   "source": {

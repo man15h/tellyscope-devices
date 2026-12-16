@@ -137,15 +137,6 @@
       "rtd285o",
       "AR04",
       "V8-R851T02-LF1V674"
-    ],
-    "chipset": [
-      "rt2851"
-    ],
-    "ram_mb": [
-      2048
-    ],
-    "client_type": [
-      "TCL-AP-RT2851-S1"
     ]
   },
   "source": {

@@ -180,15 +180,6 @@
     ],
     "codes": [
       "BRAVIA_ATV3_4K"
-    ],
-    "chipset": [
-      "mt5891"
-    ],
-    "ram_mb": [
-      2048
-    ],
-    "region": [
-      "US/Canada"
     ]
   },
   "source": {

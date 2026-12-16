@@ -97,12 +97,6 @@
   "reports": {
     "model": [
       "QS01"
-    ],
-    "chipset": [
-      "s905y2"
-    ],
-    "ram_mb": [
-      2048
     ]
   },
   "source": {

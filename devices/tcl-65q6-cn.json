@@ -142,12 +142,6 @@
     "codes": [
       "sugarcane",
       "MS848"
-    ],
-    "chipset": [
-      "ms848"
-    ],
-    "ram_mb": [
-      2048
     ]
   },
   "source": {

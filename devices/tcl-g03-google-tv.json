@@ -272,13 +272,6 @@
       "V8-R51MT08-LF1V053)",
       "50C641)",
       "65S45G)"
-    ],
-    "chipset": [
-      "r51mt05",
-      "rtd288o"
-    ],
-    "client_type": [
-      "TCL-ME-RTD51M-S1"
     ]
   },
   "source": {

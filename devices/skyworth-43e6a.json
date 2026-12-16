@@ -194,12 +194,6 @@
   "reports": {
     "codes": [
       "open_fhd"
-    ],
-    "chipset": [
-      "mt5886"
-    ],
-    "ram_mb": [
-      1024
     ]
   },
   "source": {

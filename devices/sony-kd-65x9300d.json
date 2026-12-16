@@ -150,12 +150,6 @@
   "reports": {
     "codes": [
       "SVP-DTV15"
-    ],
-    "ram_mb": [
-      1536
-    ],
-    "region": [
-      "Asia-Pacific"
     ]
   },
   "source": {

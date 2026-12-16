@@ -153,15 +153,6 @@
     "codes": [
       "XR-55A80K",
       "XR-77A80K"
-    ],
-    "chipset": [
-      "mt5895"
-    ],
-    "ram_mb": [
-      3072
-    ],
-    "region": [
-      "EU"
     ]
   },
   "source": {

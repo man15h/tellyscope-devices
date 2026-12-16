@@ -43,12 +43,6 @@
   "reports": {
     "device": [
       "AMLOGICT963"
-    ],
-    "chipset": [
-      "mt9653"
-    ],
-    "region": [
-      "China"
     ]
   },
   "source": {

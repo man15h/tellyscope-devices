@@ -92,15 +92,6 @@
     ],
     "device": [
       "dahu"
-    ],
-    "chipset": [
-      "rtd2851f"
-    ],
-    "ram_mb": [
-      1843
-    ],
-    "region": [
-      "US"
     ]
   },
   "source": {

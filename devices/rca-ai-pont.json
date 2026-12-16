@@ -192,13 +192,6 @@
     "names": [
       "AIWA AW32B4SMG",
       "ERGO DVB92YC"
-    ],
-    "chipset": [
-      "mt5867"
-    ],
-    "ram_mb": [
-      935,
-      1024
     ]
   },
   "source": {

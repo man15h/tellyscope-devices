@@ -63,14 +63,6 @@
     ],
     "codes": [
       "mac6p"
-    ],
-    "chipset": [
-      "rtd2851p",
-      "rtd285o",
-      "rtk2851p"
-    ],
-    "ram_mb": [
-      1536
     ]
   },
   "source": {

@@ -111,10 +111,6 @@
   "reports": {
     "device": [
       "sepolia"
-    ],
-    "ram_mb": [
-      1843,
-      1884
     ]
   },
   "source": {

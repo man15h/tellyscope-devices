@@ -76,9 +76,6 @@
   "reports": {
     "device": [
       "amelie"
-    ],
-    "chipset": [
-      "m5621"
     ]
   },
   "source": {

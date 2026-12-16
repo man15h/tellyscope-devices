@@ -202,17 +202,6 @@
     ],
     "codes": [
       "V8-R851T02-LF1V363"
-    ],
-    "chipset": [
-      "rtd2851",
-      "rt2851",
-      "rtd285o"
-    ],
-    "ram_mb": [
-      2048
-    ],
-    "client_type": [
-      "TCL-EU-RT2851-S1"
     ]
   },
   "source": {

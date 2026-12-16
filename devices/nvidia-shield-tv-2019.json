@@ -247,9 +247,6 @@
     ],
     "device": [
       "sif"
-    ],
-    "ram_mb": [
-      2048
     ]
   },
   "source": {

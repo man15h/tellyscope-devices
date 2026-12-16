@@ -58,12 +58,6 @@
   "reports": {
     "codes": [
       "TP.MT9256.PB721"
-    ],
-    "chipset": [
-      "mt9256"
-    ],
-    "region": [
-      "Russia"
     ]
   },
   "source": {

@@ -152,16 +152,6 @@
     "product": [
       "ACER_FFM",
       "KALLEY_FFM"
-    ],
-    "chipset": [
-      "rtd2875p",
-      "rtd6748"
-    ],
-    "ram_mb": [
-      2048
-    ],
-    "region": [
-      "Latin America"
     ]
   },
   "source": {

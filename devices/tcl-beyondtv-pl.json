@@ -155,12 +155,6 @@
     ],
     "codes": [
       "AP03"
-    ],
-    "chipset": [
-      "rtd2851"
-    ],
-    "ram_mb": [
-      2048
     ]
   },
   "source": {

@@ -124,12 +124,6 @@
   "reports": {
     "codes": [
       "SVP-DTV15"
-    ],
-    "chipset": [
-      "mt5890"
-    ],
-    "region": [
-      "Japan"
     ]
   },
   "source": {

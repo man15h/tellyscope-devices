@@ -92,16 +92,6 @@
   "reports": {
     "codes": [
       "TP.T950D4T.PB751"
-    ],
-    "chipset": [
-      "t950d4",
-      "t950d4t"
-    ],
-    "ram_mb": [
-      1024
-    ],
-    "region": [
-      "Europe"
     ]
   },
   "source": {

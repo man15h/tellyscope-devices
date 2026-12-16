@@ -117,13 +117,6 @@
     ],
     "product": [
       "tcl_mt5879_cn_db"
-    ],
-    "chipset": [
-      "mt9952",
-      "mt5879"
-    ],
-    "ram_mb": [
-      3584
     ]
   },
   "source": {

@@ -89,12 +89,6 @@
     "codes": [
       "L100MB-SP",
       "MiTV-MFFU0"
-    ],
-    "chipset": [
-      "mt5877"
-    ],
-    "ram_mb": [
-      4096
     ]
   },
   "source": {

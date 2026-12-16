@@ -137,14 +137,7 @@
       ]
     }
   ],
-  "reports": {
-    "chipset": [
-      "m7332"
-    ],
-    "ram_mb": [
-      1434
-    ]
-  },
+  "reports": {},
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/candy-android-tv-dvb/debloat.txt",

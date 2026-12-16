@@ -74,12 +74,6 @@
   "reports": {
     "device": [
       "tabata"
-    ],
-    "chipset": [
-      "m5621"
-    ],
-    "region": [
-      "UK"
     ]
   },
   "source": {

@@ -163,15 +163,6 @@
       "70PUS8545",
       "58PUS8505",
       "65OLED894"
-    ],
-    "chipset": [
-      "mt5887"
-    ],
-    "ram_mb": [
-      2048
-    ],
-    "region": [
-      "Europe"
     ]
   },
   "source": {

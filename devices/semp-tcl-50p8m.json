@@ -299,15 +299,6 @@
     ],
     "codes": [
       "R851T02"
-    ],
-    "chipset": [
-      "rtd2851"
-    ],
-    "ram_mb": [
-      2048
-    ],
-    "client_type": [
-      "TCL-LA-RT2851-S1"
     ]
   },
   "source": {

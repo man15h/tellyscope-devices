@@ -181,13 +181,6 @@
     ],
     "product": [
       "C06_2K_GB"
-    ],
-    "chipset": [
-      "mt9221",
-      "mt5867"
-    ],
-    "ram_mb": [
-      1024
     ]
   },
   "source": {

@@ -127,15 +127,13 @@ class Reports(unittest.TestCase):
         r = build.reports(LIST, None)
         self.assertEqual((r["model"], r["device"]), (["AV55"], ["acmeone"]))
 
-    def test_fingerprint_flavor_and_client_type(self):
+    def test_fingerprint_flavor(self):
         r = build.reports("# TCL L40S66E (device C06, TCL client type TCL-LA-MT9221-01, 1 GB RAM),\n"
                           "# fingerprint TCL/C06_2K_GB/C06:11/AR2101/AR14:user/release-keys, MediaTek mt9221\n"
                           "# firmware BRAVIA_VH2_PA-user 10 QTG3.200305.006", None)
         self.assertEqual(r["device"], ["C06"])
         self.assertEqual(r["product"], ["BRAVIA_VH2_PA", "C06_2K_GB"])
-        self.assertEqual(r["client_type"], ["TCL-LA-MT9221-01"])
-        self.assertEqual(r["chipset"], ["mt9221"])
-        self.assertEqual(r["ram_mb"], [1024])
+        self.assertNotIn("codes", r)
 
     def test_quoted_and_getprop_models(self):
         r = build.reports('# Philips 55OLED708/12, Poland\n# ro.product.model=Philips Google TV TA1  ro.product.device=PH1M_WW_9972\n'
@@ -149,12 +147,10 @@ class Reports(unittest.TestCase):
         self.assertNotIn("model", r)
         self.assertNotIn("product", r)
 
-    def test_tv_json_bracket_and_region(self):
+    def test_tv_json_bracket(self):
         r = build.reports("", {"tv": "Sony BRAVIA KD-55XF8096 (2018, \"BRAVIA 4K GB ATV3\", BRAVIA_ATV3_4K_EU, MediaTek MT5891), Spain; second unit KD-43XF8096, Ukraine"})
         self.assertEqual(r["model"], ["BRAVIA 4K GB ATV3"])
         self.assertEqual(r["codes"], ["BRAVIA_ATV3_4K_EU"])
-        self.assertEqual(r["chipset"], ["mt5891"])
-        self.assertEqual(r["region"], ["Spain"])
         self.assertEqual(r["names"], ["KD-43XF8096"])
 
     def test_prose_words_after_a_label(self):
@@ -187,7 +183,6 @@ class Reports(unittest.TestCase):
         self.assertNotIn("model", build.reports("# Tesla Q55E655GUS, MediaTek mt5896 (SoC model MT9676).", None))
         r = build.reports("", {"tv": 'TCL / FFalcon China (tcl9655_cn, MediaTek MT9655 "merak", UTT2.250416.001 AU01)'})
         self.assertNotIn("model", r)
-        self.assertIn("mt9655", r["chipset"])
 
     def test_year_before_model_and_second_tested_model(self):
         r = build.reports("# Philips 55PUS7503/12 (TP Vision TPM171E, device PH7M_EU_5596), Europe, 2018 model "
@@ -196,16 +191,6 @@ class Reports(unittest.TestCase):
         self.assertIn("Philips 50PUS7303/12", r["names"])
         self.assertEqual(build.reports('# TCL Smart TV Pro, Android 12 Model "Smart TV Pro", device G08', None)["model"],
                          ["Smart TV Pro"])
-
-    def test_region_stops_at_firmware_and_build(self):
-        for tv, region in (("Sony KD-55X8509C (BRAVIA_ATV2), EU firmware", ["EU"]),
-                           ("TCL 50S434 (BeyondTV), US AR02 build", ["US"]),
-                           ("Xiaomi MiTV-MSSP1 (MiTV-MSSP1), firmware PI.5925", None),
-                           ("JVC LT-39VAH3055 (tokyo), build RTOC.250820.001", None),
-                           ("Xiaomi MiTV-AXSO2 (MiTV-AXSO2), Android 11", None),
-                           ("Xiaomi Mi Box S (MIBOX4, oneday), streaming box", None),
-                           ("Philips 55OLED707 (PH1M), UK, Poland, Germany", None)):
-            self.assertEqual(build.reports("", {"tv": tv}).get("region"), region, tv)
 
     def test_names_are_retail_names(self):
         for tv, names in (('Hotack Smart2K (pjt), also sold as "Whale TV 95C8"', None),
@@ -267,8 +252,7 @@ class RealLists(unittest.TestCase):
                 self.assertLessEqual(set(d["reports"]), set(build.REPORT_KEYS))
                 for key, values in d["reports"].items():
                     self.assertTrue(values)
-                    kind = int if key == "ram_mb" else str
-                    self.assertTrue(all(isinstance(v, kind) and str(v).strip() for v in values), key)
+                    self.assertTrue(all(isinstance(v, str) and v.strip() for v in values), key)
 
 
 class Lists(unittest.TestCase):

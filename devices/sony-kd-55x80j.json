@@ -205,13 +205,6 @@
     ],
     "codes": [
       "BRAVIA_VH2"
-    ],
-    "chipset": [
-      "mt5895",
-      "bravia_vh2"
-    ],
-    "region": [
-      "China"
     ]
   },
   "source": {

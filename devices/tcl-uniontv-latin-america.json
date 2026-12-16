@@ -221,19 +221,6 @@
       "32S5209K",
       "32S615",
       "(TCL-EU-RT2841-S1"
-    ],
-    "chipset": [
-      "rt2841",
-      "rtd284x"
-    ],
-    "ram_mb": [
-      1434
-    ],
-    "client_type": [
-      "TCL-LA-RT41KB-S1",
-      "TCL-CA-RT41KA-S1",
-      "TCL-EU-RT2841-S1",
-      "SEM-LA-RT41KB-S1"
     ]
   },
   "source": {

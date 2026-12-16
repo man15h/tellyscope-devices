@@ -146,15 +146,6 @@
     ],
     "product": [
       "SW10_NA_NF"
-    ],
-    "chipset": [
-      "mt5896"
-    ],
-    "ram_mb": [
-      1024
-    ],
-    "region": [
-      "South Africa/Global"
     ]
   },
   "source": {

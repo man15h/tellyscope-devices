@@ -236,14 +236,6 @@
     ],
     "names": [
       "Nordics"
-    ],
-    "chipset": [
-      "rtd2875p",
-      "g10",
-      "rtd6748"
-    ],
-    "client_type": [
-      "TCL-EU-RTD75P-S1"
     ]
   },
   "source": {

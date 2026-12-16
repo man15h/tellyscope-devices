@@ -219,13 +219,6 @@
     "names": [
       "TCL 50C7K",
       "TCL C6K"
-    ],
-    "chipset": [
-      "tcl9618",
-      "mt5896"
-    ],
-    "ram_mb": [
-      2458
     ]
   },
   "source": {

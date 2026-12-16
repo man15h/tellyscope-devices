@@ -94,13 +94,6 @@
     "codes": [
       "be30a3",
       "txhd2"
-    ],
-    "chipset": [
-      "txhd2",
-      "t950s"
-    ],
-    "ram_mb": [
-      1024
     ]
   },
   "source": {

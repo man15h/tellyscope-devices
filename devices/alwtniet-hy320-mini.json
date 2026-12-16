@@ -79,9 +79,6 @@
     ],
     "device": [
       "adt3"
-    ],
-    "ram_mb": [
-      1024
     ]
   },
   "source": {
