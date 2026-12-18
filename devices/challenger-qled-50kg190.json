@@ -1,0 +1,90 @@
+{
+  "schema": 1,
+  "id": "challenger-qled-50kg190",
+  "name": "Challenger QLED 50KG190 BT T2",
+  "tested": {
+    "os": "Android 14",
+    "sdk": 34,
+    "build": "UKN6.260116.009"
+  },
+  "launcher": "com.google.android.apps.tv.launcherx",
+  "keep": [],
+  "groups": [
+    {
+      "title": "ACR: automatic content recognition of what is on screen",
+      "packages": [
+        {
+          "pkg": "tv.anoki.acr.anokiacroptin",
+          "note": "Anoki ACR, opt-in row in the Google TV settings"
+        }
+      ]
+    },
+    {
+      "title": "Google feedback telemetry",
+      "packages": [
+        {
+          "pkg": "com.google.android.feedback",
+          "note": "crash and feedback reporter"
+        }
+      ]
+    },
+    {
+      "title": "OEM factory and production-line tools; disabled, never started",
+      "packages": [
+        {
+          "pkg": "com.ktc.serialport",
+          "note": "KTC serial-port helper for the factory menu"
+        },
+        {
+          "pkg": "com.ktc.tv.factory",
+          "note": "KTC factory app"
+        },
+        {
+          "pkg": "ktc.factorymenu.ui",
+          "note": "KTC factory menu"
+        },
+        {
+          "pkg": "mediatek.factorymenu.ui",
+          "note": "MediaTek factory menu"
+        }
+      ]
+    },
+    {
+      "title": "Store demo and the on-screen manual",
+      "packages": [
+        {
+          "pkg": "com.mediatek.tv.retaildemo",
+          "note": "retail demo loop"
+        },
+        {
+          "pkg": "com.electronic.manual",
+          "note": "on-screen user manual"
+        }
+      ]
+    },
+    {
+      "title": "Setup wizard: on Google TV it answers HOME ahead of the launcher (read the header note on its Wi-Fi first)",
+      "packages": [
+        {
+          "pkg": "com.google.android.tungsten.setupwraith"
+        }
+      ]
+    }
+  ],
+  "reports": {
+    "model": [
+      "4K SMART TV"
+    ],
+    "device": [
+      "elliniko"
+    ],
+    "product": [
+      "KTC_CHALLENGER_4K_COL_24GV1"
+    ]
+  },
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/challenger-qled-50kg190/debloat.txt",
+    "commit": "2dddc26058c59f5b308a4064d20b17be1346b105"
+  }
+}

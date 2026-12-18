@@ -1,0 +1,100 @@
+{
+  "schema": 1,
+  "id": "t-mobile-hy44g",
+  "name": "T-Mobile TV Box HY44G",
+  "tested": {
+    "os": "Android TV 12",
+    "sdk": 31,
+    "build": "STTC.230104.002.C3.4.4_20250729"
+  },
+  "launcher": null,
+  "keep": [],
+  "groups": [
+    {
+      "title": "--- Google extras not used on this box ---",
+      "packages": [
+        {
+          "pkg": "com.google.android.partnersetup"
+        },
+        {
+          "pkg": "com.google.android.onetimeinitializer"
+        },
+        {
+          "pkg": "com.android.statementservice"
+        },
+        {
+          "pkg": "com.android.dreams.basic"
+        },
+        {
+          "pkg": "com.android.wallpaperbackup"
+        },
+        {
+          "pkg": "com.android.managedprovisioning"
+        },
+        {
+          "pkg": "com.android.hotspot2.osulogin"
+        },
+        {
+          "pkg": "com.google.android.syncadapters.calendar"
+        },
+        {
+          "pkg": "com.google.android.tvrecommendations"
+        }
+      ]
+    },
+    {
+      "title": "--- Skyworth / T-Mobile operator layer ---",
+      "packages": [
+        {
+          "pkg": "android.autoinstalls.config.dt.cz.sk.hy44g"
+        },
+        {
+          "pkg": "com.sdt.customization"
+        }
+      ]
+    },
+    {
+      "title": "Owner choices, left commented out: uncomment what you do not use.",
+      "packages": [
+        {
+          "pkg": "com.google.android.katniss",
+          "note": "Google Assistant voice search",
+          "optional": true
+        },
+        {
+          "pkg": "com.canalplus.canalplus",
+          "note": "Canal+",
+          "optional": true
+        },
+        {
+          "pkg": "com.disney.disneyplus",
+          "note": "Disney+",
+          "optional": true
+        },
+        {
+          "pkg": "com.wbd.stream",
+          "note": "Max / HBO Max",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.youtube.tvmusic",
+          "note": "YouTube Music",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "reports": {
+    "device": [
+      "HY44G"
+    ],
+    "codes": [
+      "HY4403-DT-CZ-SK"
+    ]
+  },
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/t-mobile-hy44g/debloat.txt",
+    "commit": "2dddc26058c59f5b308a4064d20b17be1346b105"
+  }
+}

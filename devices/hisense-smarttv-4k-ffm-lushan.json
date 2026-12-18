@@ -4,7 +4,7 @@
   "name": "Hisense SmartTV 4K FFM",
   "tested": {
     "os": "Google TV 12",
-    "sdk": null,
+    "sdk": 31,
     "build": null
   },
   "launcher": "com.google.android.apps.tv.launcherx",
@@ -186,7 +186,8 @@
     ],
     "codes": [
       "65QD5N",
-      "43A7N"
+      "43A7N",
+      "50A7N"
     ],
     "names": [
       "Hisense 65QD5N",
@@ -196,6 +197,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/hisense-smarttv-4k-ffm-lushan/debloat.txt",
-    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
+    "commit": "2dddc26058c59f5b308a4064d20b17be1346b105"
   }
 }

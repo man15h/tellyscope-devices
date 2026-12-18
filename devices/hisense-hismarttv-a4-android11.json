@@ -11,6 +11,21 @@
   "keep": [],
   "groups": [
     {
+      "title": "Fourth A4 unit (checked 2026-12-10): Android TV 11, RTT2.221108.001,",
+      "packages": [
+        {
+          "pkg": "com.google.android.katniss",
+          "note": "Google Assistant and voice search",
+          "optional": true
+        },
+        {
+          "pkg": "com.hisense.tv.protector",
+          "note": "Device Assistant cleaner",
+          "optional": true
+        }
+      ]
+    },
+    {
       "title": "Group 1: telemetry, ACR and tracking",
       "packages": [
         {
@@ -102,6 +117,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/hisense-hismarttv-a4-android11/debloat.txt",
-    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
+    "commit": "2dddc26058c59f5b308a4064d20b17be1346b105"
   }
 }

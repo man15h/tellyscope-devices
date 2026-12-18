@@ -344,6 +344,16 @@
           "optional": true
         }
       ]
+    },
+    {
+      "title": "---------------------------------------------------------------------------------------------------------------",
+      "packages": [
+        {
+          "pkg": "com.tpv.moments",
+          "note": "Philips Moments: phone photos to the TV by QR code or PIN",
+          "optional": true
+        }
+      ]
     }
   ],
   "reports": {
@@ -357,6 +367,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/philips-google-tv-ta1/debloat.txt",
-    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
+    "commit": "2dddc26058c59f5b308a4064d20b17be1346b105"
   }
 }
