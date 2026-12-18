@@ -288,6 +288,41 @@
           "optional": true
         }
       ]
+    },
+    {
+      "title": "KD-55XH9505 (EU) only, disabled and restart-checked there. Uncomment to use them.",
+      "packages": [
+        {
+          "pkg": "com.sony.dtv.systemupdate",
+          "note": "firmware update checks; better left on (the set stays on its S63 build",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.oadservice",
+          "note": "with these off). com.sony.dtv.update was kept",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.smarthelp",
+          "note": "on-screen Help",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.recapp",
+          "note": "recorded-title list: REC LIST then has no app to open and the TV app",
+          "optional": true
+        },
+        {
+          "pkg": "com.vewd.core.integration.dia",
+          "note": "\"Internet Browser\" tile; com.vewd.core.service stays on",
+          "optional": true
+        },
+        {
+          "pkg": "com.youview.poa",
+          "note": "Freeview Play; also takes the remote's Guide and TV keys (README.md).",
+          "optional": true
+        }
+      ]
     }
   ],
   "reports": {
@@ -305,12 +340,13 @@
       "XBR-55A8H",
       "KD-43XH8196",
       "KD-65XH8096",
-      "KJ-48A9S"
+      "KJ-48A9S",
+      "KD-55XH9505"
     ]
   },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-bravia-4k-ur3/debloat.txt",
-    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
+    "commit": "2dddc26058c59f5b308a4064d20b17be1346b105"
   }
 }

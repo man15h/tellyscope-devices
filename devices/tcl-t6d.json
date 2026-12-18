@@ -1,0 +1,49 @@
+{
+  "schema": 1,
+  "id": "tcl-t6d",
+  "name": "TCL T6D",
+  "tested": {
+    "os": "Android 14",
+    "sdk": 34,
+    "build": null
+  },
+  "launcher": null,
+  "keep": [],
+  "groups": [
+    {
+      "title": "TCL diagnostics",
+      "packages": [
+        {
+          "pkg": "com.tcl.logkit",
+          "note": "diagnostic log capture/upload"
+        }
+      ]
+    },
+    {
+      "title": "TCL retail demo",
+      "packages": [
+        {
+          "pkg": "com.tcl.exhibit",
+          "note": "store exhibit/demo mode"
+        },
+        {
+          "pkg": "com.tcl.esticker",
+          "note": "retail e-sticker"
+        }
+      ]
+    }
+  ],
+  "reports": {
+    "product": [
+      "G14"
+    ],
+    "codes": [
+      "G14_4K_GB"
+    ]
+  },
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/tcl-t6d/debloat.txt",
+    "commit": "2dddc26058c59f5b308a4064d20b17be1346b105"
+  }
+}

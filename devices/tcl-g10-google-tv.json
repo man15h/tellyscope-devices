@@ -350,14 +350,16 @@
       "55C6KS",
       "55C61KS",
       "55C69B",
+      "50C69B",
       "55QM5K",
       "S551G",
-      "AU02"
+      "AU02",
+      "C655"
     ]
   },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-g10-google-tv/debloat.txt",
-    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
+    "commit": "2dddc26058c59f5b308a4064d20b17be1346b105"
   }
 }
