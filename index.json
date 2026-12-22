@@ -2,7 +2,7 @@
   "schema": 1,
   "source": {
     "repo": "Gathin23/cleanyourtv",
-    "commit": "2dddc26058c59f5b308a4064d20b17be1346b105"
+    "commit": "2e51b2920d3c1162cdc1cbbcb760ff745a34e29a"
   },
   "devices": [
     {"id":"acer-ar3-r3","name":"Acer R3","match":null,"reports":{"device":["R3"],"product":["ACER"]},"sdk":34,"file":"devices/acer-ar3-r3.json","sha256":"044a202218db0cd640d249b2f580e76cf50e99af12cf0cc5867191a42cd4891b"},
