@@ -1,0 +1,112 @@
+{
+  "schema": 1,
+  "id": "philips-32e1s5900",
+  "name": "Philips 32E1S5900 — China-market set",
+  "tested": {
+    "os": "Android TV 9",
+    "sdk": 28,
+    "build": "PPR1.180610.011"
+  },
+  "launcher": null,
+  "keep": [],
+  "groups": [
+    {
+      "title": "Telemetry, promotion and BestV background services",
+      "packages": [
+        {
+          "pkg": "com.funshion.publicity",
+          "note": "欢视 promotional content"
+        },
+        {
+          "pkg": "tv.fun.master",
+          "note": "BestV master service"
+        },
+        {
+          "pkg": "tv.fun.ottsecurity",
+          "note": "BestV security module; SYSTEM_ALERT_WINDOW + BOOT_COMPLETED"
+        },
+        {
+          "pkg": "com.tpv.collectmac",
+          "note": "TPV MAC/report service; BootCompleteReceiver + ReportDataService,"
+        }
+      ]
+    },
+    {
+      "title": "The upgraders",
+      "packages": [
+        {
+          "pkg": "tv.fun.tvupgrade",
+          "note": "BestV upgrader; can re-install com.bestv.ott"
+        },
+        {
+          "pkg": "com.tpv.xmic.ota",
+          "note": "TPV board OTA; INSTALL_PACKAGES + WRITE_SECURE_SETTINGS"
+        }
+      ]
+    },
+    {
+      "title": "The store and the preloaded grid apps the owner did not want",
+      "packages": [
+        {
+          "pkg": "tv.fun.appstore",
+          "note": "电视应用商店 / app store; INSTALL_PACKAGES + DELETE_PACKAGES",
+          "optional": true
+        },
+        {
+          "pkg": "tv.fun.children",
+          "note": "儿童乐园 / children's zone",
+          "optional": true
+        },
+        {
+          "pkg": "com.shafa.market",
+          "note": "沙发管家, a third-party TV app store",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Stock launcher - apply this line only after the new launcher is installed and is Home",
+      "packages": [
+        {
+          "pkg": "com.bestv.ott",
+          "note": "百视通 / BestV home"
+        }
+      ]
+    },
+    {
+      "title": "Not present on this 32\" unit (they are on the 50PUF7099/T3 sibling, same board family)",
+      "packages": [
+        {
+          "pkg": "com.tpv.asc.videocall.cn",
+          "optional": true
+        },
+        {
+          "pkg": "tv.fun.sdkmanager",
+          "note": "the SDK manager that installed the preloaded content apps",
+          "optional": true
+        },
+        {
+          "pkg": "com.dfm",
+          "note": "/system/app/DFM, v2.04: claims HOME and asks ACCESS_SUPERUSER,",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "reports": {
+    "model": [
+      "V560V2_CPDP1_0_5900"
+    ],
+    "device": [
+      "EBONY_V560"
+    ],
+    "product": [
+      "Hi3751V560_TPV_EBONY"
+    ]
+  },
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/philips-32e1s5900/debloat.txt",
+    "commit": "3fec8ad83ab18090aa54b6e74e224f738ab8a088"
+  }
+}

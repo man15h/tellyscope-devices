@@ -151,6 +151,16 @@
           "pkg": "com.google.android.youtube.tvunplugged",
           "note": "YouTube TV",
           "optional": true
+        },
+        {
+          "pkg": "com.netflix.ninja",
+          "note": "Netflix; off on the 75QM7K by its owner's choice",
+          "optional": true
+        },
+        {
+          "pkg": "com.netflix.tokenmanager",
+          "note": "goes with Netflix",
+          "optional": true
         }
       ]
     },
@@ -217,11 +227,14 @@
     ],
     "product": [
       "G08_4K_US"
+    ],
+    "names": [
+      "75QM7K"
     ]
   },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-85qm7k-google-tv/debloat.txt",
-    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
+    "commit": "3fec8ad83ab18090aa54b6e74e224f738ab8a088"
   }
 }

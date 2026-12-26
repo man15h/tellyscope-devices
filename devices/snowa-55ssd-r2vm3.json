@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "id": "snowa-55ssd-r2vm3",
+  "name": "Snowa 55SSD-SMART TV-R2VM3",
+  "tested": {
+    "os": "Android 11",
+    "sdk": 30,
+    "build": null
+  },
+  "launcher": "ir.huma.android.launcher",
+  "keep": [],
+  "groups": [
+    {
+      "title": "Huma ecosystem (stock UI & bloat)",
+      "packages": [
+        {
+          "pkg": "ir.huma.humastore"
+        },
+        {
+          "pkg": "ir.huma.humaplay"
+        },
+        {
+          "pkg": "ir.huma.voiceassistant"
+        },
+        {
+          "pkg": "ir.huma.taskmanager"
+        },
+        {
+          "pkg": "ir.huma.ssd.r2vm3.setup"
+        }
+      ]
+    },
+    {
+      "title": "Stock launcher (disable only after replacement launcher is installed)",
+      "packages": [
+        {
+          "pkg": "ir.huma.android.launcher"
+        }
+      ]
+    },
+    {
+      "title": "Required for Home takeover on r2vm3 (holds priority=1 for HOME)",
+      "packages": [
+        {
+          "pkg": "com.android.provision"
+        }
+      ]
+    },
+    {
+      "title": "Preinstalled bloat, demo & unused services",
+      "packages": [
+        {
+          "pkg": "by.game.binumbers"
+        },
+        {
+          "pkg": "fusion.android.tv.demo"
+        },
+        {
+          "pkg": "com.mediatek.android.leanbacklauncher.partnercustomizer"
+        },
+        {
+          "pkg": "com.android.dreams.basic"
+        },
+        {
+          "pkg": "com.android.printspooler"
+        },
+        {
+          "pkg": "com.seraphic.hbbtv.mtk"
+        }
+      ]
+    },
+    {
+      "title": "Optional (uncomment only if unused)",
+      "packages": [
+        {
+          "pkg": "com.shatelland.namava.tv",
+          "optional": true
+        },
+        {
+          "pkg": "ir.huma.humakeyboard",
+          "note": "Stock Persian keyboard - keep unless another keyboard is installed",
+          "optional": true
+        },
+        {
+          "pkg": "com.ecloud.eairplay",
+          "optional": true
+        },
+        {
+          "pkg": "com.ecloud.emedia",
+          "optional": true
+        },
+        {
+          "pkg": "com.ecloud.eshare.server",
+          "optional": true
+        },
+        {
+          "pkg": "com.kgzn.castplay",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.katniss",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "reports": {
+    "device": [
+      "m7332"
+    ],
+    "product": [
+      "m7332_eu",
+      "m7332_huma_snowa"
+    ]
+  },
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/snowa-55ssd-r2vm3/debloat.txt",
+    "commit": "3fec8ad83ab18090aa54b6e74e224f738ab8a088"
+  }
+}

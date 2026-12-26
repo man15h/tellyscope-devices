@@ -101,6 +101,16 @@
       "title": "Off by the owner's choice on this unit. Ask before disabling; uncomment only what is not used.",
       "packages": [
         {
+          "pkg": "com.netflix.ninja",
+          "note": "Netflix (Tesla unit); keep com.mediatek.partner.netflix, its input",
+          "optional": true
+        },
+        {
+          "pkg": "com.ug.eon.android.tv",
+          "note": "EON, United Group's TV app (Tesla unit only)",
+          "optional": true
+        },
+        {
           "pkg": "com.amazon.amazonvideo.livingroom",
           "note": "Prime Video",
           "optional": true
@@ -185,11 +195,14 @@
     ],
     "codes": [
       "SW3H_ATV"
+    ],
+    "names": [
+      "Tesla 55S905BUS"
     ]
   },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/metz-43mub8000/debloat.txt",
-    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
+    "commit": "3fec8ad83ab18090aa54b6e74e224f738ab8a088"
   }
 }

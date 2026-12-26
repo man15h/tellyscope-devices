@@ -225,6 +225,41 @@
           "optional": true
         }
       ]
+    },
+    {
+      "title": "Extras, disabled on the 43P7LS unit (Australia); left commented here, as they are features some households use",
+      "packages": [
+        {
+          "pkg": "com.tcl.useragreement",
+          "note": "TCL end-user agreement screens, only needed during setup",
+          "optional": true
+        },
+        {
+          "pkg": "com.tcl.ui_mediaCenter",
+          "note": "USB media player",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.marvin.talkback",
+          "note": "re-enable if you need the screen reader",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.apps.tv.dreamx",
+          "note": "stock Ambient Mode screensaver; switch screensaver_components",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Extra, disabled on the 65C655 Pro unit (Turkey); left commented here, as some households use it",
+      "packages": [
+        {
+          "pkg": "tv.wuaki.apptv",
+          "note": "Rakuten TV",
+          "optional": true
+        }
+      ]
     }
   ],
   "reports": {
@@ -241,8 +276,10 @@
     "codes": [
       "55C655",
       "55T7B",
+      "65C655",
+      "AS50",
       "43T69C",
-      "AS50"
+      "43P7LS"
     ],
     "names": [
       "TCL 55C655",
@@ -253,6 +290,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-55p7k/debloat.txt",
-    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
+    "commit": "3fec8ad83ab18090aa54b6e74e224f738ab8a088"
   }
 }

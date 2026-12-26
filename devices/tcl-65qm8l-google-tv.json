@@ -234,6 +234,11 @@
     "product": [
       "G17_4K_US"
     ],
+    "codes": [
+      "QM7L",
+      "UTT2.250416.001",
+      "AU27"
+    ],
     "names": [
       "75QM8L"
     ]
@@ -241,6 +246,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-65qm8l-google-tv/debloat.txt",
-    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
+    "commit": "3fec8ad83ab18090aa54b6e74e224f738ab8a088"
   }
 }

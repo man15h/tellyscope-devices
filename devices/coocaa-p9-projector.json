@@ -93,12 +93,70 @@
           "note": "Skyworth voice assistant"
         }
       ]
+    },
+    {
+      "title": "Coocaa account / API / extra theme",
+      "packages": [
+        {
+          "pkg": "com.tianci.user",
+          "note": "Coocaa account service (~12 MB RAM)"
+        },
+        {
+          "pkg": "com.coocaa.sky.ccapi",
+          "note": "Coocaa open API / casting bridge"
+        },
+        {
+          "pkg": "com.coocaa.theme_package_ccos_nine",
+          "note": "preloaded Coocaa 9 launcher theme"
+        }
+      ]
+    },
+    {
+      "title": "Vendor demo & unused AOSP services",
+      "packages": [
+        {
+          "pkg": "fusion.android.tv.demo",
+          "note": "vendor demo app"
+        },
+        {
+          "pkg": "com.google.android.leanbacklauncher.partnercustomizer",
+          "note": "Leanback partner customizer"
+        },
+        {
+          "pkg": "com.android.dreams.basic",
+          "note": "basic daydream screensaver"
+        },
+        {
+          "pkg": "com.android.printspooler",
+          "note": "print spooler"
+        },
+        {
+          "pkg": "com.android.providers.calendar",
+          "note": "calendar storage"
+        },
+        {
+          "pkg": "com.android.providers.contacts",
+          "note": "contacts storage"
+        },
+        {
+          "pkg": "com.android.providers.userdictionary",
+          "note": "user dictionary"
+        },
+        {
+          "pkg": "com.android.backupconfirm",
+          "note": "backup confirmation"
+        },
+        {
+          "pkg": "com.android.sharedstoragebackup",
+          "note": "shared storage backup"
+        }
+      ]
     }
   ],
   "reports": {},
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/coocaa-p9-projector/debloat.txt",
-    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
+    "commit": "3fec8ad83ab18090aa54b6e74e224f738ab8a088"
   }
 }

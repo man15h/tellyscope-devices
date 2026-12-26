@@ -1,0 +1,118 @@
+{
+  "schema": 1,
+  "id": "philips-4k-a1-funai",
+  "name": "Philips 4K A1",
+  "tested": {
+    "os": "Android TV 11",
+    "sdk": 30,
+    "build": "RTM8.240401.161"
+  },
+  "launcher": null,
+  "keep": [],
+  "groups": [
+    {
+      "title": "Tracking and ads",
+      "packages": [
+        {
+          "pkg": "tv.anoki.acr.controller",
+          "note": "Anoki automatic content recognition (PERSISTENT, see above)"
+        },
+        {
+          "pkg": "com.google.android.partnersetup",
+          "note": "Google partner setup / RLZ pings"
+        },
+        {
+          "pkg": "android.autoinstalls.config.google.gtvpai",
+          "note": "Play auto-installs of partner apps"
+        },
+        {
+          "pkg": "com.google.android.feedback",
+          "note": "Google feedback bug reporter"
+        },
+        {
+          "pkg": "fusion.android.tv.demo",
+          "note": "retail demo mode"
+        },
+        {
+          "pkg": "fusion.android.tv.overlay.demo",
+          "note": "retail demo overlay"
+        }
+      ]
+    },
+    {
+      "title": "Kept: com.cltv.cltv (Funai/Anoki free ad-supported channels). tools/disable.sh refuses it here because the TV",
+      "packages": [
+        {
+          "pkg": "com.cltv.cltv",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Launcher swap (needs the Wi-Fi step above first)",
+      "packages": [
+        {
+          "pkg": "com.google.android.apps.tv.dreamx",
+          "note": "ambient screensaver, about 190 MB; point screensaver_components at"
+        },
+        {
+          "pkg": "com.google.android.tungsten.setupwraith",
+          "note": "setup wizard; owns the setup Wi-Fi, claims Home, holds the Cast keys"
+        }
+      ]
+    },
+    {
+      "title": "This set has these off; uncomment the ones you don't use.",
+      "packages": [
+        {
+          "pkg": "com.google.android.katniss",
+          "note": "Google Assistant / voice search",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.apps.mediashell",
+          "note": "Chromecast receiver",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.apps.nbu.smartconnect.tv",
+          "note": "Smart Connect",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.play.games",
+          "note": "Play Games",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.videos",
+          "note": "Google TV / Play Movies app",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.youtube.tvmusic",
+          "note": "YouTube Music",
+          "optional": true
+        },
+        {
+          "pkg": "com.tubitv",
+          "note": "Tubi",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "reports": {
+    "model": [
+      "Philips 4K A1"
+    ],
+    "device": [
+      "queenstown"
+    ]
+  },
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/philips-4k-a1-funai/debloat.txt",
+    "commit": "3fec8ad83ab18090aa54b6e74e224f738ab8a088"
+  }
+}
