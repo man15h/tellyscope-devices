@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "id": "continental-edison-celed43sauhd24b3",
+  "name": "Continental Edison CELED43SAUHD24B3",
+  "tested": {
+    "os": "Android TV 11",
+    "sdk": 30,
+    "build": null
+  },
+  "launcher": null,
+  "keep": [],
+  "groups": [
+    {
+      "title": "Manufacturer telemetry and Google feedback",
+      "packages": [
+        {
+          "pkg": "com.vestel.vestelreporter",
+          "note": "Vestel reporting service"
+        },
+        {
+          "pkg": "com.google.android.feedback",
+          "note": "Google feedback and bug reports"
+        }
+      ]
+    },
+    {
+      "title": "Optional application: disabled by choice on the tested set, after the recorded reboot.",
+      "packages": [
+        {
+          "pkg": "com.google.android.videos",
+          "note": "Google Play Movies and TV",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Stock Home: launcher/build-and-install.sh handles the handover after verifying the replacement.",
+      "packages": [
+        {
+          "pkg": "com.google.android.tvlauncher",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "reports": {
+    "codes": [
+      "finch"
+    ]
+  },
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/continental-edison-celed43sauhd24b3/debloat.txt",
+    "commit": "3fec8ad83ab18090aa54b6e74e224f738ab8a088"
+  }
+}

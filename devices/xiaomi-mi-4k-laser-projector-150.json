@@ -118,6 +118,52 @@
           "optional": true
         }
       ]
+    },
+    {
+      "title": "Also disabled on the second unit (build .2978) for three weeks with no side effect. Uncomment to apply.",
+      "packages": [
+        {
+          "pkg": "com.fengmi.autofocustest",
+          "note": "factory autofocus test: disabled, never launched",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.partnersetup",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.syncadapters.calendar",
+          "optional": true
+        },
+        {
+          "pkg": "com.android.cts.ctsshim",
+          "optional": true
+        },
+        {
+          "pkg": "com.android.cts.priv.ctsshim",
+          "optional": true
+        },
+        {
+          "pkg": "com.android.backupconfirm",
+          "optional": true
+        },
+        {
+          "pkg": "com.android.sharedstoragebackup",
+          "optional": true
+        },
+        {
+          "pkg": "com.android.wallpaperbackup",
+          "optional": true
+        },
+        {
+          "pkg": "com.android.smspush",
+          "optional": true
+        },
+        {
+          "pkg": "com.android.htmlviewer",
+          "optional": true
+        }
+      ]
     }
   ],
   "reports": {
@@ -131,6 +177,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/xiaomi-mi-4k-laser-projector-150/debloat.txt",
-    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
+    "commit": "3fec8ad83ab18090aa54b6e74e224f738ab8a088"
   }
 }

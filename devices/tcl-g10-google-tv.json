@@ -354,12 +354,15 @@
       "55QM5K",
       "S551G",
       "AU02",
-      "C655"
+      "C655",
+      "55QM51L",
+      "UTT2.250416.001",
+      "AU12"
     ]
   },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/tcl-g10-google-tv/debloat.txt",
-    "commit": "2dddc26058c59f5b308a4064d20b17be1346b105"
+    "commit": "3fec8ad83ab18090aa54b6e74e224f738ab8a088"
   }
 }

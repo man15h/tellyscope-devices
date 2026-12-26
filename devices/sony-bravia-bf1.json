@@ -28,6 +28,10 @@
         {
           "pkg": "com.google.android.feedback",
           "note": "Google feedback reporter"
+        },
+        {
+          "pkg": "com.sony.dtv.sonytab",
+          "note": "Sony content tab / partner rows; added from the K-55S20M2 unit"
         }
       ]
     },
@@ -49,6 +53,21 @@
         },
         {
           "pkg": "com.sony.dtv.m2.seeds.iot.remotestart",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Sony help (off on the K-55S20M2 unit by the owner's choice; uncomment to disable)",
+      "packages": [
+        {
+          "pkg": "com.sony.dtv.helpguidecontents",
+          "note": "built-in help guide",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.smarthelp",
+          "note": "Smart Help tile",
           "optional": true
         }
       ]
@@ -118,6 +137,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-bravia-bf1/debloat.txt",
-    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
+    "commit": "3fec8ad83ab18090aa54b6e74e224f738ab8a088"
   }
 }

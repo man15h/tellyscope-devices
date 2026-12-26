@@ -244,6 +244,68 @@
       ]
     },
     {
+      "title": "Tenth unit (XR-75X90J, EU): off there as well, one evening only. Uncomment the ones you don't use.",
+      "packages": [
+        {
+          "pkg": "com.android.printspooler",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.syncadapters.calendar",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.partnersetup",
+          "note": "install-attribution provider",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.marvin.talkback",
+          "note": "TalkBack screen reader; keep it if anyone in the house needs it",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.QuickSetupCustomizer",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.b2b.noderuntime.normal",
+          "note": "hotel/pro mode runtime, with the three below",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.b2b.noderuntime.privilege",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.b2b.noderuntimeextension.bpk",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.b2b.noderuntimeextension.node_20_11_1",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.distancealert",
+          "note": "BRAVIA CAM, with the two below; no camera on this set",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.sensingcamera.fwupdate",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.sensingcamera.settings",
+          "optional": true
+        },
+        {
+          "pkg": "com.sony.dtv.notificationcenter",
+          "note": "\"BRAVIA notifications\" inbox",
+          "optional": true
+        }
+      ]
+    },
+    {
       "title": "Google TV setup wizard: claims HOME and takes over once the stock launcher is disabled",
       "packages": [
         {
@@ -300,12 +362,13 @@
       "KD-55X80J",
       "XR-65A83J",
       "XR-55X90J",
+      "XR-75X90J",
       "XR-55X90JK"
     ]
   },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-bravia-4k-vh2/debloat.txt",
-    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
+    "commit": "3fec8ad83ab18090aa54b6e74e224f738ab8a088"
   }
 }

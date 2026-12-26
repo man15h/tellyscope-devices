@@ -1,0 +1,110 @@
+{
+  "schema": 1,
+  "id": "realme-rmv2001",
+  "name": "realme Smart TV SLED 4K 55\"",
+  "tested": {
+    "os": "Android TV 11",
+    "sdk": null,
+    "build": null
+  },
+  "launcher": null,
+  "keep": [],
+  "groups": [
+    {
+      "title": "HKC partner app configuration and retail demo",
+      "packages": [
+        {
+          "pkg": "android.autoinstalls.config.hkc",
+          "note": "Partner app auto-installs"
+        },
+        {
+          "pkg": "fusion.android.tv.demo",
+          "note": "Shop mode"
+        }
+      ]
+    },
+    {
+      "title": "Google feedback and stock Home recommendations",
+      "packages": [
+        {
+          "pkg": "com.google.android.feedback"
+        },
+        {
+          "pkg": "com.google.android.tvrecommendations",
+          "note": "Keep for recommendation rows on stock Home"
+        }
+      ]
+    },
+    {
+      "title": "Also off on this set by choice. Leave commented if you use these apps.",
+      "packages": [
+        {
+          "pkg": "com.amazon.amazonvideo.livingroom",
+          "optional": true
+        },
+        {
+          "pkg": "com.netflix.ninja",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.youtube.tvmusic",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.play.games",
+          "optional": true
+        },
+        {
+          "pkg": "com.android.printspooler",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.marvin.talkback",
+          "note": "Screen reader",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Other packages already off on this unit. Leave them alone on other sets.",
+      "packages": [
+        {
+          "pkg": "com.cvte.tv.CastHelp",
+          "note": "Casting help",
+          "optional": true
+        },
+        {
+          "pkg": "com.cvte.tv.cvte_help",
+          "note": "TV help",
+          "optional": true
+        },
+        {
+          "pkg": "com.mediatek.partner.netflix",
+          "note": "Remote shortcuts were not tested",
+          "optional": true
+        },
+        {
+          "pkg": "mediatek.factorymenu.ui",
+          "note": "Factory menu",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "reports": {
+    "device": [
+      "gangbyeon"
+    ],
+    "product": [
+      "Sceptre_4K_ATV_Realme"
+    ],
+    "codes": [
+      "RMV2001"
+    ]
+  },
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/realme-rmv2001/debloat.txt",
+    "commit": "3fec8ad83ab18090aa54b6e74e224f738ab8a088"
+  }
+}

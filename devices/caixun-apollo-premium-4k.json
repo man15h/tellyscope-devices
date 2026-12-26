@@ -1,0 +1,87 @@
+{
+  "schema": 1,
+  "id": "caixun-apollo-premium-4k",
+  "name": "Caixun Apollo Premium 4K",
+  "tested": {
+    "os": "Android 11",
+    "sdk": null,
+    "build": null
+  },
+  "launcher": "com.google.android.apps.tv.launcherx",
+  "keep": [],
+  "groups": [
+    {
+      "title": "Feedback reporter",
+      "packages": [
+        {
+          "pkg": "com.google.android.feedback"
+        }
+      ]
+    },
+    {
+      "title": "Store demo mode and factory test app",
+      "packages": [
+        {
+          "pkg": "fusion.android.tv.demo"
+        },
+        {
+          "pkg": "com.express.fac.test",
+          "note": "Expressluck factory test; the factory menu itself is kept"
+        }
+      ]
+    },
+    {
+      "title": "Preloaded Google app",
+      "packages": [
+        {
+          "pkg": "com.google.android.play.games"
+        }
+      ]
+    },
+    {
+      "title": "Preloaded streaming apps. This set has these off; uncomment the ones you don't use",
+      "packages": [
+        {
+          "pkg": "com.amazon.amazonvideo.livingroom",
+          "note": "Prime Video",
+          "optional": true
+        },
+        {
+          "pkg": "com.wbd.stream",
+          "note": "Max",
+          "optional": true
+        },
+        {
+          "pkg": "com.apple.atve.androidtv.appletv",
+          "note": "Apple TV",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.youtube.tvmusic",
+          "note": "YouTube Music",
+          "optional": true
+        },
+        {
+          "pkg": "com.mercadolibre.android.mplay_tv",
+          "note": "Mercado Play",
+          "optional": true
+        },
+        {
+          "pkg": "com.iqiyi.i18n.tv",
+          "note": "iQIYI",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "reports": {
+    "device": [
+      "marina"
+    ]
+  },
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/caixun-apollo-premium-4k/debloat.txt",
+    "commit": "3fec8ad83ab18090aa54b6e74e224f738ab8a088"
+  }
+}
