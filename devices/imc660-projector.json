@@ -1,0 +1,268 @@
+{
+  "schema": 1,
+  "id": "imc660-projector",
+  "name": "IMC660 white-label projector",
+  "tested": {
+    "os": "Android 14",
+    "sdk": 34,
+    "build": null
+  },
+  "launcher": null,
+  "keep": [],
+  "groups": [
+    {
+      "title": "Vendor (yccx) store, screensaver and side-loaders — the persistent yccx daemons are NOT here",
+      "packages": [
+        {
+          "pkg": "com.yccx.vipstore",
+          "note": "vendor app store"
+        },
+        {
+          "pkg": "com.yccx.xapkinstaller",
+          "note": "third-party APK installer"
+        },
+        {
+          "pkg": "com.yccx.screensaver",
+          "note": "vendor screensaver"
+        },
+        {
+          "pkg": "com.yccx.kitcontroller",
+          "note": "\"chipidmac\" chip-id/MAC reporter"
+        }
+      ]
+    },
+    {
+      "title": "Factory and burn-in test apps (never launch these, disable only)",
+      "packages": [
+        {
+          "pkg": "com.vipstech.vipstechmaturingtools",
+          "note": "/system/priv-app/factoryTest"
+        },
+        {
+          "pkg": "com.softwinner.dragonbox"
+        },
+        {
+          "pkg": "com.softwinner.dragonatt"
+        },
+        {
+          "pkg": "com.softwinner.agingdragonbox"
+        },
+        {
+          "pkg": "com.softwinner.runin"
+        },
+        {
+          "pkg": "com.softwinner.runin.res"
+        }
+      ]
+    },
+    {
+      "title": "Google assistant, ambient and ad services",
+      "packages": [
+        {
+          "pkg": "com.google.android.katniss",
+          "note": "Google Assistant / voice search on the remote"
+        },
+        {
+          "pkg": "com.google.android.backdrop",
+          "note": "ambient mode screensaver"
+        },
+        {
+          "pkg": "com.google.android.onetimeinitializer",
+          "note": "one-time setup leftovers"
+        },
+        {
+          "pkg": "com.android.adservices.api",
+          "note": "Privacy Sandbox ad services"
+        },
+        {
+          "pkg": "com.android.ondevicepersonalization.services"
+        },
+        {
+          "pkg": "com.android.federatedcompute.services"
+        }
+      ]
+    },
+    {
+      "title": "AOSP apps a 1 GB projector has no use for",
+      "packages": [
+        {
+          "pkg": "com.android.dreams.basic",
+          "note": "stock \"colors\" screensaver"
+        },
+        {
+          "pkg": "com.android.healthconnect.controller"
+        },
+        {
+          "pkg": "com.android.health.connect.backuprestore"
+        },
+        {
+          "pkg": "com.android.uwb.resources",
+          "note": "no UWB radio"
+        },
+        {
+          "pkg": "com.android.gl2jni"
+        },
+        {
+          "pkg": "org.chromium.webview_shell"
+        },
+        {
+          "pkg": "com.android.bips",
+          "note": "default print service"
+        },
+        {
+          "pkg": "com.android.camera2",
+          "note": "no camera"
+        },
+        {
+          "pkg": "com.android.cameraextensions",
+          "note": "no camera"
+        },
+        {
+          "pkg": "com.android.bluetoothmidiservice"
+        },
+        {
+          "pkg": "com.android.wallpaperbackup"
+        },
+        {
+          "pkg": "com.android.settings.intelligence",
+          "note": "the search box inside Settings; the menus keep working"
+        },
+        {
+          "pkg": "com.android.managedprovisioning",
+          "note": "enterprise work-profile provisioning"
+        },
+        {
+          "pkg": "com.android.dynsystem",
+          "note": "Dynamic System Updates"
+        },
+        {
+          "pkg": "com.android.hotspot2.osulogin",
+          "note": "Passpoint hotspot sign-in"
+        },
+        {
+          "pkg": "com.android.localtransport"
+        },
+        {
+          "pkg": "com.android.soundpicker"
+        },
+        {
+          "pkg": "com.android.backupconfirm"
+        },
+        {
+          "pkg": "com.android.sharedstoragebackup"
+        },
+        {
+          "pkg": "com.android.htmlviewer"
+        },
+        {
+          "pkg": "com.android.cts.ctsshim",
+          "note": "Android test shim"
+        },
+        {
+          "pkg": "com.android.cts.priv.ctsshim"
+        },
+        {
+          "pkg": "com.android.virtualmachine.res"
+        },
+        {
+          "pkg": "com.android.companiondevicemanager",
+          "note": "companion-app pairing dialogs"
+        },
+        {
+          "pkg": "com.android.nfx",
+          "note": "vendor NFXAccessibilityService, not enabled as a service here"
+        }
+      ]
+    },
+    {
+      "title": "Vendor media apps (the file manager above stays; Zona/online TV cover playback)",
+      "packages": [
+        {
+          "pkg": "com.softwinner.music"
+        },
+        {
+          "pkg": "com.softwinner.TvdVideo",
+          "note": "stock USB video player"
+        },
+        {
+          "pkg": "com.softwinner.tvgif"
+        },
+        {
+          "pkg": "com.softwinner.imageParser"
+        },
+        {
+          "pkg": "com.softwinner.awlogsettings",
+          "note": "log-capture settings"
+        },
+        {
+          "pkg": "com.softwinner.settingsassist",
+          "note": "settings OTA activity; re-enable with the updaters"
+        }
+      ]
+    },
+    {
+      "title": "Unused streaming apps and browsers (owner choice — uncomment the ones you use)",
+      "packages": [
+        {
+          "pkg": "com.netflix.mediaclient"
+        },
+        {
+          "pkg": "com.amazon.amazonvideo.livingroom",
+          "note": "Prime Video"
+        },
+        {
+          "pkg": "com.android.chrome",
+          "note": "the owner uses Yandex Browser"
+        },
+        {
+          "pkg": "ru.vk.store.tv",
+          "note": "VK Store client, not VK Video (com.vk.tv stays)"
+        }
+      ]
+    },
+    {
+      "title": "Screen mirroring over USB/Wi-Fi (owner choice — uncomment to keep \"Зеркалирование\")",
+      "packages": [
+        {
+          "pkg": "com.bozee.usbdisplay",
+          "note": "QuickShare-Projector, the stock mirroring dock button"
+        }
+      ]
+    },
+    {
+      "title": "Firmware updaters, off at the owner's request (see the header)",
+      "packages": [
+        {
+          "pkg": "com.softwinner.update",
+          "note": "Allwinner OTA"
+        },
+        {
+          "pkg": "com.yccx.otaupdate",
+          "note": "vendor OTA"
+        }
+      ]
+    },
+    {
+      "title": "User-partition apps the owner does not use (uncomment to keep)",
+      "packages": [
+        {
+          "pkg": "io.github.sds100.keymapper"
+        },
+        {
+          "pkg": "io.github.luyzfernando08.sleeptimer"
+        }
+      ]
+    }
+  ],
+  "reports": {
+    "codes": [
+      "ADT-3",
+      "H723"
+    ]
+  },
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/imc660-projector/debloat.txt",
+    "commit": "bd19f087e7cad689bceea9c2f1d95c7c92c11d82"
+  }
+}

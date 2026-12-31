@@ -61,6 +61,23 @@
           "pkg": "com.google.android.voicesearch"
         }
       ]
+    },
+    {
+      "title": "From the AH90G / AF90G / AU90G run (#5213), still off after its reboot",
+      "packages": [
+        {
+          "pkg": "uz.yangi.smart",
+          "note": "Yangi Smart"
+        },
+        {
+          "pkg": "com.creative.fastscreen.tv",
+          "note": "Fast Screen"
+        },
+        {
+          "pkg": "com.apps.timeclock",
+          "note": "Clock app"
+        }
+      ]
     }
   ],
   "reports": {
@@ -71,12 +88,15 @@
       "cvt_mt5863_eu"
     ],
     "codes": [
-      "TP.MT5510S.PB782"
+      "TP.MT5510S.PB782",
+      "AH90G",
+      "AF90G",
+      "AU90G"
     ]
   },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/artel-cvte-mt5863/debloat.txt",
-    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
+    "commit": "bd19f087e7cad689bceea9c2f1d95c7c92c11d82"
   }
 }

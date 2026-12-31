@@ -146,6 +146,11 @@
           "pkg": "com.amazon.amazonvideo.livingroom",
           "note": "Prime Video",
           "optional": true
+        },
+        {
+          "pkg": "com.wbd.stream",
+          "note": "HBO Max on the fourth unit (com.wbd.hbomax is not installed there)",
+          "optional": true
         }
       ]
     },
@@ -192,6 +197,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/xiaomi-mitv-afmu0/debloat.txt",
-    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
+    "commit": "bd19f087e7cad689bceea9c2f1d95c7c92c11d82"
   }
 }

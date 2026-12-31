@@ -164,7 +164,7 @@
         },
         {
           "pkg": "com.mediatek.agent",
-          "note": "MediaTek diagnostics agent",
+          "note": "Keep enabled: syncs Android time zone to MediaTek TV stack; disabling leaves Live TV banner clock on UTC (#5208)",
           "optional": true
         },
         {
@@ -301,6 +301,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-kd-43x8200e/debloat.txt",
-    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
+    "commit": "bd19f087e7cad689bceea9c2f1d95c7c92c11d82"
   }
 }

@@ -56,7 +56,9 @@
           "pkg": "com.google.android.tvrecommendations"
         },
         {
-          "pkg": "com.mediatek.android.leanbacklauncher.partnercustomizer"
+          "pkg": "com.mediatek.android.leanbacklauncher.partnercustomizer",
+          "note": "keep while tvlauncher is Home: with it off, the",
+          "optional": true
         },
         {
           "pkg": "fusion.android.tv.demo",
@@ -136,6 +138,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sharp-2k-eu/debloat.txt",
-    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
+    "commit": "bd19f087e7cad689bceea9c2f1d95c7c92c11d82"
   }
 }
