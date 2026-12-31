@@ -93,12 +93,12 @@
       "packages": [
         {
           "pkg": "com.sony.dtv.usercontext",
-          "note": "user context providers; also KD-43XH8196, KD-65XH8096",
+          "note": "user context providers; also KD-43XH8196, KD-65XH8096, KD-49XH8096",
           "optional": true
         },
         {
           "pkg": "com.sony.dtv.sonybugreportsys",
-          "note": "Sony bug-report/log uploader; also KD-43XH8196, KD-65XH8096",
+          "note": "Sony bug-report/log uploader; also KD-43XH8196, KD-65XH8096, KD-49XH8096",
           "optional": true
         },
         {
@@ -153,17 +153,17 @@
       "packages": [
         {
           "pkg": "com.sony.dtv.bivlinfo",
-          "note": "Discover feeds",
+          "note": "Discover feeds; also KD-49XH8096",
           "optional": true
         },
         {
           "pkg": "android.autoinstalls.config.sony.bravia",
-          "note": "Play auto-install of partner apps",
+          "note": "Play auto-install of partner apps; also KD-49XH8096",
           "optional": true
         },
         {
           "pkg": "com.sony.dtv.tvlaunchercustomizer",
-          "note": "stock launcher rows and app order; the remote's app buttons do not use it",
+          "note": "stock launcher rows and app order; the remote's app buttons do not use it; also KD-49XH8096",
           "optional": true
         },
         {
@@ -188,7 +188,7 @@
       ]
     },
     {
-      "title": "KJ-48A9S (Japan) only, disabled by choice and restart-checked there. Uncomment to use them.",
+      "title": "KJ-48A9S (Japan) only, except the last two, disabled by choice and restart-checked there. Uncomment to use them.",
       "packages": [
         {
           "pkg": "com.sony.dtv.b2b.prosettings",
@@ -260,12 +260,12 @@
         },
         {
           "pkg": "com.mediatek.wfd",
-          "note": "Miracast",
+          "note": "Miracast; also KD-55A87 (EU)",
           "optional": true
         },
         {
           "pkg": "com.sony.dtv.networkapp.wifidirect",
-          "note": "Wi-Fi Direct",
+          "note": "Wi-Fi Direct; also KD-55A87 (EU)",
           "optional": true
         }
       ]
@@ -275,6 +275,7 @@
       "packages": [
         {
           "pkg": "com.sony.dtv.interactivetvutil.output",
+          "note": "also KD-49XH8096 (HbbTV works)",
           "optional": true
         },
         {
@@ -341,12 +342,13 @@
       "KD-43XH8196",
       "KD-65XH8096",
       "KJ-48A9S",
-      "KD-55XH9505"
+      "KD-55XH9505",
+      "KD-55A87"
     ]
   },
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/sony-bravia-4k-ur3/debloat.txt",
-    "commit": "2dddc26058c59f5b308a4064d20b17be1346b105"
+    "commit": "bd19f087e7cad689bceea9c2f1d95c7c92c11d82"
   }
 }

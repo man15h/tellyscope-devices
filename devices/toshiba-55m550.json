@@ -1,0 +1,125 @@
+{
+  "schema": 1,
+  "id": "toshiba-55m550",
+  "name": "Toshiba 55M550",
+  "tested": {
+    "os": "Android 11",
+    "sdk": 30,
+    "build": null
+  },
+  "launcher": "com.google.android.apps.tv.launcherx",
+  "keep": [],
+  "groups": [
+    {
+      "title": "Google TV telemetry, auto-install and feedback",
+      "packages": [
+        {
+          "pkg": "android.autoinstalls.config.google.gtvpai",
+          "note": "PAI: silently auto-installs partner apps"
+        },
+        {
+          "pkg": "com.google.android.partnersetup",
+          "note": "partner referral tracking"
+        },
+        {
+          "pkg": "com.google.android.feedback",
+          "note": "crash/feedback uploader"
+        }
+      ]
+    },
+    {
+      "title": "Unused system providers on a television",
+      "packages": [
+        {
+          "pkg": "com.android.printspooler"
+        },
+        {
+          "pkg": "com.google.android.syncadapters.calendar"
+        },
+        {
+          "pkg": "com.android.providers.calendar"
+        },
+        {
+          "pkg": "com.android.providers.contacts"
+        }
+      ]
+    },
+    {
+      "title": "Manufacturer retail demo, first-time wizard, factory UI and cleaner",
+      "packages": [
+        {
+          "pkg": "com.hisense.storemode",
+          "note": "store demo mode"
+        },
+        {
+          "pkg": "fusion.android.tv.demo",
+          "note": "retail display demo"
+        },
+        {
+          "pkg": "com.hisense.fte",
+          "note": "first-time experience walkthrough"
+        },
+        {
+          "pkg": "com.mstar.android.tv.disclaimercustomization",
+          "note": "vendor disclaimer customization"
+        },
+        {
+          "pkg": "com.hisense.uifac",
+          "note": "factory UI (never launch; disabled here with no issues)"
+        },
+        {
+          "pkg": "com.hisense.tv.protector",
+          "note": "DeviceAssistant cleaner (CACHE_CLEAN, TURBO_MODE)"
+        },
+        {
+          "pkg": "com.hisense.tv.customerlauncher",
+          "note": "secondary / customer launcher"
+        }
+      ]
+    },
+    {
+      "title": "Google TV setup wizard. Its RecoveryActivity claims HOME once launcherx is disabled, so disable it",
+      "packages": [
+        {
+          "pkg": "com.google.android.tungsten.setupwraith"
+        }
+      ]
+    },
+    {
+      "title": "--- Owner's checklist choices: this set had these off; uncomment only what you don't use ---",
+      "packages": [
+        {
+          "pkg": "com.teamsmart.videomanager.tv",
+          "note": "SmartTube (third-party app)",
+          "optional": true
+        },
+        {
+          "pkg": "com.nvidia.geforcenow",
+          "note": "GeForce NOW",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.youtube.tvmusic",
+          "note": "YouTube Music",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "reports": {
+    "model": [
+      "Toshiba TV with MIC"
+    ],
+    "device": [
+      "songshan"
+    ],
+    "product": [
+      "songshan_emT_FFM"
+    ]
+  },
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/toshiba-55m550/debloat.txt",
+    "commit": "bd19f087e7cad689bceea9c2f1d95c7c92c11d82"
+  }
+}

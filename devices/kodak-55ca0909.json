@@ -96,6 +96,11 @@
           "note": "Google Contacts sync"
         },
         {
+          "pkg": "com.android.providers.calendar",
+          "note": "calendar storage; also off on the Coocaa unit (header)",
+          "optional": true
+        },
+        {
           "pkg": "com.google.android.onetimeinitializer",
           "note": "first-setup initializer"
         },
@@ -193,6 +198,6 @@
   "source": {
     "repo": "Gathin23/cleanyourtv",
     "path": "examples/kodak-55ca0909/debloat.txt",
-    "commit": "1c3254d68d3f0e530de8d31e0076d179cd578ab9"
+    "commit": "bd19f087e7cad689bceea9c2f1d95c7c92c11d82"
   }
 }

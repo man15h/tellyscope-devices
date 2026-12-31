@@ -1,0 +1,205 @@
+{
+  "schema": 1,
+  "id": "telia-tv-sdmc-dv8919x",
+  "name": "Telia TV box",
+  "tested": {
+    "os": "Google TV 14",
+    "sdk": 34,
+    "build": "20260909"
+  },
+  "launcher": "com.google.android.tvlauncher",
+  "keep": [],
+  "groups": [
+    {
+      "title": "Google telemetry, feedback and first-run leftovers",
+      "packages": [
+        {
+          "pkg": "com.google.android.feedback"
+        },
+        {
+          "pkg": "com.android.tv.feedbackconsent"
+        },
+        {
+          "pkg": "com.google.android.partnersetup"
+        },
+        {
+          "pkg": "com.google.android.onetimeinitializer"
+        },
+        {
+          "pkg": "com.google.android.syncadapters.calendar"
+        }
+      ]
+    },
+    {
+      "title": "Android 14 ad services and Health Connect",
+      "packages": [
+        {
+          "pkg": "com.android.adservices.api"
+        },
+        {
+          "pkg": "com.android.ondevicepersonalization.services"
+        },
+        {
+          "pkg": "com.android.federatedcompute.services"
+        },
+        {
+          "pkg": "com.android.healthconnect.controller"
+        },
+        {
+          "pkg": "com.android.health.connect.backuprestore"
+        }
+      ]
+    },
+    {
+      "title": "Printing and unused providers (the allowed core exceptions)",
+      "packages": [
+        {
+          "pkg": "com.android.printspooler"
+        },
+        {
+          "pkg": "com.android.providers.calendar"
+        },
+        {
+          "pkg": "com.android.providers.contacts"
+        },
+        {
+          "pkg": "com.android.providers.userdictionary"
+        }
+      ]
+    },
+    {
+      "title": "Recommendation rows and preloaded Google apps",
+      "packages": [
+        {
+          "pkg": "com.google.android.tvrecommendations"
+        },
+        {
+          "pkg": "com.google.android.play.games"
+        }
+      ]
+    },
+    {
+      "title": "SDMC data collection, partner customiser and Play auto-install stub",
+      "packages": [
+        {
+          "pkg": "com.ref.devicedataexport"
+        },
+        {
+          "pkg": "com.sdmc.bugtracker"
+        },
+        {
+          "pkg": "com.sdmc.leakbackcustomer"
+        },
+        {
+          "pkg": "android.autoinstalls.config.sdmc"
+        }
+      ]
+    },
+    {
+      "title": "SDMC hardware info / factory diagnostics (FactoryReceiver; off on this unit, uncomment if you need",
+      "packages": [
+        {
+          "pkg": "com.sdmc.hwinfo",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Owner choices: streaming and store apps off on this unit; uncomment the ones you use",
+      "packages": [
+        {
+          "pkg": "com.google.android.videos",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.youtube.tv",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.youtube.tvmusic",
+          "optional": true
+        },
+        {
+          "pkg": "com.disney.disneyplus",
+          "optional": true
+        },
+        {
+          "pkg": "com.wbd.stream",
+          "optional": true
+        },
+        {
+          "pkg": "com.netflix.ninja",
+          "optional": true
+        },
+        {
+          "pkg": "com.netflix.tokenmanager",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Owner choices: voice and accessibility off on this unit; uncomment what you use",
+      "packages": [
+        {
+          "pkg": "com.google.android.katniss",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.tts",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.marvin.talkback",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Owner choices: DLNA renderer and the ABUpdater firmware OTA (com.sdmc.tms's UpgradeService remains either way)",
+      "packages": [
+        {
+          "pkg": "com.sdmc.media.dlna",
+          "optional": true
+        },
+        {
+          "pkg": "com.droidlogic.updater",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Owner choice: starts the operator app at boot (kept on this unit so Telia TV opens at power-on);",
+      "packages": [
+        {
+          "pkg": "com.sdmc.autorunapp",
+          "optional": true
+        }
+      ]
+    },
+    {
+      "title": "Stock launcher: launcher/build-and-install.sh disables it once the new launcher is Home (see header)",
+      "packages": [
+        {
+          "pkg": "com.google.android.tvlauncher",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "reports": {
+    "device": [
+      "DV8919-KLT"
+    ],
+    "product": [
+      "Telia-LT-STB"
+    ],
+    "codes": [
+      "DV8919X-LT"
+    ]
+  },
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/telia-tv-sdmc-dv8919x/debloat.txt",
+    "commit": "bd19f087e7cad689bceea9c2f1d95c7c92c11d82"
+  }
+}

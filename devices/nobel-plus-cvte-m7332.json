@@ -1,0 +1,123 @@
+{
+  "schema": 1,
+  "id": "nobel-plus-cvte-m7332",
+  "name": "NOBEL+ TV",
+  "tested": {
+    "os": "Android 9",
+    "sdk": 28,
+    "build": "m7332_eu-userdebug"
+  },
+  "launcher": null,
+  "keep": [],
+  "groups": [
+    {
+      "title": "CVTE ads, cleaner, retail demo and telemetry",
+      "packages": [
+        {
+          "pkg": "com.cvte.tv.pictorial",
+          "note": "screensaver that plays ads"
+        },
+        {
+          "pkg": "com.cvte.tv.steward",
+          "note": "\"TV Assistant\" cleaner/optimiser"
+        },
+        {
+          "pkg": "fusion.android.tv.demo",
+          "note": "retail store demo loop"
+        },
+        {
+          "pkg": "com.google.android.feedback",
+          "note": "feedback/telemetry"
+        },
+        {
+          "pkg": "com.mediatek.TimeMeasurementAgent",
+          "note": "timing/telemetry agent"
+        },
+        {
+          "pkg": "com.cvte.tv.remotedebug",
+          "note": "background customer-service tool with a screen recorder"
+        }
+      ]
+    },
+    {
+      "title": "Off on this set by the owner's choice; uncomment the ones you don't use.",
+      "packages": [
+        {
+          "pkg": "com.cvte.dssshare.dlna",
+          "note": "DLNA share",
+          "optional": true
+        },
+        {
+          "pkg": "com.mediatek.androidbox",
+          "note": "Miracast receiver (WFDSinkTest)",
+          "optional": true
+        },
+        {
+          "pkg": "com.maxhub.screenshare.server.tv",
+          "note": "Maxhub wireless screen share",
+          "optional": true
+        },
+        {
+          "pkg": "com.screenshare.platform",
+          "note": "screen-share platform service",
+          "optional": true
+        },
+        {
+          "pkg": "com.netflix.mediaclient",
+          "optional": true
+        },
+        {
+          "pkg": "com.tencent.qqlivei18n",
+          "note": "WeTV / Tencent Video",
+          "optional": true
+        },
+        {
+          "pkg": "com.seraphic.openinet.cvte",
+          "note": "preloaded web browser",
+          "optional": true
+        },
+        {
+          "pkg": "com.stark.store",
+          "note": "CVTE app store (hosts the stock Apps grid)",
+          "optional": true
+        },
+        {
+          "pkg": "com.esaba.downloader",
+          "note": "Downloader sideload helper",
+          "optional": true
+        },
+        {
+          "pkg": "com.gannicus.android.filemanager",
+          "note": "third-party file manager",
+          "optional": true
+        },
+        {
+          "pkg": "com.google.android.googlequicksearchbox",
+          "note": "Google / voice search",
+          "optional": true
+        },
+        {
+          "pkg": "com.cvte.tv.systemupgrade",
+          "note": "firmware updater (keeping it enabled is preferred)",
+          "optional": true
+        }
+      ]
+    }
+  ],
+  "reports": {
+    "model": [
+      "SMART_TV"
+    ],
+    "device": [
+      "m7332_eu"
+    ],
+    "product": [
+      "m7332_eu"
+    ]
+  },
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/nobel-plus-cvte-m7332/debloat.txt",
+    "commit": "bd19f087e7cad689bceea9c2f1d95c7c92c11d82"
+  }
+}

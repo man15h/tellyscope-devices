@@ -1,0 +1,46 @@
+{
+  "schema": 1,
+  "id": "tcl-projectorc1",
+  "name": "TCL C1 projector",
+  "tested": {
+    "os": "Google TV 14",
+    "sdk": 34,
+    "build": null
+  },
+  "launcher": null,
+  "keep": [],
+  "groups": [
+    {
+      "title": "Batch 1: ads, feedback and partner plumbing",
+      "packages": [
+        {
+          "pkg": "com.android.adservices.api",
+          "note": "Android ad services (Topics, attribution)"
+        },
+        {
+          "pkg": "com.google.android.partnersetup",
+          "note": "Google partner attribution pings"
+        },
+        {
+          "pkg": "com.google.android.feedback"
+        },
+        {
+          "pkg": "com.android.tv.feedbackconsent"
+        }
+      ]
+    }
+  ],
+  "reports": {
+    "device": [
+      "himalaya"
+    ],
+    "product": [
+      "TCL_ProjectorC1"
+    ]
+  },
+  "source": {
+    "repo": "Gathin23/cleanyourtv",
+    "path": "examples/tcl-projectorc1/debloat.txt",
+    "commit": "bd19f087e7cad689bceea9c2f1d95c7c92c11d82"
+  }
+}
